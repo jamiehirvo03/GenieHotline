@@ -27,7 +27,8 @@ public class Catalogue : MonoBehaviour
         public GameObject itemTile;
 
         [HideInInspector] public int numberInStock;
-        [HideInInspector] public bool purchasedToday;
+        public bool isRestockedDaily;
+
     }
     [Header("Add Items")] public List<Items> items = new List<Items>();
 
@@ -36,7 +37,23 @@ public class Catalogue : MonoBehaviour
 
     private void Start()
     {
+        for (int i = 0; i < items.Count; i++)
+        {
+            items[i].numberInStock = items[i].maxStock;
+        }
+
         SetTileDetails();
+    }
+
+    public void DailyRestock()
+    {
+        for (int i = 0;i < items.Count; i++)
+        {
+            if (items[i].isRestockedDaily)
+            {
+                items[i].numberInStock = items[i].maxStock;
+            }
+        }
     }
 
     private void SetTileDetails()
