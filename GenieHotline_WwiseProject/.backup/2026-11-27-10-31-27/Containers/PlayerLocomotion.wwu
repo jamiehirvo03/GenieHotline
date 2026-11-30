@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{87D5FABD-7F70-410C-807B-8442AC5E6E5A}" SchemaVersion="133">
+	<Containers>
+		<WorkUnit Name="PlayerLocomotion" ID="{87D5FABD-7F70-410C-807B-8442AC5E6E5A}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchContainer Name="Footsteps" ID="{53CAA444-03DC-4CD2-8477-587C9AD50ADC}" ShortID="92760725">
+					<PropertyList>
+						<Property Name="Pitch" Type="int32">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{2489DCEC-BC17-4C4A-825A-39CF6B85DAC0}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="300"/>
+											<Property Name="Min" Type="Real64" Value="-200"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Concrete" ID="{27F9A37B-E553-48A1-8995-6DFC6B8EFF8C}" WorkUnitID="{0660F65E-2987-492C-8469-0C885B5080D2}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="PlayerFootsteps" ID="{C0794BCC-02F6-4A58-8644-8D4C60E63F5E}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="Footsteps" ID="{B51D3530-BEB0-4E0E-BB65-E74BDE2C3AB9}" WorkUnitID="{0660F65E-2987-492C-8469-0C885B5080D2}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="Concrete" ID="{7C649374-7123-429C-B519-D0A19C0800B8}" ShortID="589451498">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="158493-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Right_Foot" ID="{8572B0E8-71A4-4777-B764-79C34F0CE605}" ShortID="1040329274">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="158493-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Right_Foot" ID="{03C831B8-F92D-4487-81E7-3D440C15C7C6}">
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Concrete\158493-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Right_Foot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="979674433"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="158493-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Right_Foot" ID="{03C831B8-F92D-4487-81E7-3D440C15C7C6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="158493-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Right_Foot_01" ID="{C04DB021-913B-43D0-8CC4-6AB5FB7E06CA}" ShortID="138059271">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="158493-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Right_Foot" ID="{494DD894-DF48-4B7F-A9FF-8629D59643DF}">
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Concrete\158493-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Right_Foot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="979674433"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="158493-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Right_Foot" ID="{494DD894-DF48-4B7F-A9FF-8629D59643DF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="158494-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Left_Foot" ID="{EF87171E-4043-4D87-BDF3-F9465B434869}" ShortID="817449752">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="158494-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Left_Foot" ID="{F01986B6-0AAD-489B-B14E-0538398E8160}">
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Concrete\158494-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Left_Foot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="941270888"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="158494-Feet-Footsteps-Tile-Dress_Shoes-Rubber_Sole-Kenneth_Cole-Left_Foot" ID="{F01986B6-0AAD-489B-B14E-0538398E8160}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="158501-Feet-Footsteps-Tile-Boots-Rubber_Sole-Blundstones-Right_Foot" ID="{0C4270F8-12E2-4A26-AC0D-26693F6C20C7}" ShortID="1047433025">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="158501-Feet-Footsteps-Tile-Boots-Rubber_Sole-Blundstones-Right_Foot" ID="{041781B5-1BEA-4B13-A529-6F0BAEC49793}">
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Concrete\158501-Feet-Footsteps-Tile-Boots-Rubber_Sole-Blundstones-Right_Foot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="657576530"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="158501-Feet-Footsteps-Tile-Boots-Rubber_Sole-Blundstones-Right_Foot" ID="{041781B5-1BEA-4B13-A529-6F0BAEC49793}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="158502-Feet-Footsteps-Tile-Boots-Rubber_Sole-Blundstones-Left_Foot" ID="{6722EB33-20F8-497F-B7F9-887FA4105D70}" ShortID="110025281">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="158502-Feet-Footsteps-Tile-Boots-Rubber_Sole-Blundstones-Left_Foot" ID="{5E1DD827-A456-4229-85C2-0C70158712ED}">
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Concrete\158502-Feet-Footsteps-Tile-Boots-Rubber_Sole-Blundstones-Left_Foot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1038424379"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="158502-Feet-Footsteps-Tile-Boots-Rubber_Sole-Blundstones-Left_Foot" ID="{5E1DD827-A456-4229-85C2-0C70158712ED}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Dirt" ID="{DD7F68A4-89EE-4246-8B8E-6F8296570CFE}" ShortID="253249174">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_01" ID="{FDB52DBC-7EEF-4673-919A-4371D2974459}" ShortID="954476108">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3" ID="{1E40F85A-6F5F-44C8-AB2E-048A400B0F9C}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="1.50948277718185"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.42239644397366"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.00296674288976"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Dirt\314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="869498099"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3" ID="{1E40F85A-6F5F-44C8-AB2E-048A400B0F9C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_02" ID="{45EE40DF-5A5C-4089-8BFC-97918A226EB6}" ShortID="1027328942">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3" ID="{FC11EFD5-150C-479F-82F4-C4E8C413BFB6}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.88982100273785"/>
+												<Property Name="TrimEnd" Type="Real64" Value="4.31073368108124"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Dirt\314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="875449795"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3" ID="{FC11EFD5-150C-479F-82F4-C4E8C413BFB6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_03" ID="{1BEB2A6B-34C6-48EB-B52A-C1C2B172E2B2}" ShortID="441792053">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3" ID="{E199167C-D633-4843-80BF-6D79D454A6AC}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="9.91323785399236"/>
+												<Property Name="TrimEnd" Type="Real64" Value="10.4792931070648"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Dirt\314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="306833293"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3" ID="{E199167C-D633-4843-80BF-6D79D454A6AC}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_04" ID="{743A9613-FB96-4FE0-BF1B-95A81D1FB9C1}" ShortID="841551618">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3" ID="{2D985A69-4822-4C60-8C74-0E4364425066}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="18.0847648112364"/>
+												<Property Name="TrimEnd" Type="Real64" Value="18.3605357032216"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Dirt\314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="43461110"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3" ID="{2D985A69-4822-4C60-8C74-0E4364425066}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers" ID="{A20F9679-AB32-4BB7-959A-09B6650317E4}" ShortID="794650016">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3" ID="{4A36AA96-1F18-4320-B58B-C9E6687608D8}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.290285149458048"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.809952127291093"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Dirt\314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="267350665"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="314530-Footsteps_on_dirt_and_gravel_walking_or_hiking_in_sneakers_3" ID="{4A36AA96-1F18-4320-B58B-C9E6687608D8}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Wood" ID="{32C8237B-E303-4F89-BAA5-836EB87F623C}" ShortID="801792550">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="515223-Footstep-Wood-Indoor-Close-Medium" ID="{EF44A6EA-F63D-4B8D-8115-C6A4C86EB6EA}" ShortID="138976478">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="515223-Footstep-Wood-Indoor-Close-Medium" ID="{369C95B4-469F-4305-8B73-99491E6136AA}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0915972747918244"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.383043149129449"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Wood\515223-Footstep-Wood-Indoor-Close-Medium.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="42203896"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="515223-Footstep-Wood-Indoor-Close-Medium" ID="{369C95B4-469F-4305-8B73-99491E6136AA}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="515223-Footstep-Wood-Indoor-Close-Medium_01" ID="{A3A9ABA0-D1ED-4DA3-A591-7D8C940C8D40}" ShortID="646710286">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="515223-Footstep-Wood-Indoor-Close-Medium" ID="{2F44E68E-B93E-488C-976E-CBEDBDBDABA6}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.34822104466314"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.61468584405753"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Wood\515223-Footstep-Wood-Indoor-Close-Medium.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="220976720"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="515223-Footstep-Wood-Indoor-Close-Medium" ID="{2F44E68E-B93E-488C-976E-CBEDBDBDABA6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="515223-Footstep-Wood-Indoor-Close-Medium_02" ID="{141E462C-1B71-4FA7-9E66-50E57E429DF1}" ShortID="145623757">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="515223-Footstep-Wood-Indoor-Close-Medium" ID="{C5BFE582-34B9-4EE8-993E-D1995DD47B60}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.96366389099167"/>
+												<Property Name="TrimEnd" Type="Real64" Value="4.23845571536716"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Wood\515223-Footstep-Wood-Indoor-Close-Medium.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="39406334"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="515223-Footstep-Wood-Indoor-Close-Medium" ID="{C5BFE582-34B9-4EE8-993E-D1995DD47B60}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="515223-Footstep-Wood-Indoor-Close-Medium_03" ID="{13BA1CD3-4CCF-48B5-997B-08B2569E19FE}" ShortID="810540897">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="515223-Footstep-Wood-Indoor-Close-Medium" ID="{99FCF53A-AD95-491B-A5B5-466A54CEC27A}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="5.04617713853142"/>
+												<Property Name="TrimEnd" Type="Real64" Value="5.33762301286904"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Wood\515223-Footstep-Wood-Indoor-Close-Medium.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="318470302"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="515223-Footstep-Wood-Indoor-Close-Medium" ID="{99FCF53A-AD95-491B-A5B5-466A54CEC27A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="515223-Footstep-Wood-Indoor-Close-Medium_04" ID="{9B435082-24EA-4E6F-BE3A-5A92ED2C57EF}" ShortID="307268410">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="515223-Footstep-Wood-Indoor-Close-Medium" ID="{532BC540-1785-4803-888D-EC6D64DB90E1}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="6.66994700984103"/>
+												<Property Name="TrimEnd" Type="Real64" Value="6.98637395912187"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Footsteps\Wood\515223-Footstep-Wood-Indoor-Close-Medium.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="802059975"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="515223-Footstep-Wood-Indoor-Close-Medium" ID="{532BC540-1785-4803-888D-EC6D64DB90E1}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="Concrete" ID="{7C649374-7123-429C-B519-D0A19C0800B8}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Wood" ID="{32C8237B-E303-4F89-BAA5-836EB87F623C}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Dirt" ID="{DD7F68A4-89EE-4246-8B8E-6F8296570CFE}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Wood" ID="{EDCE0306-13B9-4D01-9961-3F517B81FABB}"/>
+								<ItemList>
+									<ItemRef Name="Wood" ID="{32C8237B-E303-4F89-BAA5-836EB87F623C}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Concrete" ID="{27F9A37B-E553-48A1-8995-6DFC6B8EFF8C}"/>
+								<ItemList>
+									<ItemRef Name="Concrete" ID="{7C649374-7123-429C-B519-D0A19C0800B8}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Dirt" ID="{AB4E8DCD-97F4-4CD1-B0C0-836CA7053FE5}"/>
+								<ItemList>
+									<ItemRef Name="Dirt" ID="{DD7F68A4-89EE-4246-8B8E-6F8296570CFE}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>

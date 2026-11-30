@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{35F25C63-9ECE-4354-B30B-D132734A3879}" SchemaVersion="133">
+	<Busses>
+		<WorkUnit Name="Default Work Unit" ID="{35F25C63-9ECE-4354-B30B-D132734A3879}" PersistMode="Standalone">
+			<ChildrenList>
+				<Bus Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{E1CA13DC-A033-4F6A-ACB1-75A7189B3554}" WorkUnitID="{EDAD8E50-E046-4F2C-8A16-1D3CBD1F58A5}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="PlayerMaster" ID="{9B3ADE3C-219A-4D40-8F39-1E38FE7E7D95}">
+							<ChildrenList>
+								<Bus Name="PlayerLocomotion" ID="{72BDC406-4979-4E0C-9520-8C83D150367A}">
+									<ChildrenList>
+										<Bus Name="PlayerFootsteps" ID="{C0794BCC-02F6-4A58-8644-8D4C60E63F5E}"/>
+									</ChildrenList>
+								</Bus>
+							</ChildrenList>
+						</Bus>
+						<Bus Name="NPCMaster" ID="{D3F6D91F-6297-4ADF-A341-7AF1095E0F1C}"/>
+						<Bus Name="AmbienceMaster" ID="{6A77F80E-845B-4FAF-B129-B38F78AFBE81}">
+							<ChildrenList>
+								<Bus Name="AmbientBeds" ID="{E1E57FEA-45B6-4233-B158-CFE9A770CA5C}">
+									<ChildrenList>
+										<Bus Name="2DAmbientBeds" ID="{5F62565C-9324-466A-8427-961CDF70DBC1}"/>
+									</ChildrenList>
+								</Bus>
+								<Bus Name="3DAmbience" ID="{C325304F-8DAA-4CC1-ABA6-8C5E54F469E8}"/>
+								<Bus Name="2DAmbience" ID="{102D497E-FDBF-4976-9026-9FDE7AC5D8C6}"/>
+							</ChildrenList>
+						</Bus>
+						<AuxBus Name="Reverbs" ID="{CBFA7904-56A0-4A43-A5C0-905B31451032}">
+							<ChildrenList>
+								<AuxBus Name="LargeRoom" ID="{FD907EF3-DEC4-4A4A-A8FE-F22DF4EBD62D}"/>
+								<AuxBus Name="SmallRoom" ID="{FB22412A-F5AC-4079-8798-53ACF9DB3709}"/>
+							</ChildrenList>
+						</AuxBus>
+					</ChildrenList>
+				</Bus>
+			</ChildrenList>
+		</WorkUnit>
+	</Busses>
+</WwiseDocument>

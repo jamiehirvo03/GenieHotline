@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{14B1DBC4-4997-4637-8DD6-B485F65CCCFB}" SchemaVersion="133">
+	<Switches>
+		<WorkUnit Name="AmbienceSwitches" ID="{14B1DBC4-4997-4637-8DD6-B485F65CCCFB}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="AmbienceZones" ID="{9149812A-CCC2-4238-A055-2E81AE15B420}">
+					<ChildrenList>
+						<Switch Name="EXT_Village" ID="{23DB4F01-A515-416E-B35A-BB238BE3B934}"/>
+						<Switch Name="INT_TownHall" ID="{508BC023-460B-458A-87F2-B80419AA5B49}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

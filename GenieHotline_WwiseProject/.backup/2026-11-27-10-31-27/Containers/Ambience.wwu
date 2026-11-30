@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{AEB6AA27-7DA8-4892-907F-9756D72A5D3C}" SchemaVersion="133">
+	<Containers>
+		<WorkUnit Name="Ambience" ID="{AEB6AA27-7DA8-4892-907F-9756D72A5D3C}" PersistMode="Standalone">
+			<ChildrenList>
+				<PropertyContainer Name="Ambience_MainMixer" ID="{F8A5AB69-CECD-44FA-812D-15C0358DBB98}" ShortID="890934216">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="2DAmbientBeds" ID="{5F62565C-9324-466A-8427-961CDF70DBC1}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<SwitchContainer Name="Ambience_ZoneSwitch" ID="{1D722848-B3DF-497F-ADD4-AA32D9FCF2CE}" ShortID="626681777">
+							<PropertyList>
+								<Property Name="SwitchBehavior" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+								</Reference>
+								<Reference Name="DefaultSwitchOrState">
+									<ObjectRef Name="EXT_Village" ID="{23DB4F01-A515-416E-B35A-BB238BE3B934}" WorkUnitID="{14B1DBC4-4997-4637-8DD6-B485F65CCCFB}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+								</Reference>
+								<Reference Name="SwitchGroupOrStateGroup">
+									<ObjectRef Name="AmbienceZones" ID="{9149812A-CCC2-4238-A055-2E81AE15B420}" WorkUnitID="{14B1DBC4-4997-4637-8DD6-B485F65CCCFB}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<RandomSequenceContainer Name="Village" ID="{CB9EFF63-9B25-49E5-A861-7838FCD4A4B4}" ShortID="510818365">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{34AA06FA-10A1-4BAD-851B-65AA5AAE31D7}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="1152123" ID="{4D86C6CB-092F-4994-BD4A-3DA78297B5FF}" ShortID="970258339">
+											<PropertyList>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="Pitch" Type="int32">
+													<ModifierList>
+														<ModifierInfo>
+															<Modifier Name="" ID="{02549A31-6FF4-41ED-A904-E3204DB96C27}"/>
+														</ModifierInfo>
+													</ModifierList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="1152123_audio-Musical-Drone-Between_Dimensions-Atmospheric-Eerie-Long-VADI" ID="{E81B3248-21C2-4057-AD8B-0F6E83970149}">
+													<Language>SFX</Language>
+													<AudioFile>Ambience\1152123.audio-Musical-Drone-Between_Dimensions-Atmospheric-Eerie-Long-VADI.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="771833722"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="1152123_audio-Musical-Drone-Between_Dimensions-Atmospheric-Eerie-Long-VADI" ID="{E81B3248-21C2-4057-AD8B-0F6E83970149}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="1160280" ID="{1925797E-8A30-4386-8E3A-E202B62A3DC1}" ShortID="2825525">
+											<PropertyList>
+												<Property Name="Pitch" Type="int32">
+													<ModifierList>
+														<ModifierInfo>
+															<Modifier Name="" ID="{FB2CDA31-423A-4B1C-A46B-DAF8F8A3DCD2}"/>
+														</ModifierInfo>
+													</ModifierList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="1160280_audio-AMBDsgn-Guitar-Designed_Ambience-Drone-Calm-344_Audio-Guitar_Designed_Vol_3" ID="{0CAAFF10-CB39-4EB7-A90B-F37AD07165C5}">
+													<Language>SFX</Language>
+													<AudioFile>Ambience\1160280.audio-AMBDsgn-Guitar-Designed_Ambience-Drone-Calm-344_Audio-Guitar_Designed_Vol_3.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="421705232"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="1160280_audio-AMBDsgn-Guitar-Designed_Ambience-Drone-Calm-344_Audio-Guitar_Designed_Vol_3" ID="{0CAAFF10-CB39-4EB7-A90B-F37AD07165C5}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="TownHall" ID="{C3D702C9-2512-46A9-89AD-B85CBA9F8388}" ShortID="72465400">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="1152137" ID="{4A4D968C-02BF-4BE9-B91D-DD46B2F2BB65}" ShortID="332195458">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="Pitch" Type="int32">
+													<ModifierList>
+														<ModifierInfo>
+															<Modifier Name="" ID="{76279259-7EDD-4BCC-A08F-6A2CBE396DCE}"/>
+														</ModifierInfo>
+													</ModifierList>
+												</Property>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="1152137_audio-Musical-Drone-Liminal_Space-Atmospheric-Eerie-Long-VADI" ID="{AED6935C-155A-42E3-8E72-D9F44F90F51F}">
+													<Language>SFX</Language>
+													<AudioFile>Ambience\1152137.audio-Musical-Drone-Liminal_Space-Atmospheric-Eerie-Long-VADI.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="637172795"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="1152137_audio-Musical-Drone-Liminal_Space-Atmospheric-Eerie-Long-VADI" ID="{AED6935C-155A-42E3-8E72-D9F44F90F51F}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+							</ChildrenList>
+							<GroupingInfo>
+								<GroupingBehaviorList>
+									<GroupingBehavior>
+										<ItemRef Name="Village" ID="{CB9EFF63-9B25-49E5-A861-7838FCD4A4B4}"/>
+									</GroupingBehavior>
+									<GroupingBehavior>
+										<ItemRef Name="TownHall" ID="{C3D702C9-2512-46A9-89AD-B85CBA9F8388}"/>
+									</GroupingBehavior>
+								</GroupingBehaviorList>
+								<GroupingList>
+									<Grouping>
+										<SwitchRef Name="EXT_Village" ID="{23DB4F01-A515-416E-B35A-BB238BE3B934}"/>
+										<ItemList>
+											<ItemRef Name="Village" ID="{CB9EFF63-9B25-49E5-A861-7838FCD4A4B4}"/>
+										</ItemList>
+									</Grouping>
+									<Grouping>
+										<SwitchRef Name="INT_TownHall" ID="{508BC023-460B-458A-87F2-B80419AA5B49}"/>
+										<ItemList>
+											<ItemRef Name="TownHall" ID="{C3D702C9-2512-46A9-89AD-B85CBA9F8388}"/>
+										</ItemList>
+									</Grouping>
+								</GroupingList>
+							</GroupingInfo>
+						</SwitchContainer>
+					</ChildrenList>
+				</PropertyContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>

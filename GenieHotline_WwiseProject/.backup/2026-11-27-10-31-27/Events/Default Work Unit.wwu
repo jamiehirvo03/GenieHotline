@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{CCFC6A04-81A2-427E-8448-9B515915FF3F}" SchemaVersion="133">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{CCFC6A04-81A2-427E-8448-9B515915FF3F}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="PlayOnce_PickUpPuzzle" ID="{2CA57ED1-2000-4A1D-8271-888056C4B803}">
+					<ChildrenList>
+						<Action Name="" ID="{62146520-E3BD-4054-99F2-EFF5D45A8B71}" ShortID="143922751">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="PickUpPuzzle" ID="{84D59154-3EDE-432A-90B9-EA4D01BB2B34}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="PlayOnce_PutDownPuzzle" ID="{3AD585AD-FDA2-4865-82AF-3DDB5C2D2A77}">
+					<ChildrenList>
+						<Action Name="" ID="{58A2F5F0-E754-438A-909A-713616E31638}" ShortID="1059987256">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="PutDownPuzzle" ID="{0F0DE334-4442-4926-92B8-761917ED93EC}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>
