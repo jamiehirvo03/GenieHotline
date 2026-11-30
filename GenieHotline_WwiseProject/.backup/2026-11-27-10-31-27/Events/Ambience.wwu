@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{7FA7D98C-D333-4B3A-8BD9-C3C39CEB7E1A}" SchemaVersion="133">
+	<Events>
+		<WorkUnit Name="Ambience" ID="{7FA7D98C-D333-4B3A-8BD9-C3C39CEB7E1A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Ambience_Main" ID="{87A5EFD9-59D2-4B94-9DA9-B4301AC8BD6A}">
+					<ChildrenList>
+						<Action Name="" ID="{C17E9A20-2404-4BE9-993A-88D3FDAEC78A}" ShortID="1009114573">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Ambience_ZoneSwitch" ID="{1D722848-B3DF-497F-ADD4-AA32D9FCF2CE}" WorkUnitID="{AEB6AA27-7DA8-4892-907F-9756D72A5D3C}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

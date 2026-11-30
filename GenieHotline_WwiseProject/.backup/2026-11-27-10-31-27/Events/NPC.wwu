@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{980703E7-61DB-49CF-9626-E454AD442786}" SchemaVersion="133">
+	<Events>
+		<WorkUnit Name="NPC" ID="{980703E7-61DB-49CF-9626-E454AD442786}" PersistMode="Standalone"/>
+	</Events>
+</WwiseDocument>
