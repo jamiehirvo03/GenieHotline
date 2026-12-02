@@ -10,7 +10,8 @@ public class Pencil : MonoBehaviour, IInteractable
 
     [SerializeField] private GameObject tipOrigin;
     [SerializeField] private float tipOffset;
-    
+
+    private bool inDrawingRange = false;
     public bool isDrawing = false;
     private float holdHeight;
     [SerializeField] private float drawingHeight = 0.5f;
@@ -95,6 +96,11 @@ public class Pencil : MonoBehaviour, IInteractable
         }
     }
 
+    public void ToggleInDrawingRange(bool status)
+    {
+        inDrawingRange = status;
+    }
+
     private void StartDrawing()
     {
         Ray ray = new Ray(tipOrigin.transform.position, tipOrigin.transform.forward);
@@ -164,5 +170,20 @@ public class Pencil : MonoBehaviour, IInteractable
         transform.position = targetPosition;
 
         GetComponent<IHoldable>().SetFollowStatus(true);
+    }
+
+    private void Update()
+    {
+        
+    }
+
+    private IEnumerator CheckForHoldInput()
+    {
+        while (InputManager.GetInstance().GetPrimaryInteractHeld())
+        {
+            Debug.Log("Primary interact is being held");
+
+            yield return null;
+        }
     }
 }

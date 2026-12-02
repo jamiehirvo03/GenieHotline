@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -11,6 +12,7 @@ public class InputManager : MonoBehaviour
     private Vector2 mousePos;
     private Vector2 scrollDelta;
     private bool primaryInteractPressed = false;
+    private bool primaryInteractHeld = false;
     private bool secondaryInteractPressed = false;
     
     // dialogue inputs
@@ -52,15 +54,21 @@ public class InputManager : MonoBehaviour
 
     public void PrimaryInteractPressed(InputAction.CallbackContext context)
     {
-        if (context.performed)
+        if (context.started)
         {
             primaryInteractPressed = true;
 
             UIManager.GetInstance().ChangePanelColor("primary", Color.gray4);
         }
+        if (context.performed)
+        {
+            // DETECT HELD
+            primaryInteractHeld = true;
+        }
         else if (context.canceled)
         {
             primaryInteractPressed = false;
+            primaryInteractHeld = false;
 
             UIManager.GetInstance().ChangePanelColor("primary", Color.gray5);
         }
@@ -170,6 +178,11 @@ public class InputManager : MonoBehaviour
         bool result = primaryInteractPressed;
         primaryInteractPressed = false;
         return result;
+    }
+
+    public bool GetPrimaryInteractHeld()
+    {
+        return primaryInteractHeld;
     }
 
     public bool GetSecondaryInteractPressed()

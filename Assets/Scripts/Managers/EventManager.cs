@@ -47,5 +47,21 @@ public class EventManager : MonoBehaviour
         }
     }
 
+    public event Action onEnterDrawingMode;
+    public void EnterDrawingMode()
+    {
+        if (onEnterDrawingMode != null)
+        {
+            onEnterDrawingMode();
+        }
+    }
 
+    public event Action onExitDrawingMode;
+    public void ExitDrawingMode()
+    {
+        if (onExitDrawingMode != null)
+        {
+            onExitDrawingMode();
+        }
+    }
 }
