@@ -20,7 +20,7 @@ public interface IHoldable
     public void Release();
     public void ReturnHeldObject();
     public IEnumerator LerpObjectTransform(Vector3 targetPosition, Vector3 targetRotation, float transformTime, bool isItemBeingReleased);
-    public void SetFollowStatus(bool status);
+    public void SetFollowStatus(bool status, bool heightOnly);
 }
 
 public class InteractionManager : MonoBehaviour

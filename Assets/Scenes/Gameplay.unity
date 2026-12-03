@@ -1827,7 +1827,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 169082062534531771, guid: b0fd93481e9a50446a38d9e67e80c051, type: 3}
       propertyPath: tipOffset
-      value: 1
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 169082062534531771, guid: b0fd93481e9a50446a38d9e67e80c051, type: 3}
       propertyPath: tipOrigin
@@ -2367,6 +2367,10 @@ PrefabInstance:
       propertyPath: tipOrigin
       value: 
       objectReference: {fileID: 206579401}
+    - target: {fileID: 169082062534531771, guid: b0fd93481e9a50446a38d9e67e80c051, type: 3}
+      propertyPath: selectedType
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 169082062534531771, guid: b0fd93481e9a50446a38d9e67e80c051, type: 3}
       propertyPath: drawingHeight
       value: 0.9
@@ -2998,7 +3002,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8e3e7a3dab5b6f940ab29901340af16c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InputManager
-  useHoldClickControls: 0
+  primaryInteractPressed: 0
+  primaryInteractHeld: 0
 --- !u!114 &245132174
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3152,6 +3157,22 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: aa4535de-ce94-455b-bd9d-cacd578c273f
     m_ActionName: 'DefaultMap/ChoiceFour[/Keyboard/4]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 245132173}
+        m_TargetAssemblyTypeName: InputManager, Assembly-CSharp
+        m_MethodName: PrimaryInteractHeld
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 5a2c26b2-d4a6-4828-a0f4-c5315bd26184
+    m_ActionName: 'DefaultMap/PrimaryInteract (held)[/Mouse/leftButton]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: Mouse&Keyboard
   m_DefaultActionMap: DefaultMap
@@ -9008,7 +9029,7 @@ MonoBehaviour:
   callers:
   - name: 1 - Marcus, 34,  Bricklayer
     dayNumber: 1
-    callerJSON: {fileID: 4900000, guid: 32e510a1f8b17e346b644487999c09d3, type: 3}
+    callerJSON: {fileID: 4900000, guid: c57a256b533fa254380f540e4424a77d, type: 3}
     callerName: Marcus
     callerAge: 34
     callerOccupation: Bricklayer
@@ -9865,6 +9886,10 @@ PrefabInstance:
       propertyPath: tipOrigin
       value: 
       objectReference: {fileID: 1120188394}
+    - target: {fileID: 169082062534531771, guid: b0fd93481e9a50446a38d9e67e80c051, type: 3}
+      propertyPath: selectedType
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 169082062534531771, guid: b0fd93481e9a50446a38d9e67e80c051, type: 3}
       propertyPath: drawingHeight
       value: 0.9
@@ -17146,12 +17171,16 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 169082062534531771, guid: b0fd93481e9a50446a38d9e67e80c051, type: 3}
       propertyPath: tipOffset
-      value: 0.5
+      value: 0.25
       objectReference: {fileID: 0}
     - target: {fileID: 169082062534531771, guid: b0fd93481e9a50446a38d9e67e80c051, type: 3}
       propertyPath: tipOrigin
       value: 
       objectReference: {fileID: 1835830277}
+    - target: {fileID: 169082062534531771, guid: b0fd93481e9a50446a38d9e67e80c051, type: 3}
+      propertyPath: selectedType
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 169082062534531771, guid: b0fd93481e9a50446a38d9e67e80c051, type: 3}
       propertyPath: drawingHeight
       value: 0.2
@@ -17701,7 +17730,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1868244533}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bbd82087985382e44853710c96d708cc, type: 3}
   m_Name: 

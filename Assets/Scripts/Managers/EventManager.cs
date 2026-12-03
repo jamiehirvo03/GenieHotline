@@ -64,4 +64,22 @@ public class EventManager : MonoBehaviour
             onExitDrawingMode();
         }
     }
+
+    public event Action onStartDrawing;
+    public void StartDrawing()
+    {
+        if (onStartDrawing != null)
+        {
+            onStartDrawing();
+        }
+    }
+
+    public event Action onStopDrawing;
+    public void StopDrawing()
+    {
+        if (onStopDrawing  != null)
+        {
+            onStopDrawing();
+        }
+    }
 }

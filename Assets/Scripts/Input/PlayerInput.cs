@@ -98,7 +98,16 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
                     ""id"": ""7a650b4c-c16d-4b1c-8552-cd844c7930b1"",
                     ""expectedControlType"": """",
                     ""processors"": """",
-                    ""interactions"": ""Press,Hold"",
+                    ""interactions"": ""Press"",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""PrimaryInteract (held)"",
+                    ""type"": ""Button"",
+                    ""id"": ""5a2c26b2-d4a6-4828-a0f4-c5315bd26184"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": ""Hold(duration=0.1)"",
                     ""initialStateCheck"": false
                 },
                 {
@@ -174,6 +183,17 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""groups"": "";Mouse&Keyboard"",
                     ""action"": ""PrimaryInteract"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""3ae2f936-90f0-4f8a-8690-d5f9eccc1491"",
+                    ""path"": ""<Mouse>/leftButton"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": "";Mouse&Keyboard"",
+                    ""action"": ""PrimaryInteract (held)"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -279,6 +299,7 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
         // DefaultMap
         m_DefaultMap = asset.FindActionMap("DefaultMap", throwIfNotFound: true);
         m_DefaultMap_PrimaryInteract = m_DefaultMap.FindAction("PrimaryInteract", throwIfNotFound: true);
+        m_DefaultMap_PrimaryInteractheld = m_DefaultMap.FindAction("PrimaryInteract (held)", throwIfNotFound: true);
         m_DefaultMap_SecondaryInteract = m_DefaultMap.FindAction("SecondaryInteract", throwIfNotFound: true);
         m_DefaultMap_MousePos = m_DefaultMap.FindAction("MousePos", throwIfNotFound: true);
         m_DefaultMap_Continue = m_DefaultMap.FindAction("Continue", throwIfNotFound: true);
@@ -367,6 +388,7 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
     private readonly InputActionMap m_DefaultMap;
     private List<IDefaultMapActions> m_DefaultMapActionsCallbackInterfaces = new List<IDefaultMapActions>();
     private readonly InputAction m_DefaultMap_PrimaryInteract;
+    private readonly InputAction m_DefaultMap_PrimaryInteractheld;
     private readonly InputAction m_DefaultMap_SecondaryInteract;
     private readonly InputAction m_DefaultMap_MousePos;
     private readonly InputAction m_DefaultMap_Continue;
@@ -389,6 +411,10 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "DefaultMap/PrimaryInteract".
         /// </summary>
         public InputAction @PrimaryInteract => m_Wrapper.m_DefaultMap_PrimaryInteract;
+        /// <summary>
+        /// Provides access to the underlying input action "DefaultMap/PrimaryInteractheld".
+        /// </summary>
+        public InputAction @PrimaryInteractheld => m_Wrapper.m_DefaultMap_PrimaryInteractheld;
         /// <summary>
         /// Provides access to the underlying input action "DefaultMap/SecondaryInteract".
         /// </summary>
@@ -446,6 +472,9 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
             @PrimaryInteract.started += instance.OnPrimaryInteract;
             @PrimaryInteract.performed += instance.OnPrimaryInteract;
             @PrimaryInteract.canceled += instance.OnPrimaryInteract;
+            @PrimaryInteractheld.started += instance.OnPrimaryInteractheld;
+            @PrimaryInteractheld.performed += instance.OnPrimaryInteractheld;
+            @PrimaryInteractheld.canceled += instance.OnPrimaryInteractheld;
             @SecondaryInteract.started += instance.OnSecondaryInteract;
             @SecondaryInteract.performed += instance.OnSecondaryInteract;
             @SecondaryInteract.canceled += instance.OnSecondaryInteract;
@@ -481,6 +510,9 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
             @PrimaryInteract.started -= instance.OnPrimaryInteract;
             @PrimaryInteract.performed -= instance.OnPrimaryInteract;
             @PrimaryInteract.canceled -= instance.OnPrimaryInteract;
+            @PrimaryInteractheld.started -= instance.OnPrimaryInteractheld;
+            @PrimaryInteractheld.performed -= instance.OnPrimaryInteractheld;
+            @PrimaryInteractheld.canceled -= instance.OnPrimaryInteractheld;
             @SecondaryInteract.started -= instance.OnSecondaryInteract;
             @SecondaryInteract.performed -= instance.OnSecondaryInteract;
             @SecondaryInteract.canceled -= instance.OnSecondaryInteract;
@@ -562,6 +594,13 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnPrimaryInteract(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "PrimaryInteract (held)" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnPrimaryInteractheld(InputAction.CallbackContext context);
         /// <summary>
         /// Method invoked when associated input action "SecondaryInteract" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>

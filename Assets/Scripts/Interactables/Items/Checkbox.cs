@@ -29,7 +29,6 @@ public class Checkbox : MonoBehaviour
         // verdict
         stampField,
     }
-
     public CheckboxType selectedType;
 
     [SerializeField] private Material approvedMat;

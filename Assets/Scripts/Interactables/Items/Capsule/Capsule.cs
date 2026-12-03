@@ -46,7 +46,7 @@ public class Capsule : MonoBehaviour, IInteractable
             //primaryAction = "Pick Up";
 
             GetComponent<IHoldable>().Grab();
-            GetComponent<IHoldable>().SetFollowStatus(true);
+            GetComponent<IHoldable>().SetFollowStatus(true, false);
             primaryAction = "Put Down";
         }
         else
@@ -54,7 +54,7 @@ public class Capsule : MonoBehaviour, IInteractable
             if (isWaitingInsertion)
             {
                 GetComponent<IHoldable>().SetHeldStatus(false);
-                GetComponent<IHoldable>().SetFollowStatus(false);
+                GetComponent<IHoldable>().SetFollowStatus(false, false);
 
                 pneumaticTube.GetComponent<PneumaticTube>().InsertCapsule();
 
@@ -211,7 +211,7 @@ public class Capsule : MonoBehaviour, IInteractable
 
     public void InsertDocument(GameObject heldDocument)
     {
-        heldDocument.GetComponent<IHoldable>().SetFollowStatus(false);
+        heldDocument.GetComponent<IHoldable>().SetFollowStatus(false, false);
 
         // move actual document gameObject to designated area off-screen
         heldDocument.transform.position = hiddenPileLocation.position;
@@ -234,7 +234,7 @@ public class Capsule : MonoBehaviour, IInteractable
         heldDocument.GetComponent<IHoldable>().SetHeldStatus(false);
 
         // restore canFollow status for later use
-        heldDocument.GetComponent<IHoldable>().SetFollowStatus(true);
+        heldDocument.GetComponent<IHoldable>().SetFollowStatus(true, false);
 
         // unhide actual document renderer
         heldDocument.transform.Find("VisualElements")?.gameObject.SetActive(true);

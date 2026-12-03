@@ -55,7 +55,7 @@ public class DialogueManager : MonoBehaviour
         return instance;
     }
 
-    private void Start()
+    private void Start() 
     {
         //EventManager.GetInstance().onExitDialogueMode += ExitDialogueMode;
 

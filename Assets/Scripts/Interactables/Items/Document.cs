@@ -40,6 +40,8 @@ public class Document : MonoBehaviour, IInteractable
     public bool isDenied;
     [SerializeField] private bool isLocked; // no longer using document locking but will leave in code just in case
 
+    [SerializeField] private GameObject stationeryDetector;
+
     // Capsule
     private GameObject capsule;
     private bool isCapsulePlacementWaiting = false;
@@ -94,6 +96,22 @@ public class Document : MonoBehaviour, IInteractable
     private void Awake()
     {
         capsule = InteractionManager.GetInstance().pneumaticCapsule;
+    }
+
+    private void Start()
+    {
+        EventManager.GetInstance().onEnterDrawingMode += EnterDrawingMode;
+        EventManager.GetInstance().onExitDrawingMode += ExitDrawingMode;
+    }
+
+    private void EnterDrawingMode()
+    {
+        stationeryDetector.SetActive(true);
+    }
+
+    private void ExitDrawingMode()
+    {
+        stationeryDetector.SetActive(false);
     }
 
     public void CapsuleDetection(string labelText, bool isHovered)

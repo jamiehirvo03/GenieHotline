@@ -1,3 +1,4 @@
+using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -6,13 +7,11 @@ public class InputManager : MonoBehaviour
 {
     private static InputManager instance;
 
-    [SerializeField] private bool useHoldClickControls = false;
-
     // interaction inputs
     private Vector2 mousePos;
     private Vector2 scrollDelta;
-    private bool primaryInteractPressed = false;
-    private bool primaryInteractHeld = false;
+    [SerializeField] private bool primaryInteractPressed = false;
+    [SerializeField] private bool primaryInteractHeld = false;
     private bool secondaryInteractPressed = false;
     
     // dialogue inputs
@@ -37,11 +36,6 @@ public class InputManager : MonoBehaviour
         return instance;
     }
 
-    public bool GetClickControlsStatus()
-    {
-        return useHoldClickControls;
-    }
-
     public void OnMouseMove(InputAction.CallbackContext context)
     {
         mousePos = context.ReadValue<Vector2>();
@@ -54,21 +48,39 @@ public class InputManager : MonoBehaviour
 
     public void PrimaryInteractPressed(InputAction.CallbackContext context)
     {
-        if (context.started)
+        if (context.performed)
         {
             primaryInteractPressed = true;
 
             UIManager.GetInstance().ChangePanelColor("primary", Color.gray4);
         }
-        if (context.performed)
-        {
-            // DETECT HELD
-            primaryInteractHeld = true;
-        }
         else if (context.canceled)
         {
             primaryInteractPressed = false;
+
+            UIManager.GetInstance().ChangePanelColor("primary", Color.gray5);
+        }
+    }
+
+    public void PrimaryInteractHeld(InputAction.CallbackContext context)
+    {
+        if (context.performed)
+        {
+            // disable 'pressed' bool as hold threshold has been crossed
+            primaryInteractPressed = false;
+
+            // enable 'held' bool
+            primaryInteractHeld = true;
+
+            EventManager.GetInstance().StartDrawing();
+
+            UIManager.GetInstance().ChangePanelColor("primary", Color.gray3);
+        }
+        else if (context.canceled)
+        {
             primaryInteractHeld = false;
+
+            EventManager.GetInstance().StopDrawing();
 
             UIManager.GetInstance().ChangePanelColor("primary", Color.gray5);
         }
@@ -182,7 +194,8 @@ public class InputManager : MonoBehaviour
 
     public bool GetPrimaryInteractHeld()
     {
-        return primaryInteractHeld;
+        bool result = primaryInteractHeld;
+        return result;
     }
 
     public bool GetSecondaryInteractPressed()

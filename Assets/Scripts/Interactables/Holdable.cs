@@ -25,6 +25,7 @@ public class Holdable : MonoBehaviour, IHoldable
     private Vector3 velocity = Vector3.zero; // has to be zero for smoothdamp as object always starts with no motion
     private float followTime = 0.0001f;
     private bool canFollow = true;
+    private bool canFollowHeightOnly = false;
 
     // PLACEMENT VALIDITY CHECKING
     [SerializeField] private List<Transform> objectBoundaries = new List<Transform>();
@@ -75,13 +76,19 @@ public class Holdable : MonoBehaviour, IHoldable
         {
             isHeld = true;
 
-            //communicate with the interaction manager so that it stops looking for new things to hover while object is held
-            InteractionManager.GetInstance().PickUpItem(this.gameObject);
+            // communicate with the interaction manager so that it stops looking for new things to hover while object is held
+            InteractionManager.GetInstance().PickUpItem(gameObject);
 
+            // if stationery item is grabbed, call event that enabled pencil detectors for documents
+            if (gameObject.CompareTag("Stationery"))
+            {
+                EventManager.GetInstance().EnterDrawingMode();
+            }
+            
             // store position of the object before the grab incase the player tries to place it somewhere they can't (only used for holdclick controls)
             grabOriginPos = transform.position;
 
-            Vector3 heightAdjustedPos = new Vector3(transform.position.x, holdHeight, transform.position.z);
+            Vector3 heightAdjustedPos = new Vector3(transform.position.x, transform.position.y + holdHeight, transform.position.z);
 
             // raise object to hold height
             LerpObjectTransform(heightAdjustedPos, heldOrientation, 0.05f, false); // using StartCoroutine(LerpObjectTransform(heightAdjustedPos)); makes the object flicker when picked up
@@ -151,6 +158,9 @@ public class Holdable : MonoBehaviour, IHoldable
                 StartCoroutine(LerpObjectTransform(placementPos, defaultOrientation, 0.1f, true));
 
                 RotateObject(defaultOrientation);
+
+                // always disable drawing mode when object is released just in case the released object was stationery
+                EventManager.GetInstance().ExitDrawingMode();
 
                 isHeld = false;
             }
@@ -262,7 +272,7 @@ public class Holdable : MonoBehaviour, IHoldable
                 
                 //Debug.Log("All points are valid, object being placed");
 
-                placementPos = new Vector3(transform.position.x, 5, this.transform.position.z);
+                placementPos = new Vector3(transform.position.x, 5, transform.position.z);
 
                 // if atleast one boundary point's ray hit a document
                 if (documentPoints > 0)
@@ -275,17 +285,8 @@ public class Holdable : MonoBehaviour, IHoldable
             else
             {
                 //Debug.Log($"{this.gameObject.name} only has {validPoints}/{objectBoundaries.Count} valid boundary checks, it cannot be placed here");
-
-                // if using hold click controls, send object back to where it was picked up from
-                if (InputManager.GetInstance().GetClickControlsStatus())
-                {
-                    ReturnHeldObject();
-                }
-                // if using toggle click controls, signal a red flash for incorrect placement
-                else
-                {
-                    Flash();
-                }
+                
+                Flash();
             }
         }
         else
@@ -318,9 +319,10 @@ public class Holdable : MonoBehaviour, IHoldable
         objectRenderer.material.color = originalColor;
     }
 
-    public void SetFollowStatus(bool status)
+    public void SetFollowStatus(bool status, bool heightOnly)
     {
         canFollow = status;
+        canFollowHeightOnly = heightOnly;
     }
 
     private void DragObject()
@@ -335,10 +337,18 @@ public class Holdable : MonoBehaviour, IHoldable
 
             followPos = hit.point;
 
-            Vector3 hoverAdjusted = new Vector3(followPos.x, followPos.y + holdHeight, followPos.z);
+            if (!canFollowHeightOnly)
+            {
+                Vector3 hoverAdjusted = new Vector3(followPos.x, followPos.y + holdHeight, followPos.z);
 
-            transform.position = Vector3.SmoothDamp(transform.position, hoverAdjusted, ref velocity, followTime);
+                transform.position = Vector3.SmoothDamp(transform.position, hoverAdjusted, ref velocity, followTime);
+            }
+            else
+            {
+                Vector3 heightTarget = new Vector3(transform.position.x, followPos.y + holdHeight, transform.position.z);
 
+                transform.position = Vector3.SmoothDamp(transform.position, heightTarget, ref velocity, followTime);
+            }
         }
     }
 }
