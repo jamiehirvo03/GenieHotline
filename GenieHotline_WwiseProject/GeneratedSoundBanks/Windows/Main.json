@@ -10,10 +10,324 @@
     "Type": "User",
     "GUID": "{5DAA337E-41F6-4ED6-92E2-3C9E8AC5DDF0}",
     "Language": "SFX",
-    "Hash": "{796D42D9-180A-7010-0DB1-554A9E04AC79}",
+    "Hash": "{4E67F87F-6159-5827-CD97-ACC9D6B695B5}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
+    "Media": [
+     {
+      "Id": "50351141",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\DSGNDron_EMF_Designed_Drone_Ambience_Forbidden_Cave.wav",
+      "CachePath": "46/{462177C9-5510-678F-681D-290184B80FB8}.wem"
+     },
+     {
+      "Id": "54136699",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\MECHSwtch_OscillatorSwitchContactMic_SanojSounds_DolphinEar-2496-082.wav",
+      "CachePath": "1A/{1AD14AEC-1E8A-F987-2DC1-3AF65045F4E5}.wem"
+     },
+     {
+      "Id": "78110743",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\UIMisc_User Interface Vocalisation, Robotic, Futuristic,_344 Audio_Organic User Interface_12.wav",
+      "CachePath": "9B/{9BE218B5-029C-69B9-12C3-D21B992D3727}.wem"
+     },
+     {
+      "Id": "94884165",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\Potato Gun Shot Without Canon MS.wav",
+      "CachePath": "04/{046F69A5-22F1-3766-0044-6C900C0542E9}.wem"
+     },
+     {
+      "Id": "107547032",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\0001_Pencil_Draw_Circles.wav",
+      "CachePath": "19/{19622A6F-DD92-C343-1C4D-FB8BB7D9FAE6}.wem"
+     },
+     {
+      "Id": "108761290",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\0046_Papers_crumple.wav",
+      "CachePath": "B7/{B71A6931-47B1-0C0A-20FF-EDB0120A091A}.wem"
+     },
+     {
+      "Id": "161052078",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\MECHClik_Tools Metal Snapping_JSE_IR_01_Mono.wav",
+      "CachePath": "25/{25C534F7-A7C7-3C49-4598-030FD5A852C5}.wem"
+     },
+     {
+      "Id": "178383177",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\Flip_Phone_Keypad_0_Zero.wav",
+      "CachePath": "92/{92755EDB-993B-7533-F5E7-2E6C2A6F29F0}.wem"
+     },
+     {
+      "Id": "179164098",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\GAMEVideo_Pressing SNES Start Button 4_RogueWaves_SuperCart.wav",
+      "CachePath": "CF/{CF17051B-6C39-2EFE-7BF0-F8C842041922}.wem"
+     },
+     {
+      "Id": "212319213",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\whispering music.wav",
+      "CachePath": "3E/{3E2FFED5-55A4-FDAF-61B9-91EECB405B95}.wem"
+     },
+     {
+      "Id": "269483868",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\0001_Pencil_Draw_Circles.wav",
+      "CachePath": "9A/{9AD8CB67-11D1-CBB1-FE15-FC58D6F8A0C6}.wem"
+     },
+     {
+      "Id": "285207910",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\Bluezone_BC0285_afterlife_ambient_synth_melodic_texture_008.wav",
+      "CachePath": "97/{97BCF5AC-4541-1319-1FBA-5B26B0AF41AB}.wem"
+     },
+     {
+      "Id": "326157416",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\SBvfe1_Door Handle D 002.wav",
+      "CachePath": "63/{63CCDDD9-1597-114E-E698-35D4715325AD}.wem"
+     },
+     {
+      "Id": "346242455",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\freesound_community-pencil-erasing-73587.wav",
+      "CachePath": "25/{25FDE126-E4F9-22D4-958C-F060855A9D6F}.wem"
+     },
+     {
+      "Id": "355844676",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\SBve_Fiat 500 Interior Drive 002.wav",
+      "CachePath": "C9/{C98062B6-7305-F9F8-C0B8-BF31F6F8F3D4}.wem"
+     },
+     {
+      "Id": "374855123",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\AMBDsgn_Underwater Echoes & Booms, Ominous, Ringing_344 Audio_Geophonic Design.wav",
+      "CachePath": "25/{25B3E012-4424-C8E2-9CCF-541391DBC041}.wem"
+     },
+     {
+      "Id": "387279336",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\handling_coins_7.wav",
+      "CachePath": "3B/{3B65E1FE-F9CE-8B61-2B1C-BC5DABACC194}.wem"
+     },
+     {
+      "Id": "412637124",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\freesound_community-pencil-erasing-73587.wav",
+      "CachePath": "42/{4236D6E1-1883-2917-539C-0F73A2E7E94A}.wem"
+     },
+     {
+      "Id": "423358917",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\Bluezone_BC0288_combat_drone_texture_scan_001_03.wav",
+      "CachePath": "18/{18BCF30B-32CA-EB89-D60A-94949F38DE6D}.wem"
+     },
+     {
+      "Id": "528718081",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\SHELVE Open Close Soft 01.wav",
+      "CachePath": "4D/{4D5B5CA3-2093-994E-76C1-7E47EED2B3A5}.wem"
+     },
+     {
+      "Id": "541759766",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\SHELVE Open Close Soft 01.wav",
+      "CachePath": "E5/{E5680078-C203-A3D9-CDFE-18B4F5CBF900}.wem"
+     },
+     {
+      "Id": "574183823",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\SBve_Fiat 500 Interior Drive 002.wav",
+      "CachePath": "87/{87EDEAFD-2991-2ECF-759C-A9EEF158C422}.wem"
+     },
+     {
+      "Id": "583338307",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\0046_Papers_crumple.wav",
+      "CachePath": "19/{196CC0F4-B19C-CE72-5BA3-BB4EC7F5D895}.wem"
+     },
+     {
+      "Id": "588815161",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\Page_Turn_14.wav",
+      "CachePath": "2C/{2C8C8480-69DB-B66A-6B04-60EA18D00124}.wem"
+     },
+     {
+      "Id": "681437412",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\freesound_community-pencil-erasing-73587.wav",
+      "CachePath": "7E/{7E5883DF-0535-68F2-8084-0BB4FCC35422}.wem"
+     },
+     {
+      "Id": "720987331",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\ambience cot, air conditioning running, slight pulsating feel from AC unit as it runs, pressure release somewhere in the distance.wav",
+      "CachePath": "5D/{5DBC6931-6A85-067E-427B-33268DF3C2EC}.wem"
+     },
+     {
+      "Id": "757708411",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\BOTTLE Glass Open Scratch 01.wav",
+      "CachePath": "50/{50052543-A75D-F935-8A87-89DE1A3EBA30}.wem"
+     },
+     {
+      "Id": "765289598",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\DSGNDron_Sci-Fi Pad Digital Fallen Angel_SYSO_SYSO018.wav",
+      "CachePath": "C3/{C3CBA2D5-9AD4-A525-86E0-DBD17B0AE609}.wem"
+     },
+     {
+      "Id": "779934120",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\DSGNDron_Mystery Bells_JSE_CD.wav",
+      "CachePath": "C5/{C5A8C306-1A76-6757-06AD-B6B68CABB438}.wem"
+     },
+     {
+      "Id": "787760558",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\freesound_community-dial-tone-26684.wav",
+      "CachePath": "73/{73EFDC23-8EE1-A333-E3BB-048D17399C26}.wem"
+     },
+     {
+      "Id": "824329354",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\Dark Drone Deep Waves Of Darkness.wav",
+      "CachePath": "27/{276EC543-E09B-D265-6F60-C77FF2B2233F}.wem"
+     },
+     {
+      "Id": "841006072",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\BOTTLE Glass Open Scratch 01.wav",
+      "CachePath": "B2/{B24A6556-2B47-E460-836F-A8F17F352C14}.wem"
+     },
+     {
+      "Id": "856068374",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\Bluezone_BC0273_eternity_synth_chimes_texture_001.wav",
+      "CachePath": "8F/{8FC070C5-428D-1C50-FD8C-B06C497B0F0C}.wem"
+     },
+     {
+      "Id": "876403879",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\INDUSTRIAL, Ironworks - 07 - Oxygen compressors shop - Oxygen compressor 04.wav",
+      "CachePath": "1B/{1B78841A-9DF9-7A75-C66A-F75A92D6E059}.wem"
+     },
+     {
+      "Id": "901212048",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\0046_Papers_crumple.wav",
+      "CachePath": "7E/{7E84223A-33B9-BA3F-A951-A6EF01B9CFF0}.wem"
+     },
+     {
+      "Id": "930881197",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\Upright piano_Fx_Transition_Tension-008-02.wav",
+      "CachePath": "48/{480AC1CB-E24E-561C-7683-CE101CE2D7CD}.wem"
+     },
+     {
+      "Id": "969931113",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\MenuSound_DDM23.1_Wav.wav",
+      "CachePath": "FD/{FDDA13EA-D5DF-CD72-0619-15728AB20F1F}.wem"
+     },
+     {
+      "Id": "1049335126",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\0001_Pencil_Draw_Circles.wav",
+      "CachePath": "DC/{DCF821BC-6521-FEE8-B7F5-149C82518134}.wem"
+     },
+     {
+      "Id": "1052581123",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\Ambience\\oxidvideos-book-closing-466850.wav",
+      "CachePath": "27/{27673367-AC16-9A6A-3AFD-179BF612D8CF}.wem"
+     }
+    ],
     "Events": [
      {
       "Id": "499186551",
@@ -22,8 +336,13 @@
       "GUID": "{1EDBA230-111E-471D-92B5-A2BDB5A4BC92}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.588002",
+      "DurationMax": "0.6600099",
+      "MediaRefs": [
+       {
+        "Id": "1052581123"
+       }
+      ]
      },
      {
       "Id": "720949252",
@@ -32,8 +351,13 @@
       "GUID": "{6B755281-D1D0-4FED-8584-1E39F53D1E1F}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.6720138",
+      "DurationMax": "0.82258093",
+      "MediaRefs": [
+       {
+        "Id": "588815161"
+       }
+      ]
      },
      {
       "Id": "3040620466",
@@ -42,8 +366,13 @@
       "GUID": "{A10B7923-42CA-410A-AA71-F0F8CA647C77}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.64702",
+      "DurationMax": "0.72625536",
+      "MediaRefs": [
+       {
+        "Id": "841006072"
+       }
+      ]
      },
      {
       "Id": "1621279685",
@@ -52,8 +381,13 @@
       "GUID": "{70F5F9C0-7173-4BBE-9AEA-BBB4132FFB0E}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.93230385",
+      "DurationMax": "1.0464756",
+      "MediaRefs": [
+       {
+        "Id": "583338307"
+       }
+      ]
      },
      {
       "Id": "3935454546",
@@ -62,8 +396,13 @@
       "GUID": "{47402614-A5EF-4DD0-87BF-05173B0DADE7}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.66906",
+      "DurationMax": "0.75099444",
+      "MediaRefs": [
+       {
+        "Id": "901212048"
+       }
+      ]
      },
      {
       "Id": "3595363302",
@@ -72,8 +411,13 @@
       "GUID": "{E373ECBE-E848-42D6-9840-6429CF539D8D}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.59491",
+      "DurationMax": "0.59491",
+      "MediaRefs": [
+       {
+        "Id": "757708411"
+       }
+      ]
      },
      {
       "Id": "854908225",
@@ -82,8 +426,43 @@
       "GUID": "{0F52A9FB-D146-4E6D-B01C-141BC6022F6F}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.84134",
+      "DurationMax": "0.84134",
+      "MediaRefs": [
+       {
+        "Id": "108761290"
+       }
+      ]
+     },
+     {
+      "Id": "3290728922",
+      "Name": "Play_Catalogue_Purchase_Failure",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayOnce\\Play_Catalogue_Purchase_Failure",
+      "GUID": "{78AE3FC6-8450-4083-9F56-C2EEFB2BD698}",
+      "Color": "2",
+      "DurationType": "OneShot",
+      "DurationMin": "0.23541",
+      "DurationMax": "0.23541",
+      "MediaRefs": [
+       {
+        "Id": "423358917"
+       }
+      ]
+     },
+     {
+      "Id": "2793945333",
+      "Name": "Play_Catalogue_Purchase_Success",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayOnce\\Play_Catalogue_Purchase_Success",
+      "GUID": "{7F1A16E4-7F67-487E-8DF5-2DD4E6B57FDF}",
+      "Color": "2",
+      "DurationType": "OneShot",
+      "DurationMin": "0.4786032",
+      "DurationMax": "0.53721404",
+      "MediaRefs": [
+       {
+        "Id": "387279336"
+       }
+      ]
      },
      {
       "Id": "2462203239",
@@ -92,8 +471,13 @@
       "GUID": "{206E351C-E726-433B-B988-C81E3B9F74AE}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "5.1478896",
+      "DurationMax": "5.1478896",
+      "MediaRefs": [
+       {
+        "Id": "930881197"
+       }
+      ]
      },
      {
       "Id": "454216788",
@@ -102,8 +486,13 @@
       "GUID": "{BFBFCA90-3AFD-4194-A535-16A5D880B324}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "9.909368",
+      "DurationMax": "9.909368",
+      "MediaRefs": [
+       {
+        "Id": "856068374"
+       }
+      ]
      },
      {
       "Id": "3650260216",
@@ -112,8 +501,13 @@
       "GUID": "{1ABCFCB7-5C72-4E3F-B436-43C96D09A243}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.44439495",
+      "DurationMax": "0.44439495",
+      "MediaRefs": [
+       {
+        "Id": "423358917"
+       }
+      ]
      },
      {
       "Id": "2818358958",
@@ -122,8 +516,13 @@
       "GUID": "{34015FFC-F48B-4248-BC68-F4DFD12CF4B7}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.25803",
+      "DurationMax": "0.3068511",
+      "MediaRefs": [
+       {
+        "Id": "528718081"
+       }
+      ]
      },
      {
       "Id": "181601357",
@@ -132,8 +531,13 @@
       "GUID": "{1DEA431B-5F5C-4189-9434-DF55FCC864E7}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.3194666",
+      "DurationMax": "0.3194666",
+      "MediaRefs": [
+       {
+        "Id": "541759766"
+       }
+      ]
      },
      {
       "Id": "1072749503",
@@ -142,8 +546,13 @@
       "GUID": "{FFF66E13-4B10-47B9-A769-045F421E5903}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.91248304",
+      "DurationMax": "0.91248304",
+      "MediaRefs": [
+       {
+        "Id": "355844676"
+       }
+      ]
      },
      {
       "Id": "3007762542",
@@ -152,8 +561,13 @@
       "GUID": "{63AEF643-9F8F-4C42-9EE3-854A432C78FF}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.60017186",
+      "DurationMax": "0.60017186",
+      "MediaRefs": [
+       {
+        "Id": "574183823"
+       }
+      ]
      },
      {
       "Id": "2016572795",
@@ -162,18 +576,28 @@
       "GUID": "{4A977ABF-32BF-41D9-8510-DD6B486617F8}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.3850999",
+      "DurationMax": "0.43226",
+      "MediaRefs": [
+       {
+        "Id": "178383177"
+       }
+      ]
      },
      {
-      "Id": "1459890156",
-      "Name": "Play_StampPress",
-      "ObjectPath": "\\Events\\Default Work Unit\\PlayOnce\\Play_StampPress",
+      "Id": "4258365087",
+      "Name": "Play_Stamp_Press",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayOnce\\Play_Stamp_Press",
       "GUID": "{91EAC67F-2FFB-451E-AA3D-A0284626B2A4}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.21010244",
+      "DurationMax": "0.23583202",
+      "MediaRefs": [
+       {
+        "Id": "326157416"
+       }
+      ]
      },
      {
       "Id": "3273304499",
@@ -182,8 +606,16 @@
       "GUID": "{7FF7C618-8F40-4F1E-9B11-CF4A7F493D38}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.97843266",
+      "DurationMax": "0.97843266",
+      "MediaRefs": [
+       {
+        "Id": "94884165"
+       },
+       {
+        "Id": "876403879"
+       }
+      ]
      },
      {
       "Id": "2283850852",
@@ -192,8 +624,28 @@
       "GUID": "{C69AE2C6-73BB-4A6F-BB10-45C0696468AB}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.3225324",
+      "DurationMax": "0.36203033",
+      "MediaRefs": [
+       {
+        "Id": "54136699"
+       }
+      ]
+     },
+     {
+      "Id": "981232129",
+      "Name": "Play_Tube_InsertCapsule",
+      "ObjectPath": "\\Events\\Default Work Unit\\PlayOnce\\Play_Tube_InsertCapsule",
+      "GUID": "{507E4EA5-E7F8-405C-B92A-1AB1C9A9C468}",
+      "Color": "2",
+      "DurationType": "OneShot",
+      "DurationMin": "0.5357003",
+      "DurationMax": "0.6370587",
+      "MediaRefs": [
+       {
+        "Id": "161052078"
+       }
+      ]
      },
      {
       "Id": "996302017",
@@ -202,8 +654,13 @@
       "GUID": "{E2CD7DBF-1F0E-48CF-B5EA-E01B73E862BB}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.35615522",
+      "DurationMax": "0.39977077",
+      "MediaRefs": [
+       {
+        "Id": "179164098"
+       }
+      ]
      },
      {
       "Id": "2988253",
@@ -212,8 +669,13 @@
       "GUID": "{98B03A17-94CF-4FE1-ADEA-CA442AF0FDFF}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMin": "0.2556861",
+      "DurationMax": "0.28699797",
+      "MediaRefs": [
+       {
+        "Id": "78110743"
+       }
+      ]
      },
      {
       "Id": "842017663",
@@ -222,16 +684,13 @@
       "GUID": "{5A49C3D3-54BC-4019-AE20-B3D1F4B56DA2}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
-     },
-     {
-      "Id": "2021182656",
-      "Name": "Start_Ambience_Flashback",
-      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Ambience_Flashback\\Start_Ambience_Flashback",
-      "GUID": "{E45D9ABD-75FF-4CE7-8625-C615AB70BE64}",
-      "Color": "4",
-      "DurationType": "Infinite"
+      "DurationMin": "0.11322441",
+      "DurationMax": "0.11322441",
+      "MediaRefs": [
+       {
+        "Id": "969931113"
+       }
+      ]
      },
      {
       "Id": "3614299096",
@@ -239,7 +698,12 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Ambience_Menu\\Start_Ambience_Menu",
       "GUID": "{FB896350-49F3-4F21-BD68-73C9D3BDDFFC}",
       "Color": "4",
-      "DurationType": "Infinite"
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "50351141"
+       }
+      ]
      },
      {
       "Id": "1564491801",
@@ -247,7 +711,49 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Ambience_Office\\Start_Ambience_Office",
       "GUID": "{B79B9801-927B-4B36-97DB-C8470D1B1B28}",
       "Color": "4",
-      "DurationType": "Infinite"
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "720987331"
+       }
+      ]
+     },
+     {
+      "Id": "233265485",
+      "Name": "Start_Ambience_Switch",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Ambience_Switch\\Start_Ambience_Switch",
+      "GUID": "{855F90FF-0C16-4793-A989-714AC29C0FF7}",
+      "Color": "17",
+      "DurationType": "Infinite",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "4022883280",
+         "Id": "1547173777",
+         "GUID": "{23DB4F01-A515-416E-B35A-BB238BE3B934}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "720987331"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "4022883280",
+         "Id": "3374585465",
+         "GUID": "{508BC023-460B-458A-87F2-B80419AA5B49}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "50351141"
+         }
+        ]
+       }
+      ]
      },
      {
       "Id": "1552213880",
@@ -255,7 +761,12 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_EndOfDayScreen\\Start_Music_EndOfDayScreen",
       "GUID": "{895262F5-5DB2-43F7-ACFE-AED63F97EB84}",
       "Color": "11",
-      "DurationType": "Infinite"
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "212319213"
+       }
+      ]
      },
      {
       "Id": "2666298890",
@@ -263,7 +774,12 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_EndOfWeekScreen\\Start_Music_EndOfWeekScreen",
       "GUID": "{FFDA043A-75FA-4551-BDF6-07786342FFED}",
       "Color": "11",
-      "DurationType": "Infinite"
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "285207910"
+       }
+      ]
      },
      {
       "Id": "323364298",
@@ -271,7 +787,25 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_FiredScreen\\Start_Music_FiredScreen",
       "GUID": "{C9C85943-9443-43DE-BED5-C74C1A69A313}",
       "Color": "11",
-      "DurationType": "Infinite"
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "824329354"
+       }
+      ]
+     },
+     {
+      "Id": "3485806413",
+      "Name": "Start_Music_Flashback",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_Flashback\\Start_Music_Flashback",
+      "GUID": "{E45D9ABD-75FF-4CE7-8625-C615AB70BE64}",
+      "Color": "11",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "779934120"
+       }
+      ]
      },
      {
       "Id": "2689728968",
@@ -279,7 +813,12 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_MainMenu\\Start_Music_MainMenu",
       "GUID": "{7ADBCCAA-63A7-4EB4-8C6F-B768B9369715}",
       "Color": "11",
-      "DurationType": "Infinite"
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "765289598"
+       }
+      ]
      },
      {
       "Id": "3116824821",
@@ -287,23 +826,170 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_PauseMenu\\Start_Music_PauseMenu",
       "GUID": "{95C6EEBD-9768-467B-8CCC-7E1715AB1570}",
       "Color": "11",
-      "DurationType": "Infinite"
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "374855123"
+       }
+      ]
      },
      {
-      "Id": "3245561372",
-      "Name": "Strop_Ambience_Flashback",
-      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Ambience_Flashback\\Strop_Ambience_Flashback",
-      "GUID": "{FA3653D1-74A7-4832-8011-1212A5ACCFC4}",
-      "Color": "4",
-      "MaxAttenuation": "0",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "Id": "3014635026",
+      "Name": "Start_Music_Switch",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_Switch\\Start_Music_Switch",
+      "GUID": "{A7F81BFB-60DA-48FD-8AA3-103E37D1FDB5}",
+      "Color": "24",
+      "DurationType": "Infinite",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "501015105",
+         "Id": "3604647259",
+         "GUID": "{840C3805-A625-4CD8-B676-A5BE652F0E24}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "765289598"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "501015105",
+         "Id": "359747000",
+         "GUID": "{47660510-56A7-4284-BD19-A655EFD88A63}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "779934120"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "501015105",
+         "Id": "89505537",
+         "GUID": "{D69B8130-1F10-4B68-8D46-C6D37F1A13F4}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "765289598"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "501015105",
+         "Id": "3494343696",
+         "GUID": "{C2315338-6739-4F1E-9FFE-86A9689E88E6}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "374855123"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "501015105",
+         "Id": "533999875",
+         "GUID": "{C40E5C46-5B56-49B7-9051-18DE102E842F}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "824329354"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "501015105",
+         "Id": "929856315",
+         "GUID": "{20367589-FDE6-47C0-89AA-F7166501B842}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "285207910"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "501015105",
+         "Id": "393302987",
+         "GUID": "{EC2AA2B3-CA1A-47BD-BD48-A982BBA4A1E1}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "212319213"
+         }
+        ]
+       }
+      ]
      },
      {
-      "Id": "128549500",
-      "Name": "Strop_Ambience_Menu",
-      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Ambience_Menu\\Strop_Ambience_Menu",
+      "Id": "3244611396",
+      "Name": "Start_SFX_DialTone",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\SFX_DialTone\\Start_SFX_DialTone",
+      "GUID": "{0EDF0BFF-2B97-4906-A24B-CD799242DFBB}",
+      "Color": "2",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "787760558"
+       }
+      ]
+     },
+     {
+      "Id": "2987527580",
+      "Name": "Start_SFX_Drawing",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\SFX_Drawing\\Start_SFX_Drawing",
+      "GUID": "{603E38FF-AD54-4AE9-9F49-CB2E245F3D52}",
+      "Color": "2",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "107547032"
+       },
+       {
+        "Id": "269483868"
+       },
+       {
+        "Id": "1049335126"
+       }
+      ]
+     },
+     {
+      "Id": "2956194057",
+      "Name": "Start_SFX_Erasing",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\SFX_Erasing\\Start_SFX_Erasing",
+      "GUID": "{A84DDE48-F110-4AF2-8B47-33939DBDDE5E}",
+      "Color": "2",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "346242455"
+       },
+       {
+        "Id": "412637124"
+       },
+       {
+        "Id": "681437412"
+       }
+      ]
+     },
+     {
+      "Id": "2613111774",
+      "Name": "Stop_Ambience_Menu",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Ambience_Menu\\Stop_Ambience_Menu",
       "GUID": "{C66FB48B-CB5B-43AD-81DF-FC4FE843BE07}",
       "Color": "4",
       "MaxAttenuation": "0",
@@ -312,9 +998,9 @@
       "DurationMax": "0"
      },
      {
-      "Id": "1109124989",
-      "Name": "Strop_Ambience_Office",
-      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Ambience_Office\\Strop_Ambience_Office",
+      "Id": "565355115",
+      "Name": "Stop_Ambience_Office",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Ambience_Office\\Stop_Ambience_Office",
       "GUID": "{B610158E-5047-48C1-B2CD-4C03CC699CB1}",
       "Color": "4",
       "MaxAttenuation": "0",
@@ -323,9 +1009,20 @@
       "DurationMax": "0"
      },
      {
-      "Id": "1631940956",
-      "Name": "Strop_Music_EndOfDayScreen",
-      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_EndOfDayScreen\\Strop_Music_EndOfDayScreen",
+      "Id": "575787307",
+      "Name": "Stop_Ambience_Switch",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Ambience_Switch\\Stop_Ambience_Switch",
+      "GUID": "{7D826DD5-B333-48E5-B691-1EC27F82987E}",
+      "Color": "17",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2617724742",
+      "Name": "Stop_Music_EndOfDayScreen",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_EndOfDayScreen\\Stop_Music_EndOfDayScreen",
       "GUID": "{8E228FA3-B8C8-49D5-8580-D7EC2C7E38E5}",
       "Color": "11",
       "MaxAttenuation": "0",
@@ -334,9 +1031,9 @@
       "DurationMax": "0"
      },
      {
-      "Id": "1726739174",
-      "Name": "Strop_Music_EndOfWeekScreen",
-      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_EndOfWeekScreen\\Strop_Music_EndOfWeekScreen",
+      "Id": "2091343604",
+      "Name": "Stop_Music_EndOfWeekScreen",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_EndOfWeekScreen\\Stop_Music_EndOfWeekScreen",
       "GUID": "{F05A0CE2-4BF0-4CE8-AFFD-ECD285DB660F}",
       "Color": "11",
       "MaxAttenuation": "0",
@@ -345,9 +1042,9 @@
       "DurationMax": "0"
      },
      {
-      "Id": "2885020430",
-      "Name": "Strop_Music_FiredScreen",
-      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_FiredScreen\\Strop_Music_FiredScreen",
+      "Id": "3365442296",
+      "Name": "Stop_Music_FiredScreen",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_FiredScreen\\Stop_Music_FiredScreen",
       "GUID": "{A384050C-A5D6-4791-939A-E30CAC5C077F}",
       "Color": "11",
       "MaxAttenuation": "0",
@@ -356,9 +1053,20 @@
       "DurationMax": "0"
      },
      {
-      "Id": "1360147972",
-      "Name": "Strop_Music_MainMenu",
-      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_MainMenu\\Strop_Music_MainMenu",
+      "Id": "968897407",
+      "Name": "Stop_Music_Flashback",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_Flashback\\Stop_Music_Flashback",
+      "GUID": "{FA3653D1-74A7-4832-8011-1212A5ACCFC4}",
+      "Color": "11",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "3152554426",
+      "Name": "Stop_Music_MainMenu",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_MainMenu\\Stop_Music_MainMenu",
       "GUID": "{E7F01009-228A-47B1-94CC-8F7BB64E8F3D}",
       "Color": "11",
       "MaxAttenuation": "0",
@@ -367,11 +1075,55 @@
       "DurationMax": "0"
      },
      {
-      "Id": "2151063913",
-      "Name": "Strop_Music_PauseMenu",
-      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_PauseMenu\\Strop_Music_PauseMenu",
+      "Id": "2315891651",
+      "Name": "Stop_Music_PauseMenu",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_PauseMenu\\Stop_Music_PauseMenu",
       "GUID": "{4DD8C63C-61FE-4EA2-82EC-90EDA9F917ED}",
       "Color": "11",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2505149896",
+      "Name": "Stop_Music_Switch",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\Music_Switch\\Stop_Music_Switch",
+      "GUID": "{EF357D7A-3597-4ED9-AA86-18E1FC14744F}",
+      "Color": "24",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2548240182",
+      "Name": "Stop_SFX_DialTone",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\SFX_DialTone\\Stop_SFX_DialTone",
+      "GUID": "{173B554B-5DC0-4CE0-A79C-7F3DD741DE75}",
+      "Color": "2",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "1717544306",
+      "Name": "Stop_SFX_Drawing",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\SFX_Drawing\\Stop_SFX_Drawing",
+      "GUID": "{1B84EB96-8F4F-4DD7-A0AC-E3A82EF39264}",
+      "Color": "2",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2988715615",
+      "Name": "Stop_SFX_Erasing",
+      "ObjectPath": "\\Events\\Default Work Unit\\Loop\\SFX_Erasing\\Stop_SFX_Erasing",
+      "GUID": "{C94FCE76-6925-45EF-B892-67AA981F920F}",
+      "Color": "2",
       "MaxAttenuation": "0",
       "DurationType": "OneShot",
       "DurationMin": "0",
@@ -380,17 +1132,61 @@
     ],
     "SwitchGroups": [
      {
+      "Id": "501015105",
+      "Name": "MusicTypes",
+      "ObjectPath": "\\Switches\\Default Work Unit\\MusicTypes",
+      "GUID": "{E04B8F4F-BCE6-4F8F-A120-11D07551F862}",
+      "Switches": [
+       {
+        "Id": "89505537",
+        "Name": "Gameplay",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MusicTypes\\Gameplay",
+        "GUID": "{D69B8130-1F10-4B68-8D46-C6D37F1A13F4}"
+       },
+       {
+        "Id": "359747000",
+        "Name": "Flashback",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MusicTypes\\Flashback",
+        "GUID": "{47660510-56A7-4284-BD19-A655EFD88A63}"
+       },
+       {
+        "Id": "393302987",
+        "Name": "EndOfDayScreen",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MusicTypes\\EndOfDayScreen",
+        "GUID": "{EC2AA2B3-CA1A-47BD-BD48-A982BBA4A1E1}"
+       },
+       {
+        "Id": "533999875",
+        "Name": "FiredScreen",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MusicTypes\\FiredScreen",
+        "GUID": "{C40E5C46-5B56-49B7-9051-18DE102E842F}"
+       },
+       {
+        "Id": "929856315",
+        "Name": "EndOfWeekScreen",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MusicTypes\\EndOfWeekScreen",
+        "GUID": "{20367589-FDE6-47C0-89AA-F7166501B842}"
+       },
+       {
+        "Id": "3494343696",
+        "Name": "PauseMenu",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MusicTypes\\PauseMenu",
+        "GUID": "{C2315338-6739-4F1E-9FFE-86A9689E88E6}"
+       },
+       {
+        "Id": "3604647259",
+        "Name": "MainMenu",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MusicTypes\\MainMenu",
+        "GUID": "{840C3805-A625-4CD8-B676-A5BE652F0E24}"
+       }
+      ]
+     },
+     {
       "Id": "4022883280",
       "Name": "AmbienceTypes",
       "ObjectPath": "\\Switches\\Default Work Unit\\AmbienceTypes",
       "GUID": "{9149812A-CCC2-4238-A055-2E81AE15B420}",
       "Switches": [
-       {
-        "Id": "359747000",
-        "Name": "Flashback",
-        "ObjectPath": "\\Switches\\Default Work Unit\\AmbienceTypes\\Flashback",
-        "GUID": "{41E257FC-72B2-43AE-B646-F209A5B53BCE}"
-       },
        {
         "Id": "1547173777",
         "Name": "Office",
@@ -398,9 +1194,9 @@
         "GUID": "{23DB4F01-A515-416E-B35A-BB238BE3B934}"
        },
        {
-        "Id": "2607556080",
-        "Name": "Menu",
-        "ObjectPath": "\\Switches\\Default Work Unit\\AmbienceTypes\\Menu",
+        "Id": "3374585465",
+        "Name": "InMenu",
+        "ObjectPath": "\\Switches\\Default Work Unit\\AmbienceTypes\\InMenu",
         "GUID": "{508BC023-460B-458A-87F2-B80419AA5B49}"
        }
       ]
@@ -408,6 +1204,6 @@
     ]
    }
   ],
-  "FileHash": "{6B7AB7A0-7332-7E56-3D6C-881D31F70F95}"
+  "FileHash": "{6D62394C-3E34-3178-A288-73B6E1499764}"
  }
 }

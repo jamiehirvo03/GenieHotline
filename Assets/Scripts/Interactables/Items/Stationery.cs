@@ -48,11 +48,13 @@ public class Stationery : MonoBehaviour, IInteractable
                     if (!inDrawingRange)
                     {
                         GetComponent<IHoldable>().Release();
+                        AudioManager.GetInstance().AudioEvent("Play_Object_PutDown", gameObject);
                     }
                 }
                 else
                 {
                     GetComponent<IHoldable>().Grab();
+                    AudioManager.GetInstance().AudioEvent("Play_Object_PickUp", gameObject);
                 }
                     break;
 
@@ -62,15 +64,18 @@ public class Stationery : MonoBehaviour, IInteractable
                     if (inDrawingRange)
                     {
                         StartCoroutine(StampMotion());
+                        AudioManager.GetInstance().AudioEvent("Play_Stamp_Press", gameObject);
                     }
                     else
                     {
                         GetComponent<IHoldable>().Release();
+                        AudioManager.GetInstance().AudioEvent("Play_Object_PutDown", gameObject);
                     }
                 }
                 else
                 {
                     GetComponent<IHoldable>().Grab();
+                    AudioManager.GetInstance().AudioEvent("Play_Object_PickUp", gameObject);
                 }
                 break;
         }
@@ -202,7 +207,16 @@ public class Stationery : MonoBehaviour, IInteractable
 
     private void StartDrawing()
     {
-        Ray ray = new Ray(tipOrigin.transform.position, tipOrigin.transform.forward);
+        if (selectedType == StationeryType.pencil)
+        {
+            AudioManager.GetInstance().AudioEvent("Start_SFX_Drawing", gameObject);
+        }
+        else if (selectedType == StationeryType.eraser)
+        {
+            AudioManager.GetInstance().AudioEvent("Start_SFX_Erasing", gameObject);
+        }
+
+            Ray ray = new Ray(tipOrigin.transform.position, tipOrigin.transform.forward);
         Debug.DrawRay(tipOrigin.transform.position, tipOrigin.transform.forward);
 
         if (Physics.Raycast(ray, out RaycastHit hit, defaultHoldHeight))
@@ -219,6 +233,15 @@ public class Stationery : MonoBehaviour, IInteractable
 
     private void StopDrawing()
     {
+        if (selectedType == StationeryType.pencil)
+        {
+            AudioManager.GetInstance().AudioEvent("Stop_SFX_Drawing", gameObject);
+        }
+        else if (selectedType == StationeryType.eraser)
+        {
+            AudioManager.GetInstance().AudioEvent("Stop_SFX_Erasing", gameObject);
+        }
+
         isDrawing = false;
 
         Debug.Log("Stop Drawing");

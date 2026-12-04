@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using Unity.VisualScripting;
 
 public class UIManager : MonoBehaviour
 {
@@ -10,6 +11,9 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject gameplayUI;
     [SerializeField] private GameObject barHUD;
 
+    [SerializeField] private GameObject pauseMenu;
+    [HideInInspector] public bool isGamePaused;
+
     [SerializeField] private GameObject debugMenuToggle;
     [SerializeField] private GameObject debugPanel;
 
@@ -17,7 +21,6 @@ public class UIManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI primaryLabel;
     [SerializeField] private GameObject secondaryPanel;
     [SerializeField] private TextMeshProUGUI secondaryLabel;
-
     [SerializeField] private TextMeshProUGUI currentItem;
  
     [Header("End-Of-Day Report UI")]
@@ -63,6 +66,7 @@ public class UIManager : MonoBehaviour
         debugPanel.SetActive(false);
         gameplayUI.SetActive(true);
         ToggleEndOfDayScreen(false);
+        pauseMenu.SetActive(false);
 
         EnableControlLabels(false);
     }
@@ -183,6 +187,7 @@ public class UIManager : MonoBehaviour
     //    DebugWindow.gameObject.SetActive(!DebugWindow.gameObject.activeSelf);
     //}
 
+    // for testing/debug menu vvvvvvvvvv
     public void SelectDay(int dayNumber)
     {
         //EventManager.GetInstance().StartDay();
@@ -193,5 +198,17 @@ public class UIManager : MonoBehaviour
     public void BackToMenu()
     {
         SceneLoader.ChangeScene(SceneLoader.Scene.MainMenu);
+    }
+
+    public void TogglePause()
+    {
+        if (isGamePaused)
+        {
+            pauseMenu.SetActive(false);
+        }
+        else
+        {
+            pauseMenu.SetActive(true);
+        }
     }
 }

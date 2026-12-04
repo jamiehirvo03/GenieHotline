@@ -1,47 +1,112 @@
 Event	ID	Name			Wwise Object Path	Notes
 	2988253	Play_UI_Dialogue_ChoiceSelect			\Default Work Unit\PlayOnce\Play_UI_Dialogue_ChoiceSelect	
-	128549500	Strop_Ambience_Menu			\Default Work Unit\Loop\Ambience_Menu\Strop_Ambience_Menu	
 	181601357	Play_Object_PutDown			\Default Work Unit\PlayOnce\Play_Object_PutDown	
+	233265485	Start_Ambience_Switch			\Default Work Unit\Loop\Ambience_Switch\Start_Ambience_Switch	
 	323364298	Start_Music_FiredScreen			\Default Work Unit\Loop\Music_FiredScreen\Start_Music_FiredScreen	
 	454216788	Play_Flashback_Start			\Default Work Unit\PlayOnce\Play_Flashback_Start	
 	499186551	Play_Book_CloseBook			\Default Work Unit\PlayOnce\Play_Book_CloseBook	
+	565355115	Stop_Ambience_Office			\Default Work Unit\Loop\Ambience_Office\Stop_Ambience_Office	
+	575787307	Stop_Ambience_Switch			\Default Work Unit\Loop\Ambience_Switch\Stop_Ambience_Switch	
 	720949252	Play_Book_FlipPage			\Default Work Unit\PlayOnce\Play_Book_FlipPage	
 	842017663	Play_UI_Dialogue_Continue			\Default Work Unit\PlayOnce\Play_UI_Dialogue_Continue	
 	854908225	Play_Capsule_RemoveDocument			\Default Work Unit\PlayOnce\Play_Capsule_RemoveDocument	
+	968897407	Stop_Music_Flashback			\Default Work Unit\Loop\Music_Flashback\Stop_Music_Flashback	
+	981232129	Play_Tube_InsertCapsule			\Default Work Unit\PlayOnce\Play_Tube_InsertCapsule	
 	996302017	Play_UI_ButtonClick			\Default Work Unit\PlayOnce\Play_UI_ButtonClick	
 	1072749503	Play_Phone_Answer			\Default Work Unit\PlayOnce\Play_Phone_Answer	
-	1109124989	Strop_Ambience_Office			\Default Work Unit\Loop\Ambience_Office\Strop_Ambience_Office	
-	1360147972	Strop_Music_MainMenu			\Default Work Unit\Loop\Music_MainMenu\Strop_Music_MainMenu	
-	1459890156	Play_StampPress			\Default Work Unit\PlayOnce\Play_StampPress	
 	1552213880	Start_Music_EndOfDayScreen			\Default Work Unit\Loop\Music_EndOfDayScreen\Start_Music_EndOfDayScreen	
 	1564491801	Start_Ambience_Office			\Default Work Unit\Loop\Ambience_Office\Start_Ambience_Office	
 	1621279685	Play_Capsule_Empty			\Default Work Unit\PlayOnce\Play_Capsule_Empty	
-	1631940956	Strop_Music_EndOfDayScreen			\Default Work Unit\Loop\Music_EndOfDayScreen\Strop_Music_EndOfDayScreen	
-	1726739174	Strop_Music_EndOfWeekScreen			\Default Work Unit\Loop\Music_EndOfWeekScreen\Strop_Music_EndOfWeekScreen	
+	1717544306	Stop_SFX_Drawing			\Default Work Unit\Loop\SFX_Drawing\Stop_SFX_Drawing	
 	2016572795	Play_Phone_KeyPress			\Default Work Unit\PlayOnce\Play_Phone_KeyPress	
-	2021182656	Start_Ambience_Flashback			\Default Work Unit\Loop\Ambience_Flashback\Start_Ambience_Flashback	
-	2151063913	Strop_Music_PauseMenu			\Default Work Unit\Loop\Music_PauseMenu\Strop_Music_PauseMenu	
+	2091343604	Stop_Music_EndOfWeekScreen			\Default Work Unit\Loop\Music_EndOfWeekScreen\Stop_Music_EndOfWeekScreen	
 	2283850852	Play_Tube_ButtonPress			\Default Work Unit\PlayOnce\Play_Tube_ButtonPress	
+	2315891651	Stop_Music_PauseMenu			\Default Work Unit\Loop\Music_PauseMenu\Stop_Music_PauseMenu	
 	2462203239	Play_Flashback_End			\Default Work Unit\PlayOnce\Play_Flashback_End	
+	2505149896	Stop_Music_Switch			\Default Work Unit\Loop\Music_Switch\Stop_Music_Switch	
+	2548240182	Stop_SFX_DialTone			\Default Work Unit\Loop\SFX_DialTone\Stop_SFX_DialTone	
+	2613111774	Stop_Ambience_Menu			\Default Work Unit\Loop\Ambience_Menu\Stop_Ambience_Menu	
+	2617724742	Stop_Music_EndOfDayScreen			\Default Work Unit\Loop\Music_EndOfDayScreen\Stop_Music_EndOfDayScreen	
 	2666298890	Start_Music_EndOfWeekScreen			\Default Work Unit\Loop\Music_EndOfWeekScreen\Start_Music_EndOfWeekScreen	
 	2689728968	Start_Music_MainMenu			\Default Work Unit\Loop\Music_MainMenu\Start_Music_MainMenu	
+	2793945333	Play_Catalogue_Purchase_Success			\Default Work Unit\PlayOnce\Play_Catalogue_Purchase_Success	
 	2818358958	Play_Object_PickUp			\Default Work Unit\PlayOnce\Play_Object_PickUp	
-	2885020430	Strop_Music_FiredScreen			\Default Work Unit\Loop\Music_FiredScreen\Strop_Music_FiredScreen	
+	2956194057	Start_SFX_Erasing			\Default Work Unit\Loop\SFX_Erasing\Start_SFX_Erasing	
+	2987527580	Start_SFX_Drawing			\Default Work Unit\Loop\SFX_Drawing\Start_SFX_Drawing	
+	2988715615	Stop_SFX_Erasing			\Default Work Unit\Loop\SFX_Erasing\Stop_SFX_Erasing	
 	3007762542	Play_Phone_HangUp			\Default Work Unit\PlayOnce\Play_Phone_HangUp	
+	3014635026	Start_Music_Switch			\Default Work Unit\Loop\Music_Switch\Start_Music_Switch	
 	3040620466	Play_Capsule_Close			\Default Work Unit\PlayOnce\Play_Capsule_Close	
 	3116824821	Start_Music_PauseMenu			\Default Work Unit\Loop\Music_PauseMenu\Start_Music_PauseMenu	
-	3245561372	Strop_Ambience_Flashback			\Default Work Unit\Loop\Ambience_Flashback\Strop_Ambience_Flashback	
+	3152554426	Stop_Music_MainMenu			\Default Work Unit\Loop\Music_MainMenu\Stop_Music_MainMenu	
+	3244611396	Start_SFX_DialTone			\Default Work Unit\Loop\SFX_DialTone\Start_SFX_DialTone	
 	3273304499	Play_Tube_Activation			\Default Work Unit\PlayOnce\Play_Tube_Activation	
+	3290728922	Play_Catalogue_Purchase_Failure			\Default Work Unit\PlayOnce\Play_Catalogue_Purchase_Failure	
+	3365442296	Stop_Music_FiredScreen			\Default Work Unit\Loop\Music_FiredScreen\Stop_Music_FiredScreen	
+	3485806413	Start_Music_Flashback			\Default Work Unit\Loop\Music_Flashback\Start_Music_Flashback	
 	3595363302	Play_Capsule_Open			\Default Work Unit\PlayOnce\Play_Capsule_Open	
 	3614299096	Start_Ambience_Menu			\Default Work Unit\Loop\Ambience_Menu\Start_Ambience_Menu	
 	3650260216	Play_Object_InvalidPlacement			\Default Work Unit\PlayOnce\Play_Object_InvalidPlacement	
 	3935454546	Play_Capsule_InsertDocument			\Default Work Unit\PlayOnce\Play_Capsule_InsertDocument	
+	4258365087	Play_Stamp_Press			\Default Work Unit\PlayOnce\Play_Stamp_Press	
 
 Switch Group	ID	Name			Wwise Object Path	Notes
+	501015105	MusicTypes			\Default Work Unit\MusicTypes	
 	4022883280	AmbienceTypes			\Default Work Unit\AmbienceTypes	
 
 Switch	ID	Name	Switch Group			Notes
-	359747000	Flashback	AmbienceTypes			
+	89505537	Gameplay	MusicTypes			
+	359747000	Flashback	MusicTypes			
+	393302987	EndOfDayScreen	MusicTypes			
+	533999875	FiredScreen	MusicTypes			
+	929856315	EndOfWeekScreen	MusicTypes			
+	3494343696	PauseMenu	MusicTypes			
+	3604647259	MainMenu	MusicTypes			
 	1547173777	Office	AmbienceTypes			
-	2607556080	Menu	AmbienceTypes			
+	3374585465	InMenu	AmbienceTypes			
+
+Modulator Time	ID	Name			Wwise Object Path	Notes
+	210750367	Modulator Time (Custom)				
+	982567562	Modulator Time (Custom)				
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	50351141	Ambience_InMenu	.cache\46\{462177C9-5510-678F-681D-290184B80FB8}.wem		\Containers\Default Work Unit\Ambience_MainMixer\Ambience_Switch\Ambience_InMenu		29382496
+	54136699	Tube_ButtonPress	.cache\1A\{1AD14AEC-1E8A-F987-2DC1-3AF65045F4E5}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Tube_ButtonPress		29320
+	78110743	UI_Dialogue_ChoiceSelect	.cache\9B\{9BE218B5-029C-69B9-12C3-D21B992D3727}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\UI_Dialogue_ChoiceSelect		32860
+	94884165	Activation_HollowThunk	.cache\04\{046F69A5-22F1-3766-0044-6C900C0542E9}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Tube_Activation_Blend\Activation_HollowThunk		52244
+	107547032	0001_Pencil_Draw_Circles	.cache\19\{19622A6F-DD92-C343-1C4D-FB8BB7D9FAE6}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_Looping\DrawingVariations\0001_Pencil_Draw_Circles		548476
+	108761290	Capsule_RemoveDocument	.cache\B7\{B71A6931-47B1-0C0A-20FF-EDB0120A091A}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Capsule_RemoveDocument		161632
+	161052078	Tube_InsertCapsule	.cache\25\{25C534F7-A7C7-3C49-4598-030FD5A852C5}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Tube_InsertCapsule		50060
+	178383177	Phone_KeyPress	.cache\92\{92755EDB-993B-7533-F5E7-2E6C2A6F29F0}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Phone_KeyPress		83088
+	179164098	UI_ButtonClick	.cache\CF\{CF17051B-6C39-2EFE-7BF0-F8C842041922}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\UI_ButtonClick		36320
+	212319213	Music_EndOfDayScreen	.cache\3E\{3E2FFED5-55A4-FDAF-61B9-91EECB405B95}.wem		\Containers\Default Work Unit\Music_MainMixer\Music_Switch\Music_EndOfDayScreen		10850536
+	269483868	0001_Pencil_Draw_Circles_02	.cache\9A\{9AD8CB67-11D1-CBB1-FE15-FC58D6F8A0C6}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_Looping\DrawingVariations\0001_Pencil_Draw_Circles_02		491552
+	285207910	Music_EndOfWeekScreen	.cache\97\{97BCF5AC-4541-1319-1FBA-5B26B0AF41AB}.wem		\Containers\Default Work Unit\Music_MainMixer\Music_Switch\Music_EndOfWeekScreen		6762744
+	326157416	Stamp_Press	.cache\63\{63CCDDD9-1597-114E-E698-35D4715325AD}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Stamp_Press		18064
+	346242455	freesound_community-pencil-erasing-73587	.cache\25\{25FDE126-E4F9-22D4-958C-F060855A9D6F}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_Looping\ErasingVariations\freesound_community-pencil-erasing-73587		546148
+	355844676	Phone_Answer	.cache\C9\{C98062B6-7305-F9F8-C0B8-BF31F6F8F3D4}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Phone_Answer		312272
+	374855123	Music_PauseMenu	.cache\25\{25B3E012-4424-C8E2-9CCF-541391DBC041}.wem		\Containers\Default Work Unit\Music_MainMixer\Music_Switch\Music_PauseMenu		34594704
+	387279336	Catalogue_Purchase_Success	.cache\3B\{3B65E1FE-F9CE-8B61-2B1C-BC5DABACC194}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Catalogue_Purchase_Success		97452
+	412637124	freesound_community-pencil-erasing-73587_01	.cache\42\{4236D6E1-1883-2917-539C-0F73A2E7E94A}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_Looping\ErasingVariations\freesound_community-pencil-erasing-73587_01		557650
+	423358917	Catalogue_Purchase_Failure	.cache\18\{18BCF30B-32CA-EB89-D60A-94949F38DE6D}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Catalogue_Purchase_Failure		45292
+	528718081	Object_PickUp	.cache\4D\{4D5B5CA3-2093-994E-76C1-7E47EED2B3A5}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Object_PickUp		49636
+	541759766	Object_PutDown	.cache\E5\{E5680078-C203-A3D9-CDFE-18B4F5CBF900}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Object_PutDown		53188
+	574183823	Phone_HangUp	.cache\87\{87EDEAFD-2991-2ECF-759C-A9EEF158C422}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Phone_HangUp		211432
+	583338307	Capsule_Empty	.cache\19\{196CC0F4-B19C-CE72-5BA3-BB4EC7F5D895}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Capsule_Empty		142168
+	588815161	Book_FlipPage	.cache\2C\{2C8C8480-69DB-B66A-6B04-60EA18D00124}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Book_FlipPage		133156
+	681437412	freesound_community-pencil-erasing-73587_02	.cache\7E\{7E5883DF-0535-68F2-8084-0BB4FCC35422}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_Looping\ErasingVariations\freesound_community-pencil-erasing-73587_02		381674
+	720987331	Ambience_Office	.cache\5D\{5DBC6931-6A85-067E-427B-33268DF3C2EC}.wem		\Containers\Default Work Unit\Ambience_MainMixer\Ambience_Switch\Ambience_Office		8396632
+	757708411	Capsule_Open	.cache\50\{50052543-A75D-F935-8A87-89DE1A3EBA30}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Capsule_Open		114320
+	765289598	Music_Gameplay	.cache\C3\{C3CBA2D5-9AD4-A525-86E0-DBD17B0AE609}.wem		\Containers\Default Work Unit\Music_MainMixer\Music_Switch\Music_Gameplay		49907496
+	779934120	Music_Flashback	.cache\C5\{C5A8C306-1A76-6757-06AD-B6B68CABB438}.wem		\Containers\Default Work Unit\Music_MainMixer\Music_Switch\Music_Flashback		24576160
+	787760558	Phone_DialTone	.cache\73\{73EFDC23-8EE1-A333-E3BB-048D17399C26}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_Looping\Phone_DialTone		1368720
+	824329354	Music_FiredScreen	.cache\27\{276EC543-E09B-D265-6F60-C77FF2B2233F}.wem		\Containers\Default Work Unit\Music_MainMixer\Music_Switch\Music_FiredScreen		39871904
+	841006072	Capsule_Close	.cache\B2\{B24A6556-2B47-E460-836F-A8F17F352C14}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Capsule_Close		124324
+	856068374	Flashback_Start	.cache\8F\{8FC070C5-428D-1C50-FD8C-B06C497B0F0C}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Flashback_Start		1572500
+	876403879	Activation_Suction	.cache\1B\{1B78841A-9DF9-7A75-C66A-F75A92D6E059}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Tube_Activation_Blend\Activation_Suction		175372
+	901212048	Capsule_InsertDocument	.cache\7E\{7E84223A-33B9-BA3F-A951-A6EF01B9CFF0}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Capsule_InsertDocument		128552
+	930881197	Flashback_End	.cache\48\{480AC1CB-E24E-561C-7683-CE101CE2D7CD}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Flashback_End		740556
+	969931113	UI_Dialogue_Continue	.cache\FD\{FDDA13EA-D5DF-CD72-0619-15728AB20F1F}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\UI_Dialogue_Continue		16892
+	1049335126	0001_Pencil_Draw_Circles_01	.cache\DC\{DCF821BC-6521-FEE8-B7F5-149C82518134}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_Looping\DrawingVariations\0001_Pencil_Draw_Circles_01		407648
+	1052581123	Book_CloseBook	.cache\27\{27673367-AC16-9A6A-3AFD-179BF612D8CF}.wem		\Containers\Default Work Unit\SFX_MainMixer\SFX_OneShot\Book_CloseBook		106704
 

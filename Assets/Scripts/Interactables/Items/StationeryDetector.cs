@@ -14,11 +14,12 @@ public class StationeryDetector : MonoBehaviour
 
     // ALTERNATIVE FIX IS MAKING THE SIZE OF THE STATIONERY DETECTOR SLIGHTLY BIGGER THAN THE PAPER TO ALLOW THE PLAYER SOME BUFFER ROOM
 
-    //private void OnTriggerExit(Collider other)
-    //{
-    //    if (other.gameObject.CompareTag("Stationery"))
-    //    {
-    //        other.gameObject.GetComponentInParent<Stationery>().ToggleInDrawingRange(false);
-    //    }
-    //}
+    private void OnTriggerExit(Collider other)
+    {
+        if (other.gameObject.CompareTag("Stationery"))
+        {
+            if (other.gameObject.name == "ApprovedStamp" | other.gameObject.name == "DeniedStamp")
+                other.gameObject.GetComponentInParent<Stationery>().ToggleInDrawingRange(false);
+        }
+    }
 }

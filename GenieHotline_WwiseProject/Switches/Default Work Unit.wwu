@@ -6,8 +6,18 @@
 				<SwitchGroup Name="AmbienceTypes" ID="{9149812A-CCC2-4238-A055-2E81AE15B420}">
 					<ChildrenList>
 						<Switch Name="Office" ID="{23DB4F01-A515-416E-B35A-BB238BE3B934}"/>
-						<Switch Name="Menu" ID="{508BC023-460B-458A-87F2-B80419AA5B49}"/>
-						<Switch Name="Flashback" ID="{41E257FC-72B2-43AE-B646-F209A5B53BCE}"/>
+						<Switch Name="InMenu" ID="{508BC023-460B-458A-87F2-B80419AA5B49}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="MusicTypes" ID="{E04B8F4F-BCE6-4F8F-A120-11D07551F862}">
+					<ChildrenList>
+						<Switch Name="EndOfWeekScreen" ID="{20367589-FDE6-47C0-89AA-F7166501B842}"/>
+						<Switch Name="EndOfDayScreen" ID="{EC2AA2B3-CA1A-47BD-BD48-A982BBA4A1E1}"/>
+						<Switch Name="Flashback" ID="{47660510-56A7-4284-BD19-A655EFD88A63}"/>
+						<Switch Name="MainMenu" ID="{840C3805-A625-4CD8-B676-A5BE652F0E24}"/>
+						<Switch Name="PauseMenu" ID="{C2315338-6739-4F1E-9FFE-86A9689E88E6}"/>
+						<Switch Name="FiredScreen" ID="{C40E5C46-5B56-49B7-9051-18DE102E842F}"/>
+						<Switch Name="Gameplay" ID="{D69B8130-1F10-4B68-8D46-C6D37F1A13F4}"/>
 					</ChildrenList>
 				</SwitchGroup>
 			</ChildrenList>

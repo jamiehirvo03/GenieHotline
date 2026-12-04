@@ -31,6 +31,7 @@ public class PhoneKey : MonoBehaviour, IInteractable
             Debug.Log($"{thisKey} was pressed");
 
             StartCoroutine(KeyPressMovement());
+            AudioManager.GetInstance().AudioEvent("Play_Phone_KeyPress", gameObject);
         }
     }
 

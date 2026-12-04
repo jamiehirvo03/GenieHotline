@@ -149,6 +149,7 @@ public class Book : MonoBehaviour, IInteractable
                 {
                     // put book down
                     gameObject.GetComponent<IHoldable>().Release();
+                    AudioManager.GetInstance().AudioEvent("Play_Object_PutDown", gameObject);
 
                     primaryAction = "Pick Up";
                     secondaryAction = "Read";
@@ -157,6 +158,7 @@ public class Book : MonoBehaviour, IInteractable
                 {
                     // hold book
                     gameObject.GetComponent<IHoldable>().Grab();
+                    AudioManager.GetInstance().AudioEvent("Play_Object_PickUp", gameObject);
 
                     primaryAction = "Put Down";
                     secondaryAction = "";
@@ -269,6 +271,8 @@ public class Book : MonoBehaviour, IInteractable
         bookClosed.SetActive(true);
         //boxCollider.size = bookClosedColliderSize;
         boxCollider.enabled = true;
+
+        AudioManager.GetInstance().AudioEvent("Play_Book_CloseBook", gameObject);
 
         currentPage = 0;
     }

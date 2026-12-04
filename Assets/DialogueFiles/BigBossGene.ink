@@ -1,3 +1,18 @@
+EXTERNAL setObjective(objectiveIndex)
+
+VAR dayOneCallers = 2
+VAR dayTwoCallers = 3
+VAR dayThreeCallers = 4
+VAR dayFourCallers = 4
+VAR dayFiveCallers = 5
+
+VAR dayOneQuota = 1
+VAR dayTwoQuota = 1
+VAR dayThreeQuota = 2
+VAR dayFourQuota = 2
+VAR dayFiveQuota = 3
+
+
 === dayZeroMeeting ===
 Nice you've already figured out how the phone works, off to a good start.
 I'm sure you have a lot of questions but there's one very important thing you need to know.
@@ -47,7 +62,54 @@ So consider yourself a pioneer of the wish-granting industry.
 
 === dayZeroTutorial ===
 // add dialogue for each step of the interactive tutorial, will need to integrate logic with the DialogueManager script so that lines are progressed when appropriate actions are done by the player. 
--> DONE
+
+ 
+    
+~ setObjective(0) //(introductory step which will act as a buffer so                    step numbers and objective indexes line up)
+This step will have the player orient themselves with the desk space by first picking up a fresh document that has just spawned
+
+
+~ setObjective(1)
+This step will have the player pick up the pen so that they can tick a checkbox that the genie tells them to.
+
+
+~ setObjective(2)
+    This step the genie will admit he said the wrong checkbox so it will require the player to use the eraser to clear all incorrect boxes (in case they also marked other incorrect ones)
+
+~setObjective(3)
+    This step will have the player quickly corret the last mistake by ticking only the correct parameter box
+    
+~ setObjective(4)
+    This step will begin with the genie saying next is to tick a consequence checkbox, but first the player must look through the handbook and specifically go to the 'death' consequence page.
+    
+~ setObjective(5)
+    This next step will have the player actually tick the death checkbox but it wont let them tick anything else. MAKE SURE TO ADD CODE TO CHECKBOX SCRIPT SO THAT ONLY APPROPRIATE CHECKBOXES FOR THE CURRENT OBJECTIVE CAN BE TICKED
+
+~setObjective(6)
+    This step will have the player make sure the document is ready to be submitted by stamping the form as 'approved'
+    
+~ setObjective(7)
+    Now that the form is all filled out the genie will give some brief reminder about chaos balancing but insists the player reads the page in the handbook for more specific details.
+    The actual objective of this step is to open the pneumatic capsule in preparation for the next step
+    
+~setObjective(8)
+    This step is simply to place the document within the capsule
+    
+~setObjective(9)
+    Another quick step for the player, simply have them put the lid back on
+    
+~setObjective(10)
+    Have the player put the closed capsule within the tube
+    
+~setObjective(11)
+    Have the player press the big red button to finally send of the completed document
+    (Make sure to hold off on auto ending the day just for day zero so the genie can have some final induction words AND THEN send the player to a unique end of day zero screen.
+-> dayZeroFinalWords
+
+=== dayZeroFinalWords ===
+    Gene's final words for the induction here.
+
+-> hangUp
 
 === dayOneMeeting ===
 Welcome to your first real day on the job!
@@ -55,10 +117,10 @@ Well I say day but it's not like that really matters around here. I just make it
 It helps us understand them and their needs better.
 They're such puzzling little creatues!
 We're still getting things up and running in the advertising department so this should be a pretty chill day.
-Looks like you just have TWO callers today so I'll make it easy on you.
-Today's quota is ONE. All you have to do is approve atleast ONE of the wishes.
+Looks like you just have {dayOneCallers} callers today so I'll make it easy on you.
+Today's quota is {dayOneQuota}. All you have to do is approve atleast ONE of the wishes.
 Goodluck!
--> DONE
+-> hangUp
 
 === dayTwoMeeting ===
 Hey how'd you enjoy your first day on the job?
@@ -77,21 +139,21 @@ You just need to read through things carefully.
 -> dayTwoMeetingEnd
 
 === dayTwoMeetingEnd === 
-Anways, today we've got THREE callers and I've raised the approval quota to TWO. 
+Anways, today we've got {dayTwoCallers} callers and I've kept the approval quota at {dayTwoQuota} for you. 
 Now that you have some GeneBucks to your name make sure you check out the Incentives Catalogue, it's right at the end of the handbook.
 If you want something just circle it and I'll know. It'll be in your office in an instant.
 I recommend you pick up a newspaper as often as you can, edited by yours truly of course!
 It's a great way to check how things are tracking down there on Earth plus you might just notice some of those callers of yours make the cut with some of those crazy wishes of theirs.
 You-- I mean those humans really are fascinating...
 Alright, time to get to work. Let's make some dreams come true!
--> DONE
+-> hangUp
 
 === dayThreeMeeting ===
 I'll try to make these brief from now on since we've both got work to do but I'm sure by now you're atleast somewhat used to the flow of things.
-Today you've got FOUR callers to deal with, though the quota is still TWO.
+Today you've got {dayThreeCallers} callers to deal with and the quota has been raised to {dayThreeQuota}.
 Don't forget to check out that newspaper. I work hard each morning editing a new edition just for you!
 Okay I'll let you get to it then, Keep it up!
--> DONE
+-> hangUp
 
 === dayFourMeeting ===
 You're still here, that's fantastic I knew you had it in you!
@@ -108,14 +170,18 @@ In fact it's not even something we would normally consider 'work'
 -> dayFourMeetingEnding
 
 === dayFourMeetingEnding ===
-Let's get to business shall we. You've still got FOUR callers today but i've bumped the quota up to THREE. KPI's are a little lower than I hoped this late in the week... 
-But don't worry, you've got this! Over and out.
--> DONE
+Let's get to business shall we. You've still got {dayFourCallers} callers but i've had to raise the quota to {dayFourQuota}. KPI's are a little lower than I hoped this late in the week so let's really smash this one!
+Don't worry, you've got this! Over and out.
+-> hangUp
 
 === dayFiveMeeting ===
 Here we are, final stretch.
 It seems you've left quite a mark here in the office and on the good folks back on earth, today the phone lines are full!
-That's right, for your final shift of our trial run here at GeneCorp you're going to be dealing with FIVE callers with a quota of THREE.
+That's right, for your final shift of our trial run here at GeneCorp you're going to be dealing with {dayFiveCallers} callers with a quota of {dayFiveQuota}.
 Remember, today's your last chance to grab anything from the Catalogue so you might as well spend up whatever you've got left.
 Alright, let's get started!
--> DONE
+-> hangUp
+
+=== hangUp ===
+    /DISCONNECTED/
+    -> DONE

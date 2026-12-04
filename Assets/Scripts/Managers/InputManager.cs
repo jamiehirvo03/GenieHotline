@@ -170,6 +170,18 @@ public class InputManager : MonoBehaviour
         }
     }
 
+    public void TogglePausePressed(InputAction.CallbackContext context)
+    {
+        if (context.performed)
+        {
+            UIManager.GetInstance().TogglePause();
+        }
+        //else if (context.canceled)
+        //{
+
+        //}
+    }
+
     //GET FUNCTIONS
 
     public Vector3 GetMousePos()

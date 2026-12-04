@@ -25,6 +25,8 @@ public class Page : MonoBehaviour, IInteractable
 
     public void PrimaryInteract()
     {
+        AudioManager.GetInstance().AudioEvent("Play_Book_FlipPage", gameObject);
+
         // turn page in set direction
         if (isLeftPage)
         {

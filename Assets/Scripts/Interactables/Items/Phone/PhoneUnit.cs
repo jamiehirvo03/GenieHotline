@@ -70,7 +70,10 @@ public class PhoneUnit : MonoBehaviour, IInteractable
     {
         GameManager.GetInstance().AnswerPhone();
         StartCoroutine(LerpObjectTransform(activePosition, activeOrientation, 1f));
-        
+        AudioManager.GetInstance().AudioEvent("Play_Phone_Answer", gameObject);
+
+        AudioManager.GetInstance().AudioEvent("Stop_SFX_DialTone", AudioManager.GetInstance().gameObject);
+
         isActive = true;
     }
 
@@ -78,6 +81,9 @@ public class PhoneUnit : MonoBehaviour, IInteractable
     {
         GameManager.GetInstance().HangUpPhone();
         StartCoroutine(LerpObjectTransform(defaultPosition, defaultOrientation, 1f));
+        AudioManager.GetInstance().AudioEvent("Play_Phone_HangUp", gameObject);
+
+        AudioManager.GetInstance().AudioEvent("Stop_SFX_DialTone", AudioManager.GetInstance().gameObject);
 
         isActive = false;
     }

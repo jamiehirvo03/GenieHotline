@@ -172,6 +172,15 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""TogglePause"",
+                    ""type"": ""Button"",
+                    ""id"": ""12768112-147b-49d1-b1a0-0c0a21cc982f"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
                 }
             ],
             ""bindings"": [
@@ -273,6 +282,28 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
                     ""action"": ""ChoiceFour"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""f9cce968-d160-4567-b636-d2b0324545e6"",
+                    ""path"": """",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""TogglePause"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""b6a738ac-acff-46ce-9f21-5818449b9cf7"",
+                    ""path"": ""<Keyboard>/escape"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""TogglePause"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -307,6 +338,7 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
         m_DefaultMap_ChoiceTwo = m_DefaultMap.FindAction("ChoiceTwo", throwIfNotFound: true);
         m_DefaultMap_ChoiceThree = m_DefaultMap.FindAction("ChoiceThree", throwIfNotFound: true);
         m_DefaultMap_ChoiceFour = m_DefaultMap.FindAction("ChoiceFour", throwIfNotFound: true);
+        m_DefaultMap_TogglePause = m_DefaultMap.FindAction("TogglePause", throwIfNotFound: true);
     }
 
     ~@PlayerInput()
@@ -396,6 +428,7 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
     private readonly InputAction m_DefaultMap_ChoiceTwo;
     private readonly InputAction m_DefaultMap_ChoiceThree;
     private readonly InputAction m_DefaultMap_ChoiceFour;
+    private readonly InputAction m_DefaultMap_TogglePause;
     /// <summary>
     /// Provides access to input actions defined in input action map "DefaultMap".
     /// </summary>
@@ -443,6 +476,10 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "DefaultMap/ChoiceFour".
         /// </summary>
         public InputAction @ChoiceFour => m_Wrapper.m_DefaultMap_ChoiceFour;
+        /// <summary>
+        /// Provides access to the underlying input action "DefaultMap/TogglePause".
+        /// </summary>
+        public InputAction @TogglePause => m_Wrapper.m_DefaultMap_TogglePause;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
@@ -496,6 +533,9 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
             @ChoiceFour.started += instance.OnChoiceFour;
             @ChoiceFour.performed += instance.OnChoiceFour;
             @ChoiceFour.canceled += instance.OnChoiceFour;
+            @TogglePause.started += instance.OnTogglePause;
+            @TogglePause.performed += instance.OnTogglePause;
+            @TogglePause.canceled += instance.OnTogglePause;
         }
 
         /// <summary>
@@ -534,6 +574,9 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
             @ChoiceFour.started -= instance.OnChoiceFour;
             @ChoiceFour.performed -= instance.OnChoiceFour;
             @ChoiceFour.canceled -= instance.OnChoiceFour;
+            @TogglePause.started -= instance.OnTogglePause;
+            @TogglePause.performed -= instance.OnTogglePause;
+            @TogglePause.canceled -= instance.OnTogglePause;
         }
 
         /// <summary>
@@ -650,5 +693,12 @@ public partial class @PlayerInput: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnChoiceFour(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "TogglePause" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnTogglePause(InputAction.CallbackContext context);
     }
 }

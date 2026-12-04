@@ -6,7 +6,7 @@
     -> wishDescription
     
     * [No]
-    -> wishDescription
+    -> hangUp
     
 === wishDescription ===
     I don't want to get into it too much but I'm pretty sure my wife thinks I've been cheating on her...

@@ -287,6 +287,7 @@ public class Holdable : MonoBehaviour, IHoldable
                 //Debug.Log($"{this.gameObject.name} only has {validPoints}/{objectBoundaries.Count} valid boundary checks, it cannot be placed here");
                 
                 Flash();
+                AudioManager.GetInstance().AudioEvent("Play_Object_InvalidPlacement", AudioManager.GetInstance().gameObject);
             }
         }
         else

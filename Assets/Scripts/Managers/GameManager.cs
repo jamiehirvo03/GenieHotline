@@ -48,11 +48,17 @@ public class GameManager : MonoBehaviour
     [Header("Add Callers")] public List<Callers> callers = new List<Callers>();
 
     // caller queue
-    private int currentDay;
+    public int currentDay { get; private set; }
     [HideInInspector] public bool callersInQueue = false;
     private List<Callers> callerQueue = new List<Callers>();
     private List<Callers> currentDayCallers = new List<Callers>();
     private int queuePosition;
+
+    private int dayOneCallers;
+    private int dayTwoCallers;
+    private int dayThreeCallers;
+    private int dayFourCallers;
+    private int dayFiveCallers;
 
     private List<Callers> callerHistory = new List<Callers>();
 
@@ -180,6 +186,24 @@ public class GameManager : MonoBehaviour
     // item purchase
     [SerializeField] private List<Transform> deliveryPoints = new List<Transform>();
 
+    [Header("Tutorial")]
+    private bool tutorialMode = false;
+    [SerializeField] private TextAsset geneJSON;
+
+    // objectives log
+    [System.Serializable]
+    public class Objectives
+    {
+        public string objectiveTag;
+
+        public bool isObjectiveActive;
+        public bool isObjectiveMet;
+    }
+    [SerializeField] private List<Objectives> objectives = new List<Objectives>();
+
+    private int activeObjective = 0;
+    private string activeObjectiveReminder;
+
     private void Awake()
     {
         if (instance != null)
@@ -225,33 +249,88 @@ public class GameManager : MonoBehaviour
         netScore = 0;
         geneBucksEarnt = 0;
 
-        if (currentDay == 1)
+        AudioManager.GetInstance().SetSwitch("AmbienceTypes", "Office");
+        AudioManager.GetInstance().AudioEvent("Start_Ambience_Switch", AudioManager.GetInstance().gameObject);
+
+        // go through all callers in the list and tally them up in their respective day counts
+        for (int i = 0; i < callers.Count; i++)
         {
-            currentDayQuota = dayOneQuota;
-        }
-        if (currentDay == 2)
-        {
-            currentDayQuota = dayTwoQuota;
-        }
-        if (currentDay == 3)
-        {
-            currentDayQuota = dayThreeQuota;
-        }
-        if (currentDay == 4)
-        {
-            currentDayQuota = dayFourQuota;
-        }
-        if (currentDay == 5)
-        {
-            currentDayQuota = dayFiveQuota;
+            if (callers[i].dayNumber == 1) dayOneCallers++;
+            if (callers[i].dayNumber == 2) dayTwoCallers++;
+            if (callers[i].dayNumber == 3) dayThreeCallers++;
+            if (callers[i].dayNumber == 4) dayFourCallers++;
+            if (callers[i].dayNumber == 5) dayFiveCallers++;
         }
 
-        // setup new day
-        SelectCallers();
-        UpdateIndicators();
-        SpawnDocuments();
+        if (currentDay == 0)
+        {
+            // at the very start of the game (even before the induction) make sure the caller and quota numbers are accurate in gene's JSON file
+            DialogueManager.GetInstance().SetStoryVariable("dayOneCallers", dayOneCallers);
+            DialogueManager.GetInstance().SetStoryVariable("dayTwoCallers", dayTwoCallers);
+            DialogueManager.GetInstance().SetStoryVariable("dayThreeCallers", dayThreeCallers);
+            DialogueManager.GetInstance().SetStoryVariable("dayFourCallers", dayFourCallers);
+            DialogueManager.GetInstance().SetStoryVariable("dayFiveCallers", dayFiveCallers);
 
-        Debug.Log($"Day {dayNumber} started");
+            DialogueManager.GetInstance().SetStoryVariable("dayOneQuota", dayOneQuota);
+            DialogueManager.GetInstance().SetStoryVariable("dayTwoQuota", dayTwoQuota);
+            DialogueManager.GetInstance().SetStoryVariable("dayThreeQuota", dayThreeQuota);
+            DialogueManager.GetInstance().SetStoryVariable("dayFourQuota", dayFourQuota);
+            DialogueManager.GetInstance().SetStoryVariable("dayFiveQuota", dayFiveQuota);
+
+            StartInduction();
+        }
+        else
+        {
+            AudioManager.GetInstance().SetSwitch("MusicTypes", "Gameplay");
+            AudioManager.GetInstance().AudioEvent("Start_Music_Switch", AudioManager.GetInstance().gameObject);
+            
+            if (currentDay == 1)
+            {
+                currentDayQuota = dayOneQuota;
+            }
+            if (currentDay == 2)
+            {
+                currentDayQuota = dayTwoQuota;
+            }
+            if (currentDay == 3)
+            {
+                currentDayQuota = dayThreeQuota;
+            }
+            if (currentDay == 4)
+            {
+                currentDayQuota = dayFourQuota;
+            }
+            if (currentDay == 5)
+            {
+                currentDayQuota = dayFiveQuota;
+            }
+
+            // setup new day
+            SelectCallers();
+            UpdateIndicators();
+            SpawnDocuments();
+
+            Debug.Log($"Day {dayNumber} started");
+        }
+    }
+
+    private void StartInduction()
+    {
+        Debug.Log("Induction day has been started");
+
+        DialogueManager.GetInstance().EnterDialogueMode(geneJSON, objectives[activeObjective].objectiveTag);
+
+        tutorialMode = true;
+    }
+
+    public void SetObjective(int objectiveIndex)
+    {
+        activeObjective = objectiveIndex;
+    }
+
+    public void ObjectiveReminder()
+    {
+        DialogueManager.GetInstance().SwitchKnot(objectives[activeObjective].objectiveTag + "Reminder");
     }
 
     public void SelectCallers()
@@ -681,6 +760,9 @@ public class GameManager : MonoBehaviour
         UIManager.GetInstance().ToggleEndOfDayScreen(true);
         UIManager.GetInstance().SetEndOfDayDetails(currentDay, wishesApproved, wishesDenied, wasQuotaMet, mistakesMade, strikesCount, chaosChange, chaosIndex, geneBucksEarnt, geneBucksBalance);
 
+        AudioManager.GetInstance().AudioEvent("Stop_Ambience_Switch", AudioManager.GetInstance().gameObject);
+        AudioManager.GetInstance().SetSwitch("MusicTypes","EndOfDayScreen");
+
         // at the end of each day, store the consequences given on that day in each appropriate variable
         if (currentDay == 1)
         {
@@ -766,7 +848,7 @@ public class GameManager : MonoBehaviour
         // do a check before starting new day to see if the player has 3 strikes, if so end their run (fire their ass)
         if (strikesCount > 3)
         {
-            Debug.LogError("Something is wrong! player somehow has more than 3 strikes");
+            Debug.LogWarning("Something is wrong! player somehow has more than 3 strikes");
         }
         if (strikesCount == 3)
         {
@@ -788,10 +870,16 @@ public class GameManager : MonoBehaviour
     private void Fired()
     {
         // stuff that happens when player is fired
+
+        AudioManager.GetInstance().AudioEvent("Stop_Ambience_Switch", AudioManager.GetInstance().gameObject);
+        AudioManager.GetInstance().SetSwitch("MusicTypes", "FiredScreen");
     }
 
     private void EndOfWeek()
     {
 
+
+        AudioManager.GetInstance().AudioEvent("Stop_Ambience_Switch", AudioManager.GetInstance().gameObject);
+        AudioManager.GetInstance().SetSwitch("MusicTypes", "EndOfWeekScreen");
     }
 }

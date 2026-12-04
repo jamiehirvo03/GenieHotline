@@ -76,6 +76,7 @@ public class Document : MonoBehaviour, IInteractable
             else
             {
                 gameObject.GetComponent<IHoldable>().Release();
+                AudioManager.GetInstance().AudioEvent("Play_Object_PutDown", gameObject);
 
                 primaryAction = "Pick Up";
             }
@@ -83,6 +84,7 @@ public class Document : MonoBehaviour, IInteractable
         else
         {
             gameObject.GetComponent<IHoldable>().Grab();
+            AudioManager.GetInstance().AudioEvent("Play_Object_PickUp", gameObject);
 
             primaryAction = "Put Down";
         }

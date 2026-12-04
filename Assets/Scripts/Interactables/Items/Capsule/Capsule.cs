@@ -46,7 +46,11 @@ public class Capsule : MonoBehaviour, IInteractable
             //primaryAction = "Pick Up";
 
             GetComponent<IHoldable>().Grab();
+            AudioManager.GetInstance().AudioEvent("Play_Object_PickUp", gameObject);
+            
             GetComponent<IHoldable>().SetFollowStatus(true, false);
+            
+
             primaryAction = "Put Down";
         }
         else
@@ -57,6 +61,7 @@ public class Capsule : MonoBehaviour, IInteractable
                 GetComponent<IHoldable>().SetFollowStatus(false, false);
 
                 pneumaticTube.GetComponent<PneumaticTube>().InsertCapsule();
+                AudioManager.GetInstance().AudioEvent("Play_Tube_InsertCapsule", pneumaticTube);
 
                 InteractionManager.GetInstance().PutDownItem();
 
@@ -70,6 +75,7 @@ public class Capsule : MonoBehaviour, IInteractable
                 if (GetComponent<IHoldable>().GetHeldStatus())
                 {
                     GetComponent<IHoldable>().Release();
+                    AudioManager.GetInstance().AudioEvent("Play_Object_PutDown", gameObject);
 
                     primaryAction = "Pick Up";
                 }
@@ -77,6 +83,7 @@ public class Capsule : MonoBehaviour, IInteractable
                 else
                 {
                     GetComponent<IHoldable>().Grab();
+                    AudioManager.GetInstance().AudioEvent("Play_Object_PickUp", gameObject);
 
                     primaryAction = "Put Down";
                 }
@@ -211,6 +218,8 @@ public class Capsule : MonoBehaviour, IInteractable
 
     public void InsertDocument(GameObject heldDocument)
     {
+        AudioManager.GetInstance().AudioEvent("Play_Capsule_InsertDocument", gameObject);
+
         heldDocument.GetComponent<IHoldable>().SetFollowStatus(false, false);
 
         // move actual document gameObject to designated area off-screen
@@ -247,6 +256,8 @@ public class Capsule : MonoBehaviour, IInteractable
 
     public void RemoveDocument(GameObject capsuleDocument)
     {
+        AudioManager.GetInstance().AudioEvent("Play_Capsule_RemoveDocument", gameObject);
+
         Ray ray = new Ray(new Vector3(pileLocation.position.x, pileLocation.position.y + 6, pileLocation.position.z), Vector3.down);
 
         Vector3 placementPos = pileLocation.position;
@@ -274,6 +285,8 @@ public class Capsule : MonoBehaviour, IInteractable
 
     public void EmptyCapsule()
     {
+        AudioManager.GetInstance().AudioEvent("Play_Capsule_Empty", gameObject);
+
         // REMOVE ALL DOCUMENTS
 
         // create temp list of active dummy documents

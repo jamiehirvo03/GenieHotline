@@ -50,6 +50,8 @@ public class CapsuleLid : MonoBehaviour, IInteractable
 
     private void OpenLid()
     {
+        AudioManager.GetInstance().AudioEvent("Play_Capsule_Open", gameObject);
+
         if (isLerping)
         {
             StopAllCoroutines();
@@ -62,6 +64,8 @@ public class CapsuleLid : MonoBehaviour, IInteractable
 
     private void CloseLid()
     {
+        AudioManager.GetInstance().AudioEvent("Play_Capsule_Close", gameObject);
+
         if (isLerping)
         {
             StopAllCoroutines();

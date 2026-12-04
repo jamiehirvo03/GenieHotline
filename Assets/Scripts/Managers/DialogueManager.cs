@@ -109,6 +109,16 @@ public class DialogueManager : MonoBehaviour
             Debug.LogWarning("Knot name was the empty string when entering dialogue");
         }
 
+        if (currentCaller.name == "BigBossGene")
+        {
+            currentStory.BindExternalFunction("setObjective", (int objectiveIndex) =>
+            {
+                Debug.Log($"New objective index {objectiveIndex}");
+
+                GameManager.GetInstance().SetObjective(objectiveIndex);
+            });
+        }
+
             ContinueStory();
     }
 
@@ -117,6 +127,12 @@ public class DialogueManager : MonoBehaviour
         isDialoguePlaying = false;
         dialoguePanel.SetActive(false);
         dialogueText.text = "";
+
+        // unbind objective function only when ending day 0 dialogue.
+        if (GameManager.GetInstance().currentDay == 0)
+        {
+            currentStory.UnbindExternalFunction("setObjective");
+        }
     }
 
     private IEnumerator WaitToExit()
@@ -135,6 +151,8 @@ public class DialogueManager : MonoBehaviour
                 StopCoroutine(displayLineCoroutine);
             }
             displayLineCoroutine = StartCoroutine(DisplayLine(currentStory.Continue()));
+
+            AudioManager.GetInstance().AudioEvent("Play_UI_Dialogue_Continue", AudioManager.GetInstance().gameObject);
 
             //HandleTags(currentStory.currentTags);
         }
@@ -252,11 +270,15 @@ public class DialogueManager : MonoBehaviour
             currentStory.ChooseChoiceIndex(choiceIndex);
             //InputManager.GetInstance().RegisterSubmitPressed();
             ContinueStory();
+
+            AudioManager.GetInstance().AudioEvent("Play_UI_Dialogue_ChoiceSelect", AudioManager.GetInstance().gameObject);
         }
     }
     
     public void HangUp()
     {
+        AudioManager.GetInstance().AudioEvent("Start_SFX_DialTone", AudioManager.GetInstance().gameObject);
+
         currentStory.ChoosePathString("hangUp");
         ContinueStory();
 
@@ -271,6 +293,26 @@ public class DialogueManager : MonoBehaviour
 
         ContinueStory();
 
+        AudioManager.GetInstance().AudioEvent("Stop_SFX_DialTone", AudioManager.GetInstance().gameObject);
+
         isDialogueCloseInProgress = false;
+    }
+
+    public void SetStoryVariable(string variableName, object variableValue)
+    {
+        currentStory.variablesState[variableName] = variableValue;
+    }
+
+    public void SwitchKnot(string knotName)
+    {
+        if (!knotName.Equals(""))
+        {
+            currentStory.ChoosePathString(knotName);
+        }
+        else
+        {
+            Debug.LogError("Attempted to switch to a knot with no name");
+        }
+        ContinueStory();
     }
 }

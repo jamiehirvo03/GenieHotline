@@ -1,4 +1,16 @@
 === introduction ===
+    Hi I saw this number in an ad online, I was wondering if you could help get my coworker off my back for once?
+    
+    * [Yes]
+    
+
+
+=== wishDescription ===
+    
+
+
+
+=== introduction ===
     Hi! I saw this number in an ad online, I was wondering if you could help get my coworker off my back for once?
     I'm not sure what you can do exactly... I mean I don't want her dead or anything, and definitely no kind of injury she would probably just try and milk it for attention...
     No, no. Maybe you could just change her mind, can you do that? Just make her forget me or just so she no longer hates me.

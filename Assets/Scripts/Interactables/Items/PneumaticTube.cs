@@ -80,6 +80,8 @@ public class PneumaticTube : MonoBehaviour
 
     public void InsertCapsule()
     {
+        AudioManager.GetInstance().AudioEvent("Play_Tube_InsertCapsule", gameObject);
+
         // hide dummy capsule as its no longer needed
         ShowDummyObjects(false);
 
@@ -117,10 +119,12 @@ public class PneumaticTube : MonoBehaviour
             tubeButton.GetComponent<MeshRenderer>().material.DisableKeyword("_EMISSION");
 
             StartCoroutine(LerpObjectTransform(capsuleDestinationTransform.position, capsuleDestinationTransform.eulerAngles, 0.3f));
+            AudioManager.GetInstance().AudioEvent("Play_Tube_Activation", gameObject);
         }
         else
         {
             Debug.Log("Send Failed! No Capsule currently in the tube.");
+            AudioManager.GetInstance().AudioEvent("Play_Object_InvalidPlacement", gameObject);
         }
     }
 

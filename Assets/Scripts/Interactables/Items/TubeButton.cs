@@ -27,6 +27,8 @@ public class TubeButton : MonoBehaviour, IInteractable
     {
         if (!buttonInMotion)
         {
+            AudioManager.GetInstance().AudioEvent("Play_Tube_ButtonPress", gameObject);
+
             Debug.Log($"Submission Button was pressed");
 
             StartCoroutine(KeyPressMovement());

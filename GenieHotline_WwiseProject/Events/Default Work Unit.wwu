@@ -6,21 +6,28 @@
 				<Folder Name="PlayOnce" ID="{3AA3A7E2-C801-47B3-803B-9A29F2672F56}" ShortID="600343545">
 					<PropertyList>
 						<Property Name="Color" Type="int16" Value="2"/>
-						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ChildrenList>
 						<Event Name="Play_Tube_Activation" ID="{7FF7C618-8F40-4F1E-9B11-CF4A7F493D38}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{4DCD1C85-6128-4031-B585-57D3B898C4CB}" ShortID="1004802318">
 									<ReferenceList>
 										<Reference Name="Target">
-											<ObjectRef Name="Tube_Activation" ID="{B65F31AF-2BD0-4CD3-A176-936331B6C521}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+											<ObjectRef Name="Tube_Activation_Blend" ID="{6850C1A0-F599-452D-9EF5-6A3FEFC60716}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Book_CloseBook" ID="{1EDBA230-111E-471D-92B5-A2BDB5A4BC92}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{7285AF5B-7973-44DF-9D26-C5E7CD50A376}" ShortID="1073338046">
 									<ReferenceList>
@@ -32,6 +39,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Book_FlipPage" ID="{6B755281-D1D0-4FED-8584-1E39F53D1E1F}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{E7FAE37F-054D-4ECE-A105-7C065880CC57}" ShortID="190428146">
 									<ReferenceList>
@@ -43,6 +54,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Capsule_Close" ID="{A10B7923-42CA-410A-AA71-F0F8CA647C77}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{3A7FC8DD-BAAD-4D86-B8EA-06C428E08BD5}" ShortID="847690649">
 									<ReferenceList>
@@ -54,6 +69,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Capsule_Empty" ID="{70F5F9C0-7173-4BBE-9AEA-BBB4132FFB0E}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{8D5876A9-3B5E-4B43-B3F2-A0216412E808}" ShortID="306243564">
 									<ReferenceList>
@@ -65,6 +84,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Capsule_InsertDocument" ID="{47402614-A5EF-4DD0-87BF-05173B0DADE7}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{AFF96153-4082-4F08-9FB3-9F077EA17E63}" ShortID="151753334">
 									<ReferenceList>
@@ -76,6 +99,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Capsule_Open" ID="{E373ECBE-E848-42D6-9840-6429CF539D8D}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{019C72C9-ABBE-48CC-9252-A0BA70131C10}" ShortID="965426925">
 									<ReferenceList>
@@ -87,6 +114,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Capsule_RemoveDocument" ID="{0F52A9FB-D146-4E6D-B01C-141BC6022F6F}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{654D8C00-DC35-4478-89E5-E14AF847AF14}" ShortID="143398878">
 									<ReferenceList>
@@ -98,6 +129,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Flashback_End" ID="{206E351C-E726-433B-B988-C81E3B9F74AE}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{3693C60B-984B-4C62-94A5-A1C0B13D3441}" ShortID="291457674">
 									<ReferenceList>
@@ -109,6 +144,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Flashback_Start" ID="{BFBFCA90-3AFD-4194-A535-16A5D880B324}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{27F9AE64-88DB-4C54-8FCE-6663837DB505}" ShortID="797204147">
 									<ReferenceList>
@@ -120,6 +159,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Object_InvalidPlacement" ID="{1ABCFCB7-5C72-4E3F-B436-43C96D09A243}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{D6213C03-4B14-46E7-8B1A-94F6AE7F296A}" ShortID="854725471">
 									<ReferenceList>
@@ -131,6 +174,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Object_PickUp" ID="{34015FFC-F48B-4248-BC68-F4DFD12CF4B7}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{E1BAE055-97AA-4B32-B5AA-8FA0623D4CFD}" ShortID="44444242">
 									<ReferenceList>
@@ -142,6 +189,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Object_PutDown" ID="{1DEA431B-5F5C-4189-9434-DF55FCC864E7}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{8E5CE3AE-4492-46EE-AF0E-A356DAE917B0}" ShortID="167822249">
 									<ReferenceList>
@@ -153,6 +204,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Phone_Answer" ID="{FFF66E13-4B10-47B9-A769-045F421E5903}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{16CC1E12-7603-4457-9AD1-34B57C80D18E}" ShortID="732753947">
 									<ReferenceList>
@@ -164,6 +219,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Phone_HangUp" ID="{63AEF643-9F8F-4C42-9EE3-854A432C78FF}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{FF33AC0B-ADF4-45E8-A293-6FE544592965}" ShortID="800530741">
 									<ReferenceList>
@@ -175,6 +234,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Phone_KeyPress" ID="{4A977ABF-32BF-41D9-8510-DD6B486617F8}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{6EB33CB5-A393-4A62-9106-0B5694FDB294}" ShortID="885319021">
 									<ReferenceList>
@@ -185,18 +248,26 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Play_StampPress" ID="{91EAC67F-2FFB-451E-AA3D-A0284626B2A4}">
+						<Event Name="Play_Stamp_Press" ID="{91EAC67F-2FFB-451E-AA3D-A0284626B2A4}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{5C3DCB60-E58D-4236-A715-D8C9672F198D}" ShortID="1069896068">
 									<ReferenceList>
 										<Reference Name="Target">
-											<ObjectRef Name="StampPress" ID="{ABD62F7F-F56B-4C86-AC35-66A3979C52AF}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+											<ObjectRef Name="Stamp_Press" ID="{ABD62F7F-F56B-4C86-AC35-66A3979C52AF}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_Tube_ButtonPress" ID="{C69AE2C6-73BB-4A6F-BB10-45C0696468AB}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{B9F49DBB-817C-4718-A4EE-57B9C60F6994}" ShortID="212667894">
 									<ReferenceList>
@@ -208,6 +279,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_UI_ButtonClick" ID="{E2CD7DBF-1F0E-48CF-B5EA-E01B73E862BB}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{B0E7E55A-36D4-47C1-8264-D9190A1074F1}" ShortID="922836408">
 									<ReferenceList>
@@ -219,6 +294,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_UI_Dialogue_ChoiceSelect" ID="{98B03A17-94CF-4FE1-ADEA-CA442AF0FDFF}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{1DB3D9D3-C67C-47D7-85FF-7F6FC71497F9}" ShortID="449016871">
 									<ReferenceList>
@@ -230,6 +309,10 @@
 							</ChildrenList>
 						</Event>
 						<Event Name="Play_UI_Dialogue_Continue" ID="{5A49C3D3-54BC-4019-AE20-B3D1F4B56DA2}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{AF63FB5A-2B8D-4927-AE76-BAD910CA9519}" ShortID="739396900">
 									<ReferenceList>
@@ -240,43 +323,55 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="Play_Tube_InsertCapsule" ID="{507E4EA5-E7F8-405C-B92A-1AB1C9A9C468}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{AEF57F6F-0171-4D60-B57B-2E2A8E9C7B6A}" ShortID="33204142">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Tube_InsertCapsule" ID="{1CC97DA3-EF75-4B94-826E-E31212E3CA4C}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Catalogue_Purchase_Success" ID="{7F1A16E4-7F67-487E-8DF5-2DD4E6B57FDF}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{7AC70D54-419D-4DFD-B091-4D4F6E726D5B}" ShortID="681298501">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Catalogue_Purchase_Success" ID="{1DC38FA3-73BB-43C0-A862-263D7A44FBA4}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Catalogue_Purchase_Failure" ID="{78AE3FC6-8450-4083-9F56-C2EEFB2BD698}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{2C4749F1-AD54-4622-AA6F-009679F43623}" ShortID="343852553">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Catalogue_Purchase_Failure" ID="{FD0DD6E0-0319-4772-A2CF-398F6A97FB41}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Loop" ID="{D3A8BC07-BCD1-4CEC-8EF0-450CB2066717}" ShortID="399603027">
 					<ChildrenList>
-						<Folder Name="Ambience_Flashback" ID="{934E0C28-3D53-48C5-8E76-51EE868C3D9D}" ShortID="412337180">
-							<PropertyList>
-								<Property Name="Color" Type="int16" Value="4"/>
-								<Property Name="OverrideColor" Type="bool" Value="True"/>
-							</PropertyList>
-							<ChildrenList>
-								<Event Name="Start_Ambience_Flashback" ID="{E45D9ABD-75FF-4CE7-8625-C615AB70BE64}">
-									<ChildrenList>
-										<Action Name="" ID="{AD5C4752-8A70-45D9-B66F-A2CCBA163DEF}" ShortID="399819810">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Ambience_Flashback" ID="{9985006F-D779-43ED-AB9D-165E1F625786}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-								<Event Name="Strop_Ambience_Flashback" ID="{FA3653D1-74A7-4832-8011-1212A5ACCFC4}">
-									<ChildrenList>
-										<Action Name="" ID="{E0AAC505-B1F9-469E-BBAC-3889B1CEDCE7}" ShortID="1035616529">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Ambience_Flashback" ID="{9985006F-D779-43ED-AB9D-165E1F625786}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
-							</ChildrenList>
-						</Folder>
 						<Folder Name="Ambience_Menu" ID="{7273900B-B347-4390-ADDE-692E52C53228}" ShortID="810651181">
 							<PropertyList>
 								<Property Name="Color" Type="int16" Value="4"/>
@@ -288,13 +383,13 @@
 										<Action Name="" ID="{750D6813-8DA3-4780-8F2E-AD5D9D847CE1}" ShortID="883691897">
 											<ReferenceList>
 												<Reference Name="Target">
-													<ObjectRef Name="Ambience_Menu" ID="{9F0612C4-E79F-4F4D-8E0E-22402960D118}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+													<ObjectRef Name="Ambience_InMenu" ID="{9F0612C4-E79F-4F4D-8E0E-22402960D118}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>
 									</ChildrenList>
 								</Event>
-								<Event Name="Strop_Ambience_Menu" ID="{C66FB48B-CB5B-43AD-81DF-FC4FE843BE07}">
+								<Event Name="Stop_Ambience_Menu" ID="{C66FB48B-CB5B-43AD-81DF-FC4FE843BE07}">
 									<ChildrenList>
 										<Action Name="" ID="{22461CF5-B9D3-4D26-9E5A-7B8D2509D3F1}" ShortID="361599405">
 											<PropertyList>
@@ -302,7 +397,7 @@
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
-													<ObjectRef Name="Ambience_Menu" ID="{9F0612C4-E79F-4F4D-8E0E-22402960D118}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+													<ObjectRef Name="Ambience_InMenu" ID="{9F0612C4-E79F-4F4D-8E0E-22402960D118}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>
@@ -327,7 +422,7 @@
 										</Action>
 									</ChildrenList>
 								</Event>
-								<Event Name="Strop_Ambience_Office" ID="{B610158E-5047-48C1-B2CD-4C03CC699CB1}">
+								<Event Name="Stop_Ambience_Office" ID="{B610158E-5047-48C1-B2CD-4C03CC699CB1}">
 									<ChildrenList>
 										<Action Name="" ID="{D706AA62-7C1D-4E07-86ED-692D5F4FE03B}" ShortID="82621466">
 											<PropertyList>
@@ -360,7 +455,7 @@
 										</Action>
 									</ChildrenList>
 								</Event>
-								<Event Name="Strop_Music_EndOfDayScreen" ID="{8E228FA3-B8C8-49D5-8580-D7EC2C7E38E5}">
+								<Event Name="Stop_Music_EndOfDayScreen" ID="{8E228FA3-B8C8-49D5-8580-D7EC2C7E38E5}">
 									<ChildrenList>
 										<Action Name="" ID="{0ABF3BFA-56A8-4223-87BD-F8841E15CBF3}" ShortID="867557074">
 											<PropertyList>
@@ -393,7 +488,7 @@
 										</Action>
 									</ChildrenList>
 								</Event>
-								<Event Name="Strop_Music_EndOfWeekScreen" ID="{F05A0CE2-4BF0-4CE8-AFFD-ECD285DB660F}">
+								<Event Name="Stop_Music_EndOfWeekScreen" ID="{F05A0CE2-4BF0-4CE8-AFFD-ECD285DB660F}">
 									<ChildrenList>
 										<Action Name="" ID="{3659C01D-5FCD-4725-B8A7-9A9687491A53}" ShortID="209412417">
 											<PropertyList>
@@ -426,7 +521,7 @@
 										</Action>
 									</ChildrenList>
 								</Event>
-								<Event Name="Strop_Music_FiredScreen" ID="{A384050C-A5D6-4791-939A-E30CAC5C077F}">
+								<Event Name="Stop_Music_FiredScreen" ID="{A384050C-A5D6-4791-939A-E30CAC5C077F}">
 									<ChildrenList>
 										<Action Name="" ID="{7208B550-EAE3-4824-B113-C1CA45FE401E}" ShortID="205253692">
 											<PropertyList>
@@ -459,7 +554,7 @@
 										</Action>
 									</ChildrenList>
 								</Event>
-								<Event Name="Strop_Music_MainMenu" ID="{E7F01009-228A-47B1-94CC-8F7BB64E8F3D}">
+								<Event Name="Stop_Music_MainMenu" ID="{E7F01009-228A-47B1-94CC-8F7BB64E8F3D}">
 									<ChildrenList>
 										<Action Name="" ID="{0454FA72-201A-4AA0-BA64-89CA8EFAA248}" ShortID="16245989">
 											<PropertyList>
@@ -492,7 +587,7 @@
 										</Action>
 									</ChildrenList>
 								</Event>
-								<Event Name="Strop_Music_PauseMenu" ID="{4DD8C63C-61FE-4EA2-82EC-90EDA9F917ED}">
+								<Event Name="Stop_Music_PauseMenu" ID="{4DD8C63C-61FE-4EA2-82EC-90EDA9F917ED}">
 									<ChildrenList>
 										<Action Name="" ID="{F80B5876-9C16-4FB8-A726-09FBCC3A1F45}" ShortID="213564209">
 											<PropertyList>
@@ -501,6 +596,204 @@
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="Music_PauseMenu" ID="{7CCA6137-0ECE-48D4-A5AE-0354B3F90730}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Music_Flashback" ID="{934E0C28-3D53-48C5-8E76-51EE868C3D9D}" ShortID="412337180">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="11"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Event Name="Start_Music_Flashback" ID="{E45D9ABD-75FF-4CE7-8625-C615AB70BE64}">
+									<ChildrenList>
+										<Action Name="" ID="{AD5C4752-8A70-45D9-B66F-A2CCBA163DEF}" ShortID="399819810">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Flashback" ID="{9985006F-D779-43ED-AB9D-165E1F625786}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Music_Flashback" ID="{FA3653D1-74A7-4832-8011-1212A5ACCFC4}">
+									<ChildrenList>
+										<Action Name="" ID="{E0AAC505-B1F9-469E-BBAC-3889B1CEDCE7}" ShortID="1035616529">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Flashback" ID="{9985006F-D779-43ED-AB9D-165E1F625786}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="SFX_Drawing" ID="{D784A189-3866-44CF-97A0-B5752BFD9C0C}" ShortID="921710231">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Event Name="Start_SFX_Drawing" ID="{603E38FF-AD54-4AE9-9F49-CB2E245F3D52}">
+									<ChildrenList>
+										<Action Name="" ID="{24CEFF0F-B53F-4EC0-B463-4CADE50B303A}" ShortID="140846453">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="DrawingVariations" ID="{D1A07710-4BA1-4CA7-BB77-A120C6830F54}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_SFX_Drawing" ID="{1B84EB96-8F4F-4DD7-A0AC-E3A82EF39264}">
+									<ChildrenList>
+										<Action Name="" ID="{88377C63-0C5B-4761-A854-12BAF1A93526}" ShortID="518756568">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="DrawingVariations" ID="{D1A07710-4BA1-4CA7-BB77-A120C6830F54}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="SFX_Erasing" ID="{9658C979-BEF9-461C-9120-A380AC503136}" ShortID="847070393">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Event Name="Start_SFX_Erasing" ID="{A84DDE48-F110-4AF2-8B47-33939DBDDE5E}">
+									<ChildrenList>
+										<Action Name="" ID="{0680472A-1379-4960-939D-DBA79B268C66}" ShortID="439348231">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="ErasingVariations" ID="{F7783557-59CE-46A9-8819-952987FC2279}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_SFX_Erasing" ID="{C94FCE76-6925-45EF-B892-67AA981F920F}">
+									<ChildrenList>
+										<Action Name="" ID="{D347F541-F21A-4DE6-9B6A-27EDE088CCE7}" ShortID="105701690">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="ErasingVariations" ID="{F7783557-59CE-46A9-8819-952987FC2279}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="SFX_DialTone" ID="{D47876EE-B6B7-450E-8B8E-CD317C33B15A}" ShortID="476591735">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Event Name="Start_SFX_DialTone" ID="{0EDF0BFF-2B97-4906-A24B-CD799242DFBB}">
+									<ChildrenList>
+										<Action Name="" ID="{F40C80AB-E105-4A16-80FF-980C7BF5550F}" ShortID="1068004738">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Phone_DialTone" ID="{D484983D-BC98-4A8A-832F-E331EC03F06A}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_SFX_DialTone" ID="{173B554B-5DC0-4CE0-A79C-7F3DD741DE75}">
+									<ChildrenList>
+										<Action Name="" ID="{D8962BE9-3320-49ED-B0F1-FC13B858DEF1}" ShortID="899795527">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Phone_DialTone" ID="{D484983D-BC98-4A8A-832F-E331EC03F06A}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Music_Switch" ID="{07C53806-C85B-40CC-B4E8-4B56B87505AE}" ShortID="423496304">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="24"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Event Name="Start_Music_Switch" ID="{A7F81BFB-60DA-48FD-8AA3-103E37D1FDB5}">
+									<ChildrenList>
+										<Action Name="" ID="{67D171E1-8CEC-481C-BD77-B43BCCB93B9E}" ShortID="920720926">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Switch" ID="{FA25ECEA-A0AC-4255-9023-0C81FBD968BF}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Music_Switch" ID="{EF357D7A-3597-4ED9-AA86-18E1FC14744F}">
+									<ChildrenList>
+										<Action Name="" ID="{BBA26221-ECA8-4A6A-AC29-4D1913EEDDD0}" ShortID="720893737">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Music_Switch" ID="{FA25ECEA-A0AC-4255-9023-0C81FBD968BF}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Ambience_Switch" ID="{BA80E541-BD46-435F-811F-B3FE9CEBFDDA}" ShortID="253113774">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="17"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Event Name="Start_Ambience_Switch" ID="{855F90FF-0C16-4793-A989-714AC29C0FF7}">
+									<ChildrenList>
+										<Action Name="" ID="{AD99B2CF-0DEC-4463-B905-8DA41DB4A56F}" ShortID="558455620">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Ambience_Switch" ID="{50A9CD54-FB3B-4B6A-A6C3-32B605706F5E}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Stop_Ambience_Switch" ID="{7D826DD5-B333-48E5-B691-1EC27F82987E}">
+									<ChildrenList>
+										<Action Name="" ID="{CBE68444-F43C-42AD-9668-85AB0A769D4E}" ShortID="974708466">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Ambience_Switch" ID="{50A9CD54-FB3B-4B6A-A6C3-32B605706F5E}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>

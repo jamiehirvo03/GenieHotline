@@ -4,10 +4,13 @@
 		<UserProjectSettings Name="GenieHotline" ID="{981AF057-0586-42BB-B4E7-BEA09B809A79}">
 			<PropertyList>
 				<Property Name="AudioFileImporter\x64_FilesToImport" Type="string" Value="AAAAAAAAAAA="/>
-				<Property Name="AudioFilesImporter\DestinationFolder" Type="string" Value="C:\Users\Jamie\Documents\GitHub\Unity Projects\GenieHotline\GenieHotline_WwiseProject\Originals\SFX\Ambience\"/>
+				<Property Name="AudioFilesImporter\DestinationFolder" Type="string" Value="C:\Users\Jamie\Documents\Unity Projects\GenieHotline\GenieHotline_WwiseProject\Originals\SFX\SFX\Ambience\"/>
 				<Property Name="Event Action List\{06531B24-F800-4E77-88D7-C213045987B3}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{0EDF0BFF-2B97-4906-A24B-CD799242DFBB}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{0F52A9FB-D146-4E6D-B01C-141BC6022F6F}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{173B554B-5DC0-4CE0-A79C-7F3DD741DE75}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{1ABCFCB7-5C72-4E3F-B436-43C96D09A243}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{1B84EB96-8F4F-4DD7-A0AC-E3A82EF39264}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{1B9283F9-357B-403B-BE5D-578D9B660F59}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{1DEA431B-5F5C-4189-9434-DF55FCC864E7}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{1EDBA230-111E-471D-92B5-A2BDB5A4BC92}\x64_Expand States" Type="string" Value=""/>
@@ -15,23 +18,33 @@
 				<Property Name="Event Action List\{2CA57ED1-2000-4A1D-8271-888056C4B803}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{34015FFC-F48B-4248-BC68-F4DFD12CF4B7}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{3AD585AD-FDA2-4865-82AF-3DDB5C2D2A77}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{3D612995-FA1A-41AE-BE18-41158DA0A90A}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{47402614-A5EF-4DD0-87BF-05173B0DADE7}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{4A977ABF-32BF-41D9-8510-DD6B486617F8}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{4DD8C63C-61FE-4EA2-82EC-90EDA9F917ED}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{507E4EA5-E7F8-405C-B92A-1AB1C9A9C468}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{5A49C3D3-54BC-4019-AE20-B3D1F4B56DA2}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{603E38FF-AD54-4AE9-9F49-CB2E245F3D52}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{63AEF643-9F8F-4C42-9EE3-854A432C78FF}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{6B755281-D1D0-4FED-8584-1E39F53D1E1F}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{70F5F9C0-7173-4BBE-9AEA-BBB4132FFB0E}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{78AE3FC6-8450-4083-9F56-C2EEFB2BD698}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{7ADBCCAA-63A7-4EB4-8C6F-B768B9369715}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{7D826DD5-B333-48E5-B691-1EC27F82987E}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{7F1A16E4-7F67-487E-8DF5-2DD4E6B57FDF}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{7FF7C618-8F40-4F1E-9B11-CF4A7F493D38}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{855F90FF-0C16-4793-A989-714AC29C0FF7}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{87A5EFD9-59D2-4B94-9DA9-B4301AC8BD6A}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{895262F5-5DB2-43F7-ACFE-AED63F97EB84}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{8E228FA3-B8C8-49D5-8580-D7EC2C7E38E5}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{91EAC67F-2FFB-451E-AA3D-A0284626B2A4}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{95C6EEBD-9768-467B-8CCC-7E1715AB1570}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{98B03A17-94CF-4FE1-ADEA-CA442AF0FDFF}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{9F0F8331-F16F-4CD2-8DAE-7B83A4F1A30E}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{A10B7923-42CA-410A-AA71-F0F8CA647C77}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{A384050C-A5D6-4791-939A-E30CAC5C077F}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{A7F81BFB-60DA-48FD-8AA3-103E37D1FDB5}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{A84DDE48-F110-4AF2-8B47-33939DBDDE5E}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{AD1CCB4E-77D4-4F6A-87F9-86B7B1AEBD2A}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{B610158E-5047-48C1-B2CD-4C03CC699CB1}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{B79B9801-927B-4B36-97DB-C8470D1B1B28}\x64_Expand States" Type="string" Value=""/>
@@ -39,11 +52,13 @@
 				<Property Name="Event Action List\{C3BFD22C-C666-4823-ADD6-ECE3E9713F38}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{C66FB48B-CB5B-43AD-81DF-FC4FE843BE07}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{C69AE2C6-73BB-4A6F-BB10-45C0696468AB}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{C94FCE76-6925-45EF-B892-67AA981F920F}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{C9C85943-9443-43DE-BED5-C74C1A69A313}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{E2CD7DBF-1F0E-48CF-B5EA-E01B73E862BB}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{E373ECBE-E848-42D6-9840-6429CF539D8D}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{E45D9ABD-75FF-4CE7-8625-C615AB70BE64}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{E7F01009-228A-47B1-94CC-8F7BB64E8F3D}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{EF357D7A-3597-4ED9-AA86-18E1FC14744F}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{F05A0CE2-4BF0-4CE8-AFFD-ECD285DB660F}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{FA3653D1-74A7-4832-8011-1212A5ACCFC4}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{FB896350-49F3-4F21-BD68-73C9D3BDDFFC}\x64_Expand States" Type="string" Value=""/>
@@ -70,6 +85,8 @@
 				<Property Name="GenerateSoundBanks\x64_SelectedLanguages" Type="string" Value="BvDMKA=="/>
 				<Property Name="GenerateSoundBanks\x64_SelectedPlatforms" Type="string" Value="faz2pm298Gs="/>
 				<Property Name="HardwareController\CurrentSession" Type="string" Value="{00000000-0000-0000-0000-000000000000}"/>
+				<Property Name="Interactive Music\x64_{4406EB0D-6EE9-440E-A094-4414F8C262F6} - SegmentEditorZoomInfo" Type="string" Value="AAAAAAAA8D8AAAAAAADwPwAAAAAAiG5AAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
+				<Property Name="Interactive Music\x64_{6C59BA08-B517-4A4B-9079-A58F67499A88} - SegmentEditorZoomInfo" Type="string" Value="AAAAAAAA8D8AAAAAAADwPwAAAAAAiG5AAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
 				<Property Name="MeterView\LastObject1" Type="string" Value="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"/>
 				<Property Name="MeterView\MeterMode1" Type="int32" Value="1"/>
 				<Property Name="MixingDesk\LayoutInstanceId_{62E8459A-5203-483B-BE5B-F11366D161D1}\LastSession" Type="string" Value="{00000000-0000-0000-0000-000000000000}"/>
@@ -77,40 +94,40 @@
 				<Property Name="MonitoringManager\GameObjectFilter\GameObjectFilterVersion" Type="int32" Value="1"/>
 				<Property Name="MonitoringManager\GameObjectFilter\GameObjectFiltersEnable" Type="bool" Value="True"/>
 				<Property Name="MonitoringManager\GameObjectFilter\x64_GameObjectFilters" Type="string" Value=""/>
-				<Property Name="ObjectTabPanel\x64_CurrentObjects_{031E1E2C-DC25-4332-80C3-FFCC371AC803}" Type="string" Value="ewA1AEQAQQBBADMAMwA3AEUALQA0ADEARgA2AC0ANABFAEQANgAtADkAMgBFADIALQAzAEMAOQBFADgAQQBDADUARABEAEYAMAB9AAAAAAE="/>
+				<Property Name="ObjectTabPanel\x64_CurrentObjects_{031E1E2C-DC25-4332-80C3-FFCC371AC803}" Type="string" Value="ewA1AEQAQQBBADMAMwA3AEUALQA0ADEARgA2AC0ANABFAEQANgAtADkAMgBFADIALQAzAEMAOQBFADgAQQBDADUARABEAEYAMAB9AAAAAQE="/>
 				<Property Name="ObjectTabPanel\x64_CurrentObjects_{618C1FF9-37D4-45A7-AF0A-E2D511E44707}" Type="string" Value=""/>
 				<Property Name="ObjectTabPanel\x64_CurrentObjects_{826CEF9F-ACB3-45D2-8319-9C9994E4CA5C}" Type="string" Value=""/>
 				<Property Name="ObjectTabPanel\x64_CurrentObjects_{A45AAC64-78D1-46A7-88FA-F242B38651B4}" Type="string" Value=""/>
-				<Property Name="ObjectTabPanel\x64_CurrentObjects_{D5805147-985E-4C5B-B817-369AF1B7184D}" Type="string" Value="ewA1AEQAQQBBADMAMwA3AEUALQA0ADEARgA2AC0ANABFAEQANgAtADkAMgBFADIALQAzAEMAOQBFADgAQQBDADUARABEAEYAMAB9AAAAAAE="/>
+				<Property Name="ObjectTabPanel\x64_CurrentObjects_{D5805147-985E-4C5B-B817-369AF1B7184D}" Type="string" Value="ewBGAEEAMwA2ADUAMwBEADEALQA3ADQAQQA3AC0ANAA4ADMAMgAtADgAMAAxADEALQAxADIAMQAyAEEANQBBAEMAQwBGAEMANAB9AAAAAf97ADkAMwA0AEUAMABDADIAOAAtADMARAA1ADMALQA0ADgAQwA1AC0AOABFADcANgAtADUAMQBFAEUAOAA2ADgAQwAzAEQAOQBEAH0AAAAB/3sARAA3ADgANABBADEAOAA5AC0AMwA4ADYANgAtADQANABDAEYALQA5ADcAQQAwAC0AQgA1ADcANQAyAEIARgBEADkAQwAwAEMAfQAAAAH/ewAzAEEAQQAzAEEANwBFADIALQBDADgAMAAxAC0ANAA3AEIAMwAtADgAMAAzAEIALQA5AEEAMgA5AEYAMgA2ADcAMgBGADUANgB9AAAAAf97AEUARAA5ADAAMQAzADIAQgAtADUANQAzAEUALQA0ADkANQA0AC0AQQBDADgARgAtAEUAMAA2AEYARgBGADgARABFAEMARgAwAH0AAAABAXsANwA2ADkANABCADEARQA5AC0ANQA4ADIAMgAtADQAQwBDAEIALQBCAEUAQwA5AC0AQQA3ADQANgAxADcANgA4AEIAOQBFAEMAfQAAAAAB"/>
 				<Property Name="ObjectTabPanel\x64_CurrentObjects_{FB6925F8-3EDD-42F1-B446-654A30D756CF}" Type="string" Value=""/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\Audio_FocusedObject" Type="string" Value="{27092F88-225A-1154-6725-C8A34F3D4482}"/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\CurrentSearch" Type="string" Value=""/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\CurrentTab" Type="int32" Value="1"/>
-				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\Events_FocusedObject" Type="string" Value="{934E0C28-3D53-48C5-8E76-51EE868C3D9D}"/>
-				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\Game Syncs_FocusedObject" Type="string" Value="{41E257FC-72B2-43AE-B646-F209A5B53BCE}"/>
+				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\Events_FocusedObject" Type="string" Value="{1ABCFCB7-5C72-4E3F-B436-43C96D09A243}"/>
+				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\Game Syncs_FocusedObject" Type="string" Value="{E04B8F4F-BCE6-4F8F-A120-11D07551F862}"/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\Queries_FocusedObject" Type="string" Value="{23EC2DE3-3ED8-4B82-AC99-92E25F2E4C6B}"/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\Sessions_FocusedObject" Type="string" Value="{4C96B38B-3DB4-40C7-91C9-665510E38993}"/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\ShareSets_FocusedObject" Type="string" Value="{E312AA2F-7D32-49AE-9B3F-853E8C0370AC}"/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\SoundBanks_FocusedObject" Type="string" Value="{5DAA337E-41F6-4ED6-92E2-3C9E8AC5DDF0}"/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\x64_Audio_LastExpandedState" Type="string" Value="iC8JJ1oiVBFnJcijTz1EguraiCN1l8ZGou3FIio5d1b4u6dewGRQSoghoH6L4h1o"/>
-				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\x64_Events_LastExpandedState" Type="string" Value="/PCbpkrYfEir3Vb3HLKhJgRq/MyigX5ChEibUVkV/z8HvKjT0bzsTI7wRQyyBmcXKAxOk1M9xUiOdlHuhow9nQuQc3JHs5BDrd5pLlLFMih1FvXIOW1ET7olDTwzmgewXOyiSVV8CkKftZUBiHJzhu4LHA40VvNPpHtu+5dUMGVWBBqAO/KJQbTRVrcpHBzDgpiJZXvUvkSVTUcqKlLkqw1QikTCRpFIuyHpwCPfovLip6M6AcizR4A7minyZy9W3vWaMB8D4Eybm8ClNidTQw=="/>
-				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\x64_Game Syncs_LastExpandedState" Type="string" Value="8XVhy4BgI0qS7wgH4wTQwV72YAaHKSxJhGkMiFtQgNIqgUmRwsw4QqBVLoGuFbQgueepWclhGkapb0mXtUGlnOtNMcliEvFDjsJoGzi0r3o6p1DiwWEwTYKu3ZZ7IjRdgh4d3FFLpUeNK2EQTl0Ad46BJUB/CXJKtpK4ouJmPcv8V3ZsWEdBTb1MaLCfkdsp"/>
+				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\x64_Events_LastExpandedState" Type="string" Value="/PCbpkrYfEir3Vb3HLKhJgRq/MyigX5ChEibUVkV/z8HvKjT0bzsTI7wRQyyBmcXQeWAuka9X0OBH7P+nOv92gY4xQdbyMxAtOhLVrh1Ba7udnjUt7YORYuOzTF8M7FaiaGE12Y4z0SXoLV1K/2cDHnJWJb5vhxGkSCjgKxQMTbip6M6AcizR4A7minyZy9W3vWaMB8D4Eybm8ClNidTQw=="/>
+				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\x64_Game Syncs_LastExpandedState" Type="string" Value="8XVhy4BgI0qS7wgH4wTQwV72YAaHKSxJhGkMiFtQgNIqgUmRwsw4QqBVLoGuFbQgT49L4Oa8j0+hIBHQdVH4YrnnqVnJYRpGqW9Jl7VBpZyOgSVAfwlySraSuKLiZj3L/Fd2bFhHQU29TGiwn5HbKQ=="/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\x64_Queries_LastExpandedState" Type="string" Value="4y3sI9g+gkusmZLiXy5Maw=="/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\x64_Sessions_LastExpandedState" Type="string" Value="i7OWTLQ9x0CRyWZVEOOJk/eqd2Rl45BJo5Llm4JLZBjN5FEXGIAsTpqKx3dk0dZT"/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\x64_ShareSets_LastExpandedState" Type="string" Value="dz8JQZ+CiE2GAeiyXz1HgaDdewGxG+FMgHd5WU7EWFxAIKFKnAQPQKvNbu0ZLsHXQnPDFEc4/0mgXFAHmRvtUEeFzTJGqUdFu7Fp9E55YTkupvS2m0+mRbKAyAaF5lKWnRgRv2JDUEKMdrgorLrZdw=="/>
 				<Property Name="ProjectExplorer\LayoutInstanceId_{C5DEE3D3-9B34-44D9-82B7-68B00E639D10}\x64_SoundBanks_LastExpandedState" Type="string" Value="P2eOyUyiqEiWDxBWX/5woPogjeE9y/FMhas8/f5NHJ8="/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\Audio_FocusedObject" Type="string" Value="{F306D470-5C2F-4211-9065-F8E6D74B55B8}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\Audio_FocusedObject" Type="string" Value="{7694B1E9-5822-4CCB-BEC9-A7461768B9EC}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentSearch" Type="string" Value=""/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentTab" Type="int32" Value="2"/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\Events_FocusedObject" Type="string" Value="{00000000-0000-0000-0000-000000000000}"/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\Game Syncs_FocusedObject" Type="string" Value="{0660F65E-2987-492C-8469-0C885B5080D2}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentTab" Type="int32" Value="0"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\Events_FocusedObject" Type="string" Value="{A69BF0FC-D84A-487C-ABDD-56F71CB2A126}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\Game Syncs_FocusedObject" Type="string" Value="{EC2AA2B3-CA1A-47BD-BD48-A982BBA4A1E1}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Queries_FocusedObject" Type="string" Value="{23EC2DE3-3ED8-4B82-AC99-92E25F2E4C6B}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Sessions_FocusedObject" Type="string" Value="{4C96B38B-3DB4-40C7-91C9-665510E38993}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\ShareSets_FocusedObject" Type="string" Value="{41093F77-829F-4D88-8601-E8B25F3D4781}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\SoundBanks_FocusedObject" Type="string" Value="{5DAA337E-41F6-4ED6-92E2-3C9E8AC5DDF0}"/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Audio_LastExpandedState" Type="string" Value="iC8JJ1oiVBFnJcijTz1EguraiCN1l8ZGou3FIio5d1ZjXPI1zp5UQ7ML0TJzSjh52KQUFaYdKkGhfnXKDCFJ8/i7p17AZFBKiCGgfoviHWgKQaHVrUDiS5/bQe97G/dXaaul+M3O+kSBLRXANY27mFTNqVA7+2pLpsMytgVwb16EMKIiGfOCRYrWoqrZp5KMrbccQYQeTkq17dx3SkQ7CXDUBvMvXBFCkGX45tdLVbg90EXmg/9pSbuDCgGpFo7MXOBHiGqyg0aYt3eK5QPuH68xX7bQK9NMoXaTYzG2xSE="/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Audio_LastExpandedState" Type="string" Value="iC8JJ1oiVBFnJcijTz1EguraiCN1l8ZGou3FIio5d1ZjXPI1zp5UQ7ML0TJzSjh52KQUFaYdKkGhfnXKDCFJ8w74d2pbhK9PsSmzj3ivvoH4u6dewGRQSoghoH6L4h1oCkGh1a1A4kuf20Hvexv3V2mrpfjNzvpEgS0VwDWNu5hUzalQO/tqS6bDMrYFcG9ehDCiIhnzgkWK1qKq2aeSjK23HEGEHk5Kte3cd0pEOwnq7CX6rKBVQpAjDIH72Wi/cNQG8y9cEUKQZfjm10tVuD3QReaD/2lJu4MKAakWjsxc4EeIarKDRpi3d4rlA+4f"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Events_LastExpandedState" Type="string" Value="/PCbpkrYfEir3Vb3HLKhJgRq/MyigX5ChEibUVkV/z/e9ZowHwPgTJubwKU2J1ND"/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Game Syncs_LastExpandedState" Type="string" Value="8XVhy4BgI0qS7wgH4wTQwV72YAaHKSxJhGkMiFtQgNIqgUmRwsw4QqBVLoGuFbQgueepWclhGkapb0mXtUGlnOtNMcliEvFDjsJoGzi0r3o6p1DiwWEwTYKu3ZZ7IjRdgh4d3FFLpUeNK2EQTl0Ad46BJUB/CXJKtpK4ouJmPcv8V3ZsWEdBTb1MaLCfkdsp"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Game Syncs_LastExpandedState" Type="string" Value="8XVhy4BgI0qS7wgH4wTQwV72YAaHKSxJhGkMiFtQgNIqgUmRwsw4QqBVLoGuFbQgT49L4Oa8j0+hIBHQdVH4YrnnqVnJYRpGqW9Jl7VBpZyOgSVAfwlySraSuKLiZj3L/Fd2bFhHQU29TGiwn5HbKQ=="/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Queries_LastExpandedState" Type="string" Value="4y3sI9g+gkusmZLiXy5Maw=="/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Sessions_LastExpandedState" Type="string" Value="i7OWTLQ9x0CRyWZVEOOJk/eqd2Rl45BJo5Llm4JLZBjN5FEXGIAsTpqKx3dk0dZT"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\x64_ShareSets_LastExpandedState" Type="string" Value="dz8JQZ+CiE2GAeiyXz1HgaDdewGxG+FMgHd5WU7EWFxoiQqzt5pFQKA1V4dIbwMNQCChSpwED0CrzW7tGS7B10JzwxRHOP9JoFxQB5kb7VBHhc0yRqlHRbuxafROeWE5Lqb0tptPpkWygMgGheZSlp0YEb9iQ1BCjHa4KKy62Xc="/>
@@ -118,31 +135,31 @@
 				<Property Name="ProjectExplorer\SelectionChannel_255\Audio_FocusedObject" Type="string" Value="{27092F88-225A-1154-6725-C8A34F3D4482}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_255\CurrentSearch" Type="string" Value=""/>
 				<Property Name="ProjectExplorer\SelectionChannel_255\CurrentTab" Type="int32" Value="1"/>
-				<Property Name="ProjectExplorer\SelectionChannel_255\Events_FocusedObject" Type="string" Value="{934E0C28-3D53-48C5-8E76-51EE868C3D9D}"/>
-				<Property Name="ProjectExplorer\SelectionChannel_255\Game Syncs_FocusedObject" Type="string" Value="{41E257FC-72B2-43AE-B646-F209A5B53BCE}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_255\Events_FocusedObject" Type="string" Value="{1ABCFCB7-5C72-4E3F-B436-43C96D09A243}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_255\Game Syncs_FocusedObject" Type="string" Value="{E04B8F4F-BCE6-4F8F-A120-11D07551F862}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_255\Queries_FocusedObject" Type="string" Value="{23EC2DE3-3ED8-4B82-AC99-92E25F2E4C6B}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_255\Sessions_FocusedObject" Type="string" Value="{4C96B38B-3DB4-40C7-91C9-665510E38993}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_255\ShareSets_FocusedObject" Type="string" Value="{E312AA2F-7D32-49AE-9B3F-853E8C0370AC}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_255\SoundBanks_FocusedObject" Type="string" Value="{5DAA337E-41F6-4ED6-92E2-3C9E8AC5DDF0}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_255\x64_Audio_LastExpandedState" Type="string" Value="iC8JJ1oiVBFnJcijTz1EguraiCN1l8ZGou3FIio5d1b4u6dewGRQSoghoH6L4h1o"/>
-				<Property Name="ProjectExplorer\SelectionChannel_255\x64_Events_LastExpandedState" Type="string" Value="/PCbpkrYfEir3Vb3HLKhJgRq/MyigX5ChEibUVkV/z8HvKjT0bzsTI7wRQyyBmcXKAxOk1M9xUiOdlHuhow9nQuQc3JHs5BDrd5pLlLFMih1FvXIOW1ET7olDTwzmgewXOyiSVV8CkKftZUBiHJzhu4LHA40VvNPpHtu+5dUMGVWBBqAO/KJQbTRVrcpHBzDgpiJZXvUvkSVTUcqKlLkqw1QikTCRpFIuyHpwCPfovLip6M6AcizR4A7minyZy9W3vWaMB8D4Eybm8ClNidTQw=="/>
-				<Property Name="ProjectExplorer\SelectionChannel_255\x64_Game Syncs_LastExpandedState" Type="string" Value="8XVhy4BgI0qS7wgH4wTQwV72YAaHKSxJhGkMiFtQgNIqgUmRwsw4QqBVLoGuFbQgueepWclhGkapb0mXtUGlnOtNMcliEvFDjsJoGzi0r3o6p1DiwWEwTYKu3ZZ7IjRdgh4d3FFLpUeNK2EQTl0Ad46BJUB/CXJKtpK4ouJmPcv8V3ZsWEdBTb1MaLCfkdsp"/>
+				<Property Name="ProjectExplorer\SelectionChannel_255\x64_Events_LastExpandedState" Type="string" Value="/PCbpkrYfEir3Vb3HLKhJgRq/MyigX5ChEibUVkV/z8HvKjT0bzsTI7wRQyyBmcXQeWAuka9X0OBH7P+nOv92gY4xQdbyMxAtOhLVrh1Ba7udnjUt7YORYuOzTF8M7FaiaGE12Y4z0SXoLV1K/2cDHnJWJb5vhxGkSCjgKxQMTbip6M6AcizR4A7minyZy9W3vWaMB8D4Eybm8ClNidTQw=="/>
+				<Property Name="ProjectExplorer\SelectionChannel_255\x64_Game Syncs_LastExpandedState" Type="string" Value="8XVhy4BgI0qS7wgH4wTQwV72YAaHKSxJhGkMiFtQgNIqgUmRwsw4QqBVLoGuFbQgT49L4Oa8j0+hIBHQdVH4YrnnqVnJYRpGqW9Jl7VBpZyOgSVAfwlySraSuKLiZj3L/Fd2bFhHQU29TGiwn5HbKQ=="/>
 				<Property Name="ProjectExplorer\SelectionChannel_255\x64_Queries_LastExpandedState" Type="string" Value="4y3sI9g+gkusmZLiXy5Maw=="/>
 				<Property Name="ProjectExplorer\SelectionChannel_255\x64_Sessions_LastExpandedState" Type="string" Value="i7OWTLQ9x0CRyWZVEOOJk/eqd2Rl45BJo5Llm4JLZBjN5FEXGIAsTpqKx3dk0dZT"/>
 				<Property Name="ProjectExplorer\SelectionChannel_255\x64_ShareSets_LastExpandedState" Type="string" Value="dz8JQZ+CiE2GAeiyXz1HgaDdewGxG+FMgHd5WU7EWFxAIKFKnAQPQKvNbu0ZLsHXQnPDFEc4/0mgXFAHmRvtUEeFzTJGqUdFu7Fp9E55YTkupvS2m0+mRbKAyAaF5lKWnRgRv2JDUEKMdrgorLrZdw=="/>
 				<Property Name="ProjectExplorer\SelectionChannel_255\x64_SoundBanks_LastExpandedState" Type="string" Value="P2eOyUyiqEiWDxBWX/5woPogjeE9y/FMhas8/f5NHJ8="/>
-				<Property Name="ProjectExplorer\SelectionChannel_2\Audio_FocusedObject" Type="string" Value="{1E8506A6-EE1E-4668-A938-576C12AC3863}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_2\Audio_FocusedObject" Type="string" Value="{AD7164E2-0E48-44F3-B62C-C4B7EF482357}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_2\CurrentSearch" Type="string" Value=""/>
-				<Property Name="ProjectExplorer\SelectionChannel_2\CurrentTab" Type="int32" Value="0"/>
+				<Property Name="ProjectExplorer\SelectionChannel_2\CurrentTab" Type="int32" Value="3"/>
 				<Property Name="ProjectExplorer\SelectionChannel_2\Events_FocusedObject" Type="string" Value="{A69BF0FC-D84A-487C-ABDD-56F71CB2A126}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_2\Game Syncs_FocusedObject" Type="string" Value="{CB6175F1-6080-4A23-92EF-0807E304D0C1}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_2\Queries_FocusedObject" Type="string" Value="{23EC2DE3-3ED8-4B82-AC99-92E25F2E4C6B}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_2\Sessions_FocusedObject" Type="string" Value="{4C96B38B-3DB4-40C7-91C9-665510E38993}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_2\ShareSets_FocusedObject" Type="string" Value="{41093F77-829F-4D88-8601-E8B25F3D4781}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_2\SoundBanks_FocusedObject" Type="string" Value="{5DAA337E-41F6-4ED6-92E2-3C9E8AC5DDF0}"/>
-				<Property Name="ProjectExplorer\SelectionChannel_2\x64_Audio_LastExpandedState" Type="string" Value="iC8JJ1oiVBFnJcijTz1EguraiCN1l8ZGou3FIio5d1b4u6dewGRQSoghoH6L4h1oCkGh1a1A4kuf20Hvexv3V2mrpfjNzvpEgS0VwDWNu5hw1AbzL1wRQpBl+ObXS1W4PdBF5oP/aUm7gwoBqRaOzFzgR4hqsoNGmLd3iuUD7h8="/>
+				<Property Name="ProjectExplorer\SelectionChannel_2\x64_Audio_LastExpandedState" Type="string" Value="iC8JJ1oiVBFnJcijTz1EguraiCN1l8ZGou3FIio5d1b4u6dewGRQSoghoH6L4h1oCkGh1a1A4kuf20Hvexv3V2mrpfjNzvpEgS0VwDWNu5hUzalQO/tqS6bDMrYFcG9ehDCiIhnzgkWK1qKq2aeSjK23HEGEHk5Kte3cd0pEOwnq7CX6rKBVQpAjDIH72Wi/cNQG8y9cEUKQZfjm10tVuD3QReaD/2lJu4MKAakWjsxc4EeIarKDRpi3d4rlA+4f"/>
 				<Property Name="ProjectExplorer\SelectionChannel_2\x64_Events_LastExpandedState" Type="string" Value="/PCbpkrYfEir3Vb3HLKhJt71mjAfA+BMm5vApTYnU0M="/>
-				<Property Name="ProjectExplorer\SelectionChannel_2\x64_Game Syncs_LastExpandedState" Type="string" Value="8XVhy4BgI0qS7wgH4wTQwbnnqVnJYRpGqW9Jl7VBpZyOgSVAfwlySraSuKLiZj3L/Fd2bFhHQU29TGiwn5HbKQ=="/>
+				<Property Name="ProjectExplorer\SelectionChannel_2\x64_Game Syncs_LastExpandedState" Type="string" Value="8XVhy4BgI0qS7wgH4wTQwV72YAaHKSxJhGkMiFtQgNK556lZyWEaRqlvSZe1QaWcjoElQH8Jckq2krii4mY9y/xXdmxYR0FNvUxosJ+R2yk="/>
 				<Property Name="ProjectExplorer\SelectionChannel_2\x64_Queries_LastExpandedState" Type="string" Value="4y3sI9g+gkusmZLiXy5Maw=="/>
 				<Property Name="ProjectExplorer\SelectionChannel_2\x64_Sessions_LastExpandedState" Type="string" Value="i7OWTLQ9x0CRyWZVEOOJk/eqd2Rl45BJo5Llm4JLZBjN5FEXGIAsTpqKx3dk0dZT"/>
 				<Property Name="ProjectExplorer\SelectionChannel_2\x64_ShareSets_LastExpandedState" Type="string" Value="dz8JQZ+CiE2GAeiyXz1HgaDdewGxG+FMgHd5WU7EWFxAIKFKnAQPQKvNbu0ZLsHXQnPDFEc4/0mgXFAHmRvtUEeFzTJGqUdFu7Fp9E55YTkupvS2m0+mRbKAyAaF5lKWnRgRv2JDUEKMdrgorLrZdw=="/>
@@ -166,7 +183,7 @@
 				<Property Name="SchematicView\SearchText" Type="string" Value=""/>
 				<Property Name="SoundBank Manager\x64_Expand Folders Auto" Type="string" Value="AgAAAAQAAAA="/>
 				<Property Name="SoundBank Manager\x64_Expand Folders User" Type="string" Value="BwAAAA=="/>
-				<Property Name="SoundBank Manager\x64_Expand States Auto" Type="string" Value="BGr8zKKBfkKESJtRWRX/Pwe8qNPRvOxMjvBFDLIGZxcoDE6TUz3FSI52Ue6GjD2dC5BzckezkEOt3mkuUsUyKHUW9cg5bURPuiUNPDOaB7Bc7KJJVXwKQp+1lQGIcnOG7gscDjRW80+ke277l1QwZVYEGoA78olBtNFWtykcHMOCmIlle9S+RJVNRyoqUuSrDVCKRMJGkUi7IenAI9+i8uKnozoByLNHgDuaKfJnL1ZjXPI1zp5UQ7ML0TJzSjh52KQUFaYdKkGhfnXKDCFJ8w74d2pbhK9PsSmzj3ivvoE="/>
+				<Property Name="SoundBank Manager\x64_Expand States Auto" Type="string" Value="BGr8zKKBfkKESJtRWRX/Pwe8qNPRvOxMjvBFDLIGZxcLkHNyR7OQQ63eaS5SxTIodRb1yDltRE+6JQ08M5oHsFzsoklVfApCn7WVAYhyc4buCxwONFbzT6R7bvuXVDBlVgQagDvyiUG00Va3KRwcwygMTpNTPcVIjnZR7oaMPZ2CmIlle9S+RJVNRyoqUuSrDVCKRMJGkUi7IenAI9+i8gY4xQdbyMxAtOhLVrh1Ba7ip6M6AcizR4A7minyZy9WY1zyNc6eVEOzC9Eyc0o4edikFBWmHSpBoX51ygwhSfMO+HdqW4SvT7Eps494r76B"/>
 				<Property Name="SoundBank Manager\x64_Expand States User" Type="string" Value="+iCN4T3L8UyFqzz9/k0cnw=="/>
 				<Property Name="SoundBankHeaderFilePath" Type="string" Value="GeneratedSoundBanks\"/>
 				<Property Name="SoundBankPaths" Type="string">
@@ -202,6 +219,7 @@
 				<Property Name="SwitchContainerEditorLocation\{1D722848-B3DF-497F-ADD4-AA32D9FCF2CE}\x64_Collapsed States" Type="string" Value=""/>
 				<Property Name="SwitchContainerEditorLocation\{50A9CD54-FB3B-4B6A-A6C3-32B605706F5E}\x64_Collapsed States" Type="string" Value=""/>
 				<Property Name="SwitchContainerEditorLocation\{53CAA444-03DC-4CD2-8477-587C9AD50ADC}\x64_Collapsed States" Type="string" Value=""/>
+				<Property Name="SwitchContainerEditorLocation\{FA25ECEA-A0AC-4255-9023-0C81FBD968BF}\x64_Collapsed States" Type="string" Value=""/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabLeft_{031E1E2C-DC25-4332-80C3-FFCC371AC803}\CurrentSearch" Type="string" Value=""/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabLeft_{031E1E2C-DC25-4332-80C3-FFCC371AC803}\RecentCategoriesTopCount" Type="int32" Value="0"/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabLeft_{031E1E2C-DC25-4332-80C3-FFCC371AC803}\VisualOptions" Type="int32" Value="2"/>
@@ -310,8 +328,8 @@
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_ExpandedGroups" Type="string" Value="AAAAAAAAAAA="/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_ExpandedGroupsAllMode" Type="string" Value="AAAAAAAAAAA="/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_HiddenCategories" Type="string" Value="AgAAAAAAAABIRFIATUlESQA="/>
-				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_InspectedObject" Type="string" Value=""/>
-				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_RecentCategories" Type="string" Value="DAAAAAAAAABSb3V0aW5nAABHZW5lcmFsAEZhdm9yaXRlcwBBbGwATWV0YWRhdGEAQWR2YW5jZWQAQ29udmVyc2lvbgBFZmZlY3RzAFN0YXRlcwBSVFBDAFBvc2l0aW9uaW5nAA=="/>
+				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_InspectedObject" Type="string" Value="6bGUdiJYy0y+yadGF2i57A=="/>
+				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_RecentCategories" Type="string" Value="DAAAAAAAAABHZW5lcmFsAABSb3V0aW5nAEZhdm9yaXRlcwBSVFBDAFN0YXRlcwBBZHZhbmNlZABNZXRhZGF0YQBBbGwAQ29udmVyc2lvbgBFZmZlY3RzAFBvc2l0aW9uaW5nAA=="/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{FB6925F8-3EDD-42F1-B446-654A30D756CF}\CurrentSearch" Type="string" Value=""/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{FB6925F8-3EDD-42F1-B446-654A30D756CF}\RecentCategoriesTopCount" Type="int32" Value="0"/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{FB6925F8-3EDD-42F1-B446-654A30D756CF}\VisualOptions" Type="int32" Value="2"/>

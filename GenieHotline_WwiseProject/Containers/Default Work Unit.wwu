@@ -18,9 +18,15 @@
 					</ReferenceList>
 					<ChildrenList>
 						<SwitchContainer Name="Ambience_Switch" ID="{50A9CD54-FB3B-4B6A-A6C3-32B605706F5E}" ShortID="981721026">
+							<PropertyList>
+								<Property Name="SwitchBehavior" Type="int16" Value="1"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+								</Reference>
+								<Reference Name="DefaultSwitchOrState">
+									<ObjectRef Name="Office" ID="{23DB4F01-A515-416E-B35A-BB238BE3B934}" WorkUnitID="{0660F65E-2987-492C-8469-0C885B5080D2}"/>
 								</Reference>
 								<Reference Name="OutputBus">
 									<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
@@ -32,7 +38,17 @@
 							<ChildrenList>
 								<Sound Name="Ambience_Office" ID="{72DBAE3D-26BE-4315-A120-39AF4D00AD77}" ShortID="631386109">
 									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>20</Value>
+											</ValueList>
+										</Property>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>30</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -42,10 +58,39 @@
 											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 										</Reference>
 									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ambience cot, air conditioning running, slight pulsating feel from AC unit as it runs, pressure release somewhere in the distance" ID="{6746F596-034B-4B1B-9827-5B91FA3E356C}">
+											<PropertyList>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\ambience cot, air conditioning running, slight pulsating feel from AC unit as it runs, pressure release somewhere in the distance.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="720987331"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="ambience cot, air conditioning running, slight pulsating feel from AC unit as it runs, pressure release somewhere in the distance" ID="{6746F596-034B-4B1B-9827-5B91FA3E356C}" Platform="Linked"/>
+									</ActiveSourceList>
 								</Sound>
-								<Sound Name="Ambience_Menu" ID="{9F0612C4-E79F-4F4D-8E0E-22402960D118}" ShortID="366958615">
+								<Sound Name="Ambience_InMenu" ID="{9F0612C4-E79F-4F4D-8E0E-22402960D118}" ShortID="366958615">
 									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>25</Value>
+											</ValueList>
+										</Property>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>70</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -55,31 +100,63 @@
 											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 										</Reference>
 									</ReferenceList>
-								</Sound>
-								<Sound Name="Ambience_Flashback" ID="{9985006F-D779-43ED-AB9D-165E1F625786}" ShortID="1008657771">
-									<PropertyList>
-										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DSGNDron_EMF_Designed_Drone_Ambience_Forbidden_Cave" ID="{2B201A97-605B-47C1-879C-F4F8CA7758C1}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="4.55785"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="153.03308"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-24</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\DSGNDron_EMF_Designed_Drone_Ambience_Forbidden_Cave.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="50351141"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DSGNDron_EMF_Designed_Drone_Ambience_Forbidden_Cave" ID="{2B201A97-605B-47C1-879C-F4F8CA7758C1}" Platform="Linked"/>
+									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
 							<GroupingInfo>
 								<GroupingBehaviorList>
 									<GroupingBehavior>
 										<ItemRef Name="Ambience_Office" ID="{72DBAE3D-26BE-4315-A120-39AF4D00AD77}"/>
+										<PropertyList>
+											<Property Name="ContinuePlay" Type="bool" Value="True"/>
+											<Property Name="FadeInTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+											<Property Name="FadeOutTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+										</PropertyList>
 									</GroupingBehavior>
 									<GroupingBehavior>
-										<ItemRef Name="Ambience_Flashback" ID="{9985006F-D779-43ED-AB9D-165E1F625786}"/>
-									</GroupingBehavior>
-									<GroupingBehavior>
-										<ItemRef Name="Ambience_Menu" ID="{9F0612C4-E79F-4F4D-8E0E-22402960D118}"/>
+										<ItemRef Name="Ambience_InMenu" ID="{9F0612C4-E79F-4F4D-8E0E-22402960D118}"/>
+										<PropertyList>
+											<Property Name="ContinuePlay" Type="bool" Value="True"/>
+											<Property Name="FadeInTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+											<Property Name="FadeOutTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+										</PropertyList>
 									</GroupingBehavior>
 								</GroupingBehaviorList>
 								<GroupingList>
@@ -90,15 +167,9 @@
 										</ItemList>
 									</Grouping>
 									<Grouping>
-										<SwitchRef Name="Menu" ID="{508BC023-460B-458A-87F2-B80419AA5B49}"/>
+										<SwitchRef Name="InMenu" ID="{508BC023-460B-458A-87F2-B80419AA5B49}"/>
 										<ItemList>
-											<ItemRef Name="Ambience_Menu" ID="{9F0612C4-E79F-4F4D-8E0E-22402960D118}"/>
-										</ItemList>
-									</Grouping>
-									<Grouping>
-										<SwitchRef Name="Flashback" ID="{41E257FC-72B2-43AE-B646-F209A5B53BCE}"/>
-										<ItemList>
-											<ItemRef Name="Ambience_Flashback" ID="{9985006F-D779-43ED-AB9D-165E1F625786}"/>
+											<ItemRef Name="Ambience_InMenu" ID="{9F0612C4-E79F-4F4D-8E0E-22402960D118}"/>
 										</ItemList>
 									</Grouping>
 								</GroupingList>
@@ -131,148 +202,22 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="Object_InvalidPlacement" ID="{F94C2E7E-DC87-44BB-9633-225329E54CB3}" ShortID="1004567108">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Phone_KeyPress" ID="{F20BCE8B-E903-4A11-BC08-AB84151E7D3A}" ShortID="839636113">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Object_PickUp" ID="{57154938-7B51-44F0-9359-8ECC907D2F48}" ShortID="628382379">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Object_PutDown" ID="{730783D4-16D1-427C-8C39-FCE6DCBD6D97}" ShortID="128926616">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Phone_Answer" ID="{CCF6A43C-E012-4B4C-BD79-15DBF999150C}" ShortID="539739514">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Phone_HangUp" ID="{FCB26525-A76D-44FC-93D4-F6F267404887}" ShortID="44366182">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="StampPress" ID="{ABD62F7F-F56B-4C86-AC35-66A3979C52AF}" ShortID="54694910">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Book_FlipPage" ID="{ADFDD465-F0D0-4118-9573-B2423201DE8B}" ShortID="1013378830">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Capsule_Open" ID="{FD9DA8A2-F6B7-4E8F-A7C0-8514037C4479}" ShortID="200118345">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Capsule_Close" ID="{BA25DA9C-E306-499E-9758-363004B932DD}" ShortID="139266716">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Capsule_InsertDocument" ID="{C02DC96E-B16A-4729-8874-63470EA2C099}" ShortID="911329342">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Capsule_Empty" ID="{80F87477-C1A1-47E8-A733-AB66E314DDED}" ShortID="497791398">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Capsule_RemoveDocument" ID="{37B3A0CD-1A04-42DB-A611-50589FB1D03D}" ShortID="745117527">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<Sound Name="Tube_ButtonPress" ID="{ED90132B-553E-4954-AC8F-E06FFF8DECF0}" ShortID="209669122">
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-										</Reference>
-									</ReferenceList>
-								</Sound>
-								<RandomSequenceContainer Name="Tube_Activation" ID="{B65F31AF-2BD0-4CD3-A176-936331B6C521}" ShortID="353579084">
 									<PropertyList>
-										<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>40</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>40</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-1100</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -283,40 +228,53 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<Sound Name="Activation_Suction" ID="{363E7738-5B09-45EE-A598-507617EBEEDE}" ShortID="918771512">
-											<ReferenceList>
-												<Reference Name="Conversion">
-													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-												</Reference>
-												<Reference Name="OutputBus">
-													<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-												</Reference>
-											</ReferenceList>
-										</Sound>
-										<Sound Name="Activation_HollowThunk" ID="{9F86333F-1C56-4265-A67F-E1144375843D}" ShortID="536295918">
-											<ReferenceList>
-												<Reference Name="Conversion">
-													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-												</Reference>
-												<Reference Name="OutputBus">
-													<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-												</Reference>
-											</ReferenceList>
-										</Sound>
+										<AudioFileSource Name="Bluezone_BC0288_combat_drone_texture_scan_001_03" ID="{0D088460-FF92-4C22-875D-8705EC54B917}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.05692"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.15797"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.23541"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-8</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\Bluezone_BC0288_combat_drone_texture_scan_001_03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="423358917"/>
+											</MediaIDList>
+										</AudioFileSource>
 									</ChildrenList>
-									<ObjectLists>
-										<ObjectList Name="Playlist">
-											<PluginInnerObject Name="" ID="{F528FBCE-2180-45AA-8BAD-B985A8755DA7}" PluginName="PlaylistSlot" CompanyID="0" PluginID="86">
-												<ReferenceList>
-													<Reference Name="PlaylistObject">
-														<ObjectRef Name="Activation_Suction" ID="{363E7738-5B09-45EE-A598-507617EBEEDE}" WorkUnitID="{D5A1410A-40AD-4BE2-9FDB-41EF7B1BF757}"/>
-													</Reference>
-												</ReferenceList>
-											</PluginInnerObject>
-										</ObjectList>
-									</ObjectLists>
-								</RandomSequenceContainer>
-								<Sound Name="UI_ButtonClick" ID="{A27F5562-526B-465D-810E-A8E4C2EBDBF4}" ShortID="442294512">
+									<ActiveSourceList>
+										<ActiveSource Name="Bluezone_BC0288_combat_drone_texture_scan_001_03" ID="{0D088460-FF92-4C22-875D-8705EC54B917}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Phone_KeyPress" ID="{F20BCE8B-E903-4A11-BC08-AB84151E7D3A}" ShortID="839636113">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>100</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{982E0B75-C833-4FC4-91B5-295ED08D2FD3}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="100"/>
+															<Property Name="Min" Type="Real64" Value="-100"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
@@ -325,8 +283,703 @@
 											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 										</Reference>
 									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Flip_Phone_Keypad_0_Zero" ID="{A3BC1470-24B9-4819-97C1-590BDF1979F9}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.43226"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\Flip_Phone_Keypad_0_Zero.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="178383177"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Flip_Phone_Keypad_0_Zero" ID="{A3BC1470-24B9-4819-97C1-590BDF1979F9}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Object_PickUp" ID="{57154938-7B51-44F0-9359-8ECC907D2F48}" ShortID="628382379">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>30</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>40</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-150</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{782ED5B4-87D0-4E96-AF95-33668306C86A}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="150"/>
+															<Property Name="Min" Type="Real64" Value="-150"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SHELVE Open Close Soft 01" ID="{043DECC9-D1A1-4AB7-B2EB-57B009F501F8}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.03913"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.19128"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.41702"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.67505"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\SHELVE Open Close Soft 01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="528718081"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SHELVE Open Close Soft 01" ID="{043DECC9-D1A1-4AB7-B2EB-57B009F501F8}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Object_PutDown" ID="{730783D4-16D1-427C-8C39-FCE6DCBD6D97}" ShortID="128926616">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-250</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SHELVE Open Close Soft 01_02" ID="{AAB6349A-0BFB-4F9B-A850-8A9B9A64C6FC}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.03913"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.27163"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.1128"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.38931"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-7.5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+											</ReferenceList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\SHELVE Open Close Soft 01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="541759766"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SHELVE Open Close Soft 01_02" ID="{AAB6349A-0BFB-4F9B-A850-8A9B9A64C6FC}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Phone_Answer" ID="{CCF6A43C-E012-4B4C-BD79-15DBF999150C}" ShortID="539739514">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>43</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>30</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-200</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SBve_Fiat 500 Interior Drive 002_02" ID="{8071C15F-3F04-41D9-AAE1-247E7A9E769C}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.21079"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.53917"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="5.33587"/>
+												<Property Name="TrimEnd" Type="Real64" Value="6.1488"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+											</ReferenceList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\SBve_Fiat 500 Interior Drive 002.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="355844676"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SBve_Fiat 500 Interior Drive 002_02" ID="{8071C15F-3F04-41D9-AAE1-247E7A9E769C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Phone_HangUp" ID="{FCB26525-A76D-44FC-93D4-F6F267404887}" ShortID="44366182">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-150</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{CADE534F-4A98-4FD9-9568-7F30AE82A28D}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SBve_Fiat 500 Interior Drive 002" ID="{93D97CC6-C180-4AD0-B1FF-7E0F8AA9575A}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.55036"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.55036"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.79514"/>
+												<Property Name="TrimEnd" Type="Real64" Value="3.3455"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+											</ReferenceList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\SBve_Fiat 500 Interior Drive 002.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="574183823"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SBve_Fiat 500 Interior Drive 002" ID="{93D97CC6-C180-4AD0-B1FF-7E0F8AA9575A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Stamp_Press" ID="{ABD62F7F-F56B-4C86-AC35-66A3979C52AF}" ShortID="54694910">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>45</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>20</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-300</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{6B7D0052-5F9D-4544-867D-06F026B40B06}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="100"/>
+															<Property Name="Min" Type="Real64" Value="-100"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SBvfe1_Door Handle D 002" ID="{A05410DD-D59B-434B-A3AF-A64B0C25E43F}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.51953"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.70671"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\SBvfe1_Door Handle D 002.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="326157416"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SBvfe1_Door Handle D 002" ID="{A05410DD-D59B-434B-A3AF-A64B0C25E43F}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Book_FlipPage" ID="{ADFDD465-F0D0-4118-9573-B2423201DE8B}" ShortID="1013378830">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>20</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{75ACB1C6-B775-4967-B36F-52C3B1AFB7A7}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="200"/>
+															<Property Name="Min" Type="Real64" Value="-150"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Page_Turn_14" ID="{0FFB7F75-A45D-4B50-A39A-FD3C47875E42}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.1"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.85431"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-8</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\Page_Turn_14.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="588815161"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Page_Turn_14" ID="{0FFB7F75-A45D-4B50-A39A-FD3C47875E42}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Capsule_Open" ID="{FD9DA8A2-F6B7-4E8F-A7C0-8514037C4479}" ShortID="200118345">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{F4EEAA60-DFC8-497F-966D-BF28624316CE}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="BOTTLE Glass Open Scratch 01_01" ID="{63FDB8BB-9E02-4BCD-9189-CD652C76209B}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.72109"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+											</ReferenceList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\BOTTLE Glass Open Scratch 01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="757708411"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="BOTTLE Glass Open Scratch 01_01" ID="{63FDB8BB-9E02-4BCD-9189-CD652C76209B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Capsule_Close" ID="{BA25DA9C-E306-499E-9758-363004B932DD}" ShortID="139266716">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-100</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{9669ED23-71F2-4261-A57F-CA84B0BE0ACC}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="100"/>
+															<Property Name="Min" Type="Real64" Value="-100"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="BOTTLE Glass Open Scratch 01" ID="{AA672B6D-57D5-40DA-94F2-4FEBA75EDD72}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.12577"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.77279"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-8</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList/>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\BOTTLE Glass Open Scratch 01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="841006072"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="BOTTLE Glass Open Scratch 01" ID="{AA672B6D-57D5-40DA-94F2-4FEBA75EDD72}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Capsule_InsertDocument" ID="{C02DC96E-B16A-4729-8874-63470EA2C099}" ShortID="911329342">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-100</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{8740B187-9D55-43EB-A472-BCFDDC5B8B14}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="100"/>
+															<Property Name="Min" Type="Real64" Value="-100"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="0046_Papers_crumple" ID="{CCB28D7D-7A6C-4365-AF13-E1C279C7BF50}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.8252"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.49426"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-8</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\0046_Papers_crumple.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="901212048"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="0046_Papers_crumple" ID="{CCB28D7D-7A6C-4365-AF13-E1C279C7BF50}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Capsule_Empty" ID="{80F87477-C1A1-47E8-A733-AB66E314DDED}" ShortID="497791398">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-500</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{742BC0AB-548E-4FFA-8929-C394C12E9279}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="100"/>
+															<Property Name="Min" Type="Real64" Value="-100"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="0046_Papers_crumple_01" ID="{ED14FE9D-D4CC-4C91-BCD6-E69ADAAB6A37}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="5.71883"/>
+												<Property Name="TrimEnd" Type="Real64" Value="6.4588"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+											</ReferenceList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\0046_Papers_crumple.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="583338307"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="0046_Papers_crumple_01" ID="{ED14FE9D-D4CC-4C91-BCD6-E69ADAAB6A37}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Capsule_RemoveDocument" ID="{37B3A0CD-1A04-42DB-A611-50589FB1D03D}" ShortID="745117527">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="0046_Papers_crumple_02" ID="{6B0C3A76-CEA5-4409-9C87-79D32CCAE75D}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.05216"/>
+												<Property Name="TrimEnd" Type="Real64" Value="3.8935"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-8</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+											</ReferenceList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\0046_Papers_crumple.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="108761290"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="0046_Papers_crumple_02" ID="{6B0C3A76-CEA5-4409-9C87-79D32CCAE75D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Tube_ButtonPress" ID="{ED90132B-553E-4954-AC8F-E06FFF8DECF0}" ShortID="209669122">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-200</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{6DF7A88C-B61C-4124-ABBD-F5862325ADCC}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="100"/>
+															<Property Name="Min" Type="Real64" Value="-100"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="MECHSwtch_OscillatorSwitchContactMic_SanojSounds_DolphinEar-2496-082" ID="{E679DBEC-C738-4137-85C1-2FD2D97DCC99}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.10281"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.40724"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>7.5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\MECHSwtch_OscillatorSwitchContactMic_SanojSounds_DolphinEar-2496-082.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="54136699"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="MECHSwtch_OscillatorSwitchContactMic_SanojSounds_DolphinEar-2496-082" ID="{E679DBEC-C738-4137-85C1-2FD2D97DCC99}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="UI_ButtonClick" ID="{A27F5562-526B-465D-810E-A8E4C2EBDBF4}" ShortID="442294512">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{B0EE2A41-9058-4EE8-AF63-21A2B72E0504}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="100"/>
+															<Property Name="Min" Type="Real64" Value="-100"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="GAMEVideo_Pressing SNES Start Button 4_RogueWaves_SuperCart" ID="{3D6DB75F-FE0C-4FC8-9E6D-20C8438C8C69}">
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\GAMEVideo_Pressing SNES Start Button 4_RogueWaves_SuperCart.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="179164098"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="GAMEVideo_Pressing SNES Start Button 4_RogueWaves_SuperCart" ID="{3D6DB75F-FE0C-4FC8-9E6D-20C8438C8C69}" Platform="Linked"/>
+									</ActiveSourceList>
 								</Sound>
 								<Sound Name="UI_Dialogue_ChoiceSelect" ID="{AE0E5334-0F64-4A7D-832B-34185D9B95FC}" ShortID="731909093">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>25</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>70</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-800</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{A2483C2E-6931-43AE-A571-7DA94552D335}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="100"/>
+															<Property Name="Min" Type="Real64" Value="-100"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
@@ -335,8 +988,46 @@
 											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 										</Reference>
 									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="UIMisc_User Interface Vocalisation, Robotic, Futuristic,_344 Audio_Organic User Interface_12" ID="{E347CE07-8B9E-405F-8E7B-4556979EB838}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.17065"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-8</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\UIMisc_User Interface Vocalisation, Robotic, Futuristic,_344 Audio_Organic User Interface_12.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="78110743"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="UIMisc_User Interface Vocalisation, Robotic, Futuristic,_344 Audio_Organic User Interface_12" ID="{E347CE07-8B9E-405F-8E7B-4556979EB838}" Platform="Linked"/>
+									</ActiveSourceList>
 								</Sound>
 								<Sound Name="UI_Dialogue_Continue" ID="{7694B1E9-5822-4CCB-BEC9-A7461768B9EC}" ShortID="165602654">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>25</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>70</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-300</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
@@ -345,8 +1036,41 @@
 											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 										</Reference>
 									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="MenuSound_DDM23_1_Wav" ID="{126CBABE-0D99-4C37-9A64-E838361B8B25}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.09521"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\MenuSound_DDM23.1_Wav.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="969931113"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="MenuSound_DDM23_1_Wav" ID="{126CBABE-0D99-4C37-9A64-E838361B8B25}" Platform="Linked"/>
+									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Flashback_Start" ID="{E7AB9822-5CE8-4523-B9FE-971160674CE0}" ShortID="547514665">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>30</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>60</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-330</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
@@ -355,8 +1079,47 @@
 											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 										</Reference>
 									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Bluezone_BC0273_eternity_synth_chimes_texture_001" ID="{C251F596-08D2-4EA0-B5B5-C1BDAF0AAC3C}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.22113"/>
+												<Property Name="TrimEnd" Type="Real64" Value="8.41073"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-12</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\Bluezone_BC0273_eternity_synth_chimes_texture_001.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="856068374"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Bluezone_BC0273_eternity_synth_chimes_texture_001" ID="{C251F596-08D2-4EA0-B5B5-C1BDAF0AAC3C}" Platform="Linked"/>
+									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Flashback_End" ID="{E5D58AFA-F0A4-410E-9573-AB0213FAE801}" ShortID="791959635">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>15</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>40</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-500</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
@@ -365,8 +1128,52 @@
 											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 										</Reference>
 									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Upright piano_Fx_Transition_Tension-008-02" ID="{9FE05784-54B1-4012-B402-39E5CF968CA8}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.94344"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-8</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\Upright piano_Fx_Transition_Tension-008-02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="930881197"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Upright piano_Fx_Transition_Tension-008-02" ID="{9FE05784-54B1-4012-B402-39E5CF968CA8}" Platform="Linked"/>
+									</ActiveSourceList>
 								</Sound>
 								<Sound Name="Book_CloseBook" ID="{8DC8A238-1B8A-4719-8751-C0633C168665}" ShortID="269018180">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>30</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-200</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{E02E0719-117F-4E37-971F-4AA38AC98A5D}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="100"/>
+															<Property Name="Min" Type="Real64" Value="-100"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
@@ -375,6 +1182,327 @@
 											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 										</Reference>
 									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="oxidvideos-book-closing-466850" ID="{6D8B9E40-B65F-4A65-B726-AF0422064EDE}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="0.093"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0864"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.6414"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-7</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\oxidvideos-book-closing-466850.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1052581123"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="oxidvideos-book-closing-466850" ID="{6D8B9E40-B65F-4A65-B726-AF0422064EDE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Tube_InsertCapsule" ID="{1CC97DA3-EF75-4B94-826E-E31212E3CA4C}" ShortID="330625148">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>40</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>-200</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{EAFB8116-D765-4120-B3FA-E097DD7209FF}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="150"/>
+															<Property Name="Min" Type="Real64" Value="-150"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="MECHClik_Tools Metal Snapping_JSE_IR_01_Mono" ID="{E213ADA7-B502-4427-96CC-C0C38281BA22}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.74415"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.2646"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-3</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\MECHClik_Tools Metal Snapping_JSE_IR_01_Mono.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="161052078"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="MECHClik_Tools Metal Snapping_JSE_IR_01_Mono" ID="{E213ADA7-B502-4427-96CC-C0C38281BA22}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<BlendContainer Name="Tube_Activation_Blend" ID="{6850C1A0-F599-452D-9EF5-6A3FEFC60716}" ShortID="18001443">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="Activation_HollowThunk" ID="{6E9F6970-D84C-402A-93A3-FB9589703225}" ShortID="881630442">
+											<PropertyList>
+												<Property Name="Highpass" Type="int16">
+													<ValueList>
+														<Value>40</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>65</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Pitch" Type="int32">
+													<ValueList>
+														<Value>-1400</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Potato Gun Shot Without Canon MS" ID="{84307AAD-1975-4C30-8F40-7BAD65186654}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="0"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.27161"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>SFX\Ambience\Potato Gun Shot Without Canon MS.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="94884165"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Potato Gun Shot Without Canon MS" ID="{84307AAD-1975-4C30-8F40-7BAD65186654}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="Activation_Suction" ID="{4A4EB069-9078-448E-83FE-43B9691ECA34}" ShortID="780651385">
+											<PropertyList>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>30</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Pitch" Type="int32">
+													<ValueList>
+														<Value>-120</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="INDUSTRIAL, Ironworks - 07 - Oxygen compressors shop - Oxygen compressor 04" ID="{0E6A0498-D076-444E-A894-190A38EC13A2}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.91291"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.91291"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-15</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>SFX\Ambience\INDUSTRIAL, Ironworks - 07 - Oxygen compressors shop - Oxygen compressor 04.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="876403879"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="INDUSTRIAL, Ironworks - 07 - Oxygen compressors shop - Oxygen compressor 04" ID="{0E6A0498-D076-444E-A894-190A38EC13A2}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<BlendTrackList>
+										<BlendTrack Name="New Blend Track" ID="{E06D0B73-7F83-4258-938C-FA4851898C72}" ShortID="754325381">
+											<PropertyList>
+												<Property Name="EnableCrossFading" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="LayerCrossFadeControlInput">
+													<Custom>
+														<ModulatorTime Name="Modulator Time (Custom)" ID="{8D663A8E-115C-4A1D-A217-C13FFE14502C}" ShortID="982567562"/>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ObjectLists>
+												<ObjectList Name="RTPC">
+													<RTPC Name="" ID="{96EFA4CC-DE6D-4E8D-B5CF-D6DF80A5E53E}" ShortID="49839880">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume"/>
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<Custom>
+																	<ModulatorTime Name="Modulator Time (Custom)" ID="{D6BE18C8-2680-414A-B9F3-6FE267017ED4}" ShortID="210750367"/>
+																</Custom>
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{37E2A98B-258A-446B-BF6B-45B5AD4AEA55}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>0.04965</XPos>
+																				<YPos>2.66116</YPos>
+																				<Flags>0</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>0.67614</XPos>
+																				<YPos>-128.25</YPos>
+																				<Flags>0</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>0.92897</XPos>
+																				<YPos>-169.791666666667</YPos>
+																				<Flags>0</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</ObjectList>
+											</ObjectLists>
+										</BlendTrack>
+									</BlendTrackList>
+								</BlendContainer>
+								<Sound Name="Catalogue_Purchase_Success" ID="{1DC38FA3-73BB-43C0-A862-263D7A44FBA4}" ShortID="161664809">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{8E6035BE-65FF-4C6E-BC23-CD5FF7F998AB}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="100"/>
+															<Property Name="Min" Type="Real64" Value="-100"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="handling_coins_7" ID="{29CBD5AA-38A3-45D6-8916-8444A6CD171C}">
+											<PropertyList>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\handling_coins_7.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="387279336"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="handling_coins_7" ID="{29CBD5AA-38A3-45D6-8916-8444A6CD171C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Catalogue_Purchase_Failure" ID="{FD0DD6E0-0319-4772-A2CF-398F6A97FB41}" ShortID="326479895">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Bluezone_BC0288_combat_drone_texture_scan_001_03" ID="{E17FE6EB-3EA3-42B5-B8A7-C04D29768573}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.05692"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.15797"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.23541"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-8</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\Bluezone_BC0288_combat_drone_texture_scan_001_03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="423358917"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Bluezone_BC0288_combat_drone_texture_scan_001_03" ID="{E17FE6EB-3EA3-42B5-B8A7-C04D29768573}" Platform="Linked"/>
+									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
 						</PropertyContainer>
@@ -390,7 +1518,17 @@
 							<ChildrenList>
 								<Sound Name="Phone_DialTone" ID="{D484983D-BC98-4A8A-832F-E331EC03F06A}" ShortID="16888416">
 									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>35</Value>
+											</ValueList>
+										</Property>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>20</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -400,11 +1538,24 @@
 											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 										</Reference>
 									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="freesound_community-dial-tone-26684" ID="{7F7D6150-1CBB-49EB-B273-43E33A22AD83}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="1.43788"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\freesound_community-dial-tone-26684.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="787760558"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="freesound_community-dial-tone-26684" ID="{7F7D6150-1CBB-49EB-B273-43E33A22AD83}" Platform="Linked"/>
+									</ActiveSourceList>
 								</Sound>
-								<Sound Name="Drawing" ID="{1E8506A6-EE1E-4668-A938-576C12AC3863}" ShortID="826105756">
-									<PropertyList>
-										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-									</PropertyList>
+								<RandomSequenceContainer Name="DrawingVariations" ID="{D1A07710-4BA1-4CA7-BB77-A120C6830F54}" ShortID="637955956">
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
@@ -413,11 +1564,142 @@
 											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 										</Reference>
 									</ReferenceList>
-								</Sound>
-								<Sound Name="Erasing" ID="{2959DE53-05E4-4570-BA66-6E1F1CD696F3}" ShortID="653875443">
-									<PropertyList>
-										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-									</PropertyList>
+									<ChildrenList>
+										<Sound Name="0001_Pencil_Draw_Circles" ID="{EB74B38A-A19A-4E73-8089-F11301B2AD7C}" ShortID="184321020">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>20</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="0001_Pencil_Draw_Circles" ID="{336010E9-81F3-4CB3-9222-AC94BEB62B87}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="0.36671"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="2.8559"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-10</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>SFX\Ambience\0001_Pencil_Draw_Circles.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="107547032"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="0001_Pencil_Draw_Circles" ID="{336010E9-81F3-4CB3-9222-AC94BEB62B87}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="0001_Pencil_Draw_Circles_01" ID="{49AF3D71-EAC7-4EEA-AD70-66FA960EEADD}" ShortID="218050257">
+											<PropertyList>
+												<Property Name="Highpass" Type="int16">
+													<ValueList>
+														<Value>30</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>20</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="0001_Pencil_Draw_Circles" ID="{436647DE-38B2-4899-B9A4-57A132E6D41D}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="3.33143"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="3.12077"/>
+														<Property Name="TrimEnd" Type="Real64" Value="5.24319"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-10</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>SFX\Ambience\0001_Pencil_Draw_Circles.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1049335126"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="0001_Pencil_Draw_Circles" ID="{436647DE-38B2-4899-B9A4-57A132E6D41D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="0001_Pencil_Draw_Circles_02" ID="{E4CA0F9E-CC27-4498-99A4-A8ABF0718F05}" ShortID="586510366">
+											<PropertyList>
+												<Property Name="Highpass" Type="int16">
+													<ValueList>
+														<Value>20</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>20</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="0001_Pencil_Draw_Circles" ID="{35959CB1-BF62-4618-9250-E02F5B6B7B38}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="6.41336"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="6.13248"/>
+														<Property Name="TrimEnd" Type="Real64" Value="8.6919"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-10</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>SFX\Ambience\0001_Pencil_Draw_Circles.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="269483868"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="0001_Pencil_Draw_Circles" ID="{35959CB1-BF62-4618-9250-E02F5B6B7B38}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="ErasingVariations" ID="{F7783557-59CE-46A9-8819-952987FC2279}" ShortID="486166625">
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
@@ -426,7 +1708,100 @@
 											<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 										</Reference>
 									</ReferenceList>
-								</Sound>
+									<ChildrenList>
+										<Sound Name="freesound_community-pencil-erasing-73587" ID="{A5B34F47-021B-4DA9-8358-CA2ED18C30D3}" ShortID="621083091">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="freesound_community-pencil-erasing-73587" ID="{9F3FC006-13B3-4EFC-A52D-D46AAAE4933B}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="0.42828"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="5.68754"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>SFX\Ambience\freesound_community-pencil-erasing-73587.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="346242455"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="freesound_community-pencil-erasing-73587" ID="{9F3FC006-13B3-4EFC-A52D-D46AAAE4933B}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="freesound_community-pencil-erasing-73587_01" ID="{9F63FFDB-3001-4495-98D8-8D7A7FB52C1E}" ShortID="903252971">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="freesound_community-pencil-erasing-73587" ID="{2CB14BF2-5FFB-4FD8-891C-6B79CE57C1EB}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="7.91456"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="7.45202"/>
+														<Property Name="TrimEnd" Type="Real64" Value="13.25937"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>SFX\Ambience\freesound_community-pencil-erasing-73587.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="412637124"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="freesound_community-pencil-erasing-73587" ID="{2CB14BF2-5FFB-4FD8-891C-6B79CE57C1EB}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="freesound_community-pencil-erasing-73587_02" ID="{7300D8BA-7B17-4EF2-9C63-B1D17697430F}" ShortID="440277643">
+											<PropertyList>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="freesound_community-pencil-erasing-73587" ID="{893C9933-5BF7-4CBD-91BC-49B7D43F5B97}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="16.27462"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="15.89773"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>SFX\Ambience\freesound_community-pencil-erasing-73587.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="681437412"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="freesound_community-pencil-erasing-73587" ID="{893C9933-5BF7-4CBD-91BC-49B7D43F5B97}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
 							</ChildrenList>
 						</PropertyContainer>
 					</ChildrenList>
@@ -511,71 +1886,533 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Sound Name="Music_EndOfDayScreen" ID="{3C067D61-6DD0-449E-993C-BE327CB53D40}" ShortID="81466703">
+						<SwitchContainer Name="Music_Switch" ID="{FA25ECEA-A0AC-4255-9023-0C81FBD968BF}" ShortID="1041730713">
 							<PropertyList>
-								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="SwitchBehavior" Type="int16" Value="1"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
 								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-								</Reference>
-							</ReferenceList>
-						</Sound>
-						<Sound Name="Music_EndOfWeekScreen" ID="{CE74A9F2-424A-42B8-B3C8-685C3C153A32}" ShortID="249703631">
-							<PropertyList>
-								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+								<Reference Name="DefaultSwitchOrState">
+									<ObjectRef Name="Gameplay" ID="{D69B8130-1F10-4B68-8D46-C6D37F1A13F4}" WorkUnitID="{0660F65E-2987-492C-8469-0C885B5080D2}"/>
 								</Reference>
 								<Reference Name="OutputBus">
 									<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
 								</Reference>
-							</ReferenceList>
-						</Sound>
-						<Sound Name="Music_PauseMenu" ID="{7CCA6137-0ECE-48D4-A5AE-0354B3F90730}" ShortID="598082476">
-							<PropertyList>
-								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+								<Reference Name="SwitchGroupOrStateGroup">
+									<ObjectRef Name="MusicTypes" ID="{E04B8F4F-BCE6-4F8F-A120-11D07551F862}" WorkUnitID="{0660F65E-2987-492C-8469-0C885B5080D2}"/>
 								</Reference>
 							</ReferenceList>
-						</Sound>
-						<Sound Name="Music_MainMenu" ID="{0268B701-4981-4D82-929A-A825B0D96B27}" ShortID="396216570">
-							<PropertyList>
-								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-								</Reference>
-							</ReferenceList>
-						</Sound>
-						<Sound Name="Music_FiredScreen" ID="{6D877590-1433-46E8-9783-98FDE97A6602}" ShortID="461629633">
-							<PropertyList>
-								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="MasterAudio" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
-								</Reference>
-							</ReferenceList>
-						</Sound>
+							<ChildrenList>
+								<Sound Name="Music_Flashback" ID="{9985006F-D779-43ED-AB9D-165E1F625786}" ShortID="1008657771">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>30</Value>
+											</ValueList>
+										</Property>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{7D523709-6B96-4F0A-8BB1-2FBF3F7D13F1}"/>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Music_Master" ID="{580022DE-3BF4-44C5-AC79-86A85B11BAD9}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DSGNDron_Mystery Bells_JSE_CD" ID="{427C0CD8-0B47-4AA0-BEB0-EBAA6316DC84}">
+											<PropertyList>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\DSGNDron_Mystery Bells_JSE_CD.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="779934120"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DSGNDron_Mystery Bells_JSE_CD" ID="{427C0CD8-0B47-4AA0-BEB0-EBAA6316DC84}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Music_EndOfDayScreen" ID="{3C067D61-6DD0-449E-993C-BE327CB53D40}" ShortID="81466703">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>30</Value>
+											</ValueList>
+										</Property>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>60</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Music_Master" ID="{580022DE-3BF4-44C5-AC79-86A85B11BAD9}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="whispering music" ID="{1DA2B9E4-3AF6-412E-BA7C-5954F3ABE745}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="5.64828"/>
+												<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.8069"/>
+												<Property Name="TrimEnd" Type="Real64" Value="62.31705"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\whispering music.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="212319213"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="whispering music" ID="{1DA2B9E4-3AF6-412E-BA7C-5954F3ABE745}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Music_PauseMenu" ID="{7CCA6137-0ECE-48D4-A5AE-0354B3F90730}" ShortID="598082476">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>10</Value>
+											</ValueList>
+										</Property>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>300</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Music_Master" ID="{580022DE-3BF4-44C5-AC79-86A85B11BAD9}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="AMBDsgn_Underwater Echoes &amp; Booms, Ominous, Ringing_344 Audio_Geophonic Design" ID="{EAA6BD9C-C3CC-4DDD-8B7D-1FB253532614}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="2.48524"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-15</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\AMBDsgn_Underwater Echoes &amp; Booms, Ominous, Ringing_344 Audio_Geophonic Design.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="374855123"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="AMBDsgn_Underwater Echoes &amp; Booms, Ominous, Ringing_344 Audio_Geophonic Design" ID="{EAA6BD9C-C3CC-4DDD-8B7D-1FB253532614}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Music_MainMenu" ID="{0268B701-4981-4D82-929A-A825B0D96B27}" ShortID="396216570">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>20</Value>
+											</ValueList>
+										</Property>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>65</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Music_Master" ID="{580022DE-3BF4-44C5-AC79-86A85B11BAD9}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DSGNDron_Sci-Fi Pad Digital Fallen Angel_SYSO_SYSO018" ID="{9B0EB4A2-BDA7-4FEE-B246-C2D352B736D1}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="6.55689"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="259.93413"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-15</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\DSGNDron_Sci-Fi Pad Digital Fallen Angel_SYSO_SYSO018.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="765289598"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DSGNDron_Sci-Fi Pad Digital Fallen Angel_SYSO_SYSO018" ID="{9B0EB4A2-BDA7-4FEE-B246-C2D352B736D1}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Music_EndOfWeekScreen" ID="{CE74A9F2-424A-42B8-B3C8-685C3C153A32}" ShortID="249703631">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>20</Value>
+											</ValueList>
+										</Property>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Music_Master" ID="{580022DE-3BF4-44C5-AC79-86A85B11BAD9}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Bluezone_BC0285_afterlife_ambient_synth_melodic_texture_008" ID="{4691C974-C828-432D-A5DC-2A564E14CDCD}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="3.23347"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0344"/>
+												<Property Name="TrimEnd" Type="Real64" Value="35.25628"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-20</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\Bluezone_BC0285_afterlife_ambient_synth_melodic_texture_008.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="285207910"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Bluezone_BC0285_afterlife_ambient_synth_melodic_texture_008" ID="{4691C974-C828-432D-A5DC-2A564E14CDCD}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Music_FiredScreen" ID="{6D877590-1433-46E8-9783-98FDE97A6602}" ShortID="461629633">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>25</Value>
+											</ValueList>
+										</Property>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>75</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Music_Master" ID="{580022DE-3BF4-44C5-AC79-86A85B11BAD9}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Dark Drone Deep Waves Of Darkness" ID="{5F894FC9-6F8E-4AFD-9FBB-7E64EFE202ED}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="5.47445"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="207.66543"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\Dark Drone Deep Waves Of Darkness.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="824329354"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Dark Drone Deep Waves Of Darkness" ID="{5F894FC9-6F8E-4AFD-9FBB-7E64EFE202ED}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Music_Gameplay" ID="{AD7164E2-0E48-44F3-B62C-C4B7EF482357}" ShortID="518450949">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>35</Value>
+											</ValueList>
+										</Property>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>50</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>1000</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-15</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C22D6CDF-C709-48AF-9E59-73F8225F4CAA}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Music_Master" ID="{580022DE-3BF4-44C5-AC79-86A85B11BAD9}" WorkUnitID="{35F25C63-9ECE-4354-B30B-D132734A3879}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DSGNDron_Sci-Fi Pad Digital Fallen Angel_SYSO_SYSO018_01" ID="{A6044D74-E0AF-4796-BEAE-058592DFA186}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="6.55689"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="259.93413"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-15</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\DSGNDron_Sci-Fi Pad Digital Fallen Angel_SYSO_SYSO018.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="765289598"/>
+											</MediaIDList>
+										</AudioFileSource>
+										<AudioFileSource Name="DSGNDron_Sci-Fi Pad Digital Fallen Angel_SYSO_SYSO018" ID="{D12F4A5A-81FB-4E9D-B251-2036C86B2AAC}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="6.55689"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="259.93413"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-15</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFX\Ambience\DSGNDron_Sci-Fi Pad Digital Fallen Angel_SYSO_SYSO018.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="765289598"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DSGNDron_Sci-Fi Pad Digital Fallen Angel_SYSO_SYSO018_01" ID="{A6044D74-E0AF-4796-BEAE-058592DFA186}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<GroupingInfo>
+								<GroupingBehaviorList>
+									<GroupingBehavior>
+										<ItemRef Name="Music_MainMenu" ID="{0268B701-4981-4D82-929A-A825B0D96B27}"/>
+										<PropertyList>
+											<Property Name="ContinuePlay" Type="bool" Value="True"/>
+											<Property Name="FadeInTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+											<Property Name="FadeOutTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+										</PropertyList>
+									</GroupingBehavior>
+									<GroupingBehavior>
+										<ItemRef Name="Music_PauseMenu" ID="{7CCA6137-0ECE-48D4-A5AE-0354B3F90730}"/>
+										<PropertyList>
+											<Property Name="ContinuePlay" Type="bool" Value="True"/>
+											<Property Name="FadeInTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+											<Property Name="FadeOutTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+										</PropertyList>
+									</GroupingBehavior>
+									<GroupingBehavior>
+										<ItemRef Name="Music_EndOfDayScreen" ID="{3C067D61-6DD0-449E-993C-BE327CB53D40}"/>
+										<PropertyList>
+											<Property Name="ContinuePlay" Type="bool" Value="True"/>
+											<Property Name="FadeInTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+											<Property Name="FadeOutTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+										</PropertyList>
+									</GroupingBehavior>
+									<GroupingBehavior>
+										<ItemRef Name="Music_Flashback" ID="{9985006F-D779-43ED-AB9D-165E1F625786}"/>
+										<PropertyList>
+											<Property Name="ContinuePlay" Type="bool" Value="True"/>
+											<Property Name="FadeInTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+											<Property Name="FadeOutTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+										</PropertyList>
+									</GroupingBehavior>
+									<GroupingBehavior>
+										<ItemRef Name="Music_FiredScreen" ID="{6D877590-1433-46E8-9783-98FDE97A6602}"/>
+										<PropertyList>
+											<Property Name="ContinuePlay" Type="bool" Value="True"/>
+											<Property Name="FadeInTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+											<Property Name="FadeOutTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+										</PropertyList>
+									</GroupingBehavior>
+									<GroupingBehavior>
+										<ItemRef Name="Music_Gameplay" ID="{AD7164E2-0E48-44F3-B62C-C4B7EF482357}"/>
+										<PropertyList>
+											<Property Name="ContinuePlay" Type="bool" Value="True"/>
+											<Property Name="FadeInTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+											<Property Name="FadeOutTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+										</PropertyList>
+									</GroupingBehavior>
+									<GroupingBehavior>
+										<ItemRef Name="Music_EndOfWeekScreen" ID="{CE74A9F2-424A-42B8-B3C8-685C3C153A32}"/>
+										<PropertyList>
+											<Property Name="ContinuePlay" Type="bool" Value="True"/>
+											<Property Name="FadeInTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+											<Property Name="FadeOutTime" Type="Real64">
+												<ValueList>
+													<Value>2</Value>
+												</ValueList>
+											</Property>
+										</PropertyList>
+									</GroupingBehavior>
+								</GroupingBehaviorList>
+								<GroupingList>
+									<Grouping>
+										<SwitchRef Name="MainMenu" ID="{840C3805-A625-4CD8-B676-A5BE652F0E24}"/>
+										<ItemList>
+											<ItemRef Name="Music_MainMenu" ID="{0268B701-4981-4D82-929A-A825B0D96B27}"/>
+										</ItemList>
+									</Grouping>
+									<Grouping>
+										<SwitchRef Name="Flashback" ID="{47660510-56A7-4284-BD19-A655EFD88A63}"/>
+										<ItemList>
+											<ItemRef Name="Music_Flashback" ID="{9985006F-D779-43ED-AB9D-165E1F625786}"/>
+										</ItemList>
+									</Grouping>
+									<Grouping>
+										<SwitchRef Name="Gameplay" ID="{D69B8130-1F10-4B68-8D46-C6D37F1A13F4}"/>
+										<ItemList>
+											<ItemRef Name="Music_Gameplay" ID="{AD7164E2-0E48-44F3-B62C-C4B7EF482357}"/>
+										</ItemList>
+									</Grouping>
+									<Grouping>
+										<SwitchRef Name="PauseMenu" ID="{C2315338-6739-4F1E-9FFE-86A9689E88E6}"/>
+										<ItemList>
+											<ItemRef Name="Music_PauseMenu" ID="{7CCA6137-0ECE-48D4-A5AE-0354B3F90730}"/>
+										</ItemList>
+									</Grouping>
+									<Grouping>
+										<SwitchRef Name="FiredScreen" ID="{C40E5C46-5B56-49B7-9051-18DE102E842F}"/>
+										<ItemList>
+											<ItemRef Name="Music_FiredScreen" ID="{6D877590-1433-46E8-9783-98FDE97A6602}"/>
+										</ItemList>
+									</Grouping>
+									<Grouping>
+										<SwitchRef Name="EndOfWeekScreen" ID="{20367589-FDE6-47C0-89AA-F7166501B842}"/>
+										<ItemList>
+											<ItemRef Name="Music_EndOfWeekScreen" ID="{CE74A9F2-424A-42B8-B3C8-685C3C153A32}"/>
+										</ItemList>
+									</Grouping>
+									<Grouping>
+										<SwitchRef Name="EndOfDayScreen" ID="{EC2AA2B3-CA1A-47BD-BD48-A982BBA4A1E1}"/>
+										<ItemList>
+											<ItemRef Name="Music_EndOfDayScreen" ID="{3C067D61-6DD0-449E-993C-BE327CB53D40}"/>
+										</ItemList>
+									</Grouping>
+								</GroupingList>
+							</GroupingInfo>
+						</SwitchContainer>
 					</ChildrenList>
 				</PropertyContainer>
 			</ChildrenList>

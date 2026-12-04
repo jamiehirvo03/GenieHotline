@@ -2,6 +2,7 @@ using UnityEngine;
 using AK;
 using Unity.VisualScripting;
 using JetBrains.Annotations;
+using UnityEngine.SceneManagement;
 
 public class AudioManager : MonoBehaviour
 {
@@ -9,12 +10,19 @@ public class AudioManager : MonoBehaviour
 
     private void Awake()
     {
-        if (instance != null)
+        if (instance != null && instance != this)
         {
-            Debug.LogError("Found more than one AudioManager in the scene.");
+            Debug.LogWarning("Found more than one AudioManager in the scene.");
+
+            Destroy(gameObject);
+            return;
         }
 
         instance = this;
+
+        // MAKE SURE TO UNPARENT THE AUDIO MANAGER SO DON'T DESTROY ON LOAD WORKS
+        transform.SetParent(null);
+        DontDestroyOnLoad(gameObject);
     }
 
     public static AudioManager GetInstance()
@@ -22,9 +30,9 @@ public class AudioManager : MonoBehaviour
         return instance;
     }
 
-    public void PlayOneShotAudio(string audioName)
+    public void AudioEvent(string audioName, GameObject sourceObject)
     {
-        AkUnitySoundEngine.PostEvent($"{audioName}", gameObject);
+        AkUnitySoundEngine.PostEvent(audioName, sourceObject);
     }
 
     public void SetSwitch(string switchName, string switchValue)
@@ -35,5 +43,10 @@ public class AudioManager : MonoBehaviour
     public void StopAllAudio()
     {
         AkUnitySoundEngine.StopAll(gameObject);
+    }
+
+    public void UIButtonClick()
+    {
+        AudioEvent("Play_UI_ButtonClick", gameObject);
     }
 }
